@@ -7,7 +7,7 @@ export interface Activity {
   id: string;
   at: string;
   day: string;
-  kind: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "mistake" | "quiz";
+  kind: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "mistake" | "quiz" | "speak";
   ref?: string;
   correct?: boolean;
   score?: number;
@@ -63,6 +63,18 @@ export interface QuizAttempt {
   items: { skill: QuizSkill; correct: boolean; vocabId?: string; grammarId?: string }[];
 }
 
+export interface SpeakAttempt {
+  id: string;
+  at: string;
+  itemId: string;
+  ko: string;
+  heard: string;
+  score: number;
+  auto: boolean;
+  cardId?: string;
+  cardKind?: "vocab" | "grammar";
+}
+
 export interface Persisted {
   version: 1;
   settings: Settings;
@@ -78,6 +90,7 @@ export interface Persisted {
   importedExams: ImportedExam[];
   quizzes: QuizAttempt[];
   mockMoves: Record<string, MockMove>;
+  speaks: SpeakAttempt[];
 }
 
 export const defaultSettings = (): Settings => ({
@@ -105,6 +118,7 @@ export function freshState(): Persisted {
     importedExams: [],
     quizzes: [],
     mockMoves: {},
+    speaks: [],
   };
 }
 
@@ -129,5 +143,6 @@ export function migrateState(raw: unknown): Persisted {
     importedExams: Array.isArray(record.importedExams) ? record.importedExams : [],
     quizzes: Array.isArray(record.quizzes) ? record.quizzes : [],
     mockMoves: record.mockMoves ?? {},
+    speaks: Array.isArray(record.speaks) ? record.speaks : [],
   };
 }

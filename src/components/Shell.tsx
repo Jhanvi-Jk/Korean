@@ -24,7 +24,7 @@ const tabs = [
     label: "학습",
     en: "Learn",
     match: (path: string) =>
-      ["/learn", "/vocab", "/grammar", "/audio", "/read", "/listen", "/study"].some(
+      ["/learn", "/vocab", "/grammar", "/audio", "/read", "/listen", "/study", "/speak"].some(
         (item) => path === item || path.startsWith(`${item}/`),
       ),
   },

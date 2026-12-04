@@ -1,7 +1,7 @@
 import type { ImportedExam, MockReport } from "./exam";
 import type { CardState } from "./srs";
 import type { MockMove } from "./mock-schedule";
-import type { Activity, Mistake, Persisted, QuizAttempt, WritingDraft } from "./persist";
+import type { Activity, Mistake, Persisted, QuizAttempt, SpeakAttempt, WritingDraft } from "./persist";
 
 /**
  * Merge two copies of progress.
@@ -29,6 +29,7 @@ export function mergeProgress(base: Persisted, incoming: Persisted): Persisted {
     importedExams: mergeImports(base.importedExams ?? [], incoming.importedExams ?? []),
     quizzes: mergeQuizzes(base.quizzes ?? [], incoming.quizzes ?? []),
     mockMoves: mergeMoves(base.mockMoves ?? {}, incoming.mockMoves ?? {}),
+    speaks: mergeSpeaks(base.speaks ?? [], incoming.speaks ?? []),
   };
 }
 
@@ -129,6 +130,16 @@ function mergeQuizzes(base: QuizAttempt[], incoming: QuizAttempt[]): QuizAttempt
     if (!previous || later(previous.at, quiz.at) === "incoming") byId.set(quiz.id, quiz);
   }
   return [...byId.values()].sort((a, b) => a.at.localeCompare(b.at));
+}
+
+function mergeSpeaks(base: SpeakAttempt[], incoming: SpeakAttempt[]): SpeakAttempt[] {
+  const byId = new Map<string, SpeakAttempt>();
+  for (const attempt of base) byId.set(attempt.id, attempt);
+  for (const attempt of incoming) {
+    const previous = byId.get(attempt.id);
+    if (!previous || later(previous.at, attempt.at) === "incoming") byId.set(attempt.id, attempt);
+  }
+  return [...byId.values()].sort((a, b) => a.at.localeCompare(b.at)).slice(-500);
 }
 
 function mergeMoves(base: Record<string, MockMove>, incoming: Record<string, MockMove>): Record<string, MockMove> {

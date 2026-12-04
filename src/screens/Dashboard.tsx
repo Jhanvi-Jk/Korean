@@ -68,6 +68,7 @@ export function Dashboard() {
         ))}
       </section>
       <QuizTrend quizzes={state.quizzes} />
+      <SpeakingStat count={state.speaks.length} average={speakingAverage(state.speaks)} />
       <a href="#/reports" className="block text-sm font-bold text-pine">
         Mock report history
       </a>
@@ -82,6 +83,31 @@ const SKILL_COLOR: Record<QuizSkill, string> = {
   listening: "#8a6a1f",
   reading: "#1d4e89",
 };
+
+function speakingAverage(speaks: { score: number }[]): number | null {
+  const recent = speaks.slice(-10);
+  if (recent.length === 0) return null;
+  return Math.round(recent.reduce((sum, attempt) => sum + attempt.score, 0) / recent.length);
+}
+
+function SpeakingStat({ count, average }: { count: number; average: number | null }) {
+  return (
+    <section className="rounded-3xl border border-line bg-paper-2 p-4">
+      <h2 className="font-bold">Speaking</h2>
+      {average == null ? (
+        <p className="mt-2 text-sm text-muted">No speaking tries yet. Record a line and the average of the last ten shows here.</p>
+      ) : (
+        <p className="mt-2 text-2xl font-bold tabular">
+          {average}
+          <span className="text-base font-normal text-muted"> average · {count} saved</span>
+        </p>
+      )}
+      <a href="#/speak" className="mt-2 inline-block text-sm font-bold text-pine">
+        Practice speaking
+      </a>
+    </section>
+  );
+}
 
 function QuizTrend({ quizzes }: { quizzes: QuizAttempt[] }) {
   const recent = quizzes.slice(-10);

@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useRoute } from "../lib/route";
 import { quizTitle, seedsFor } from "../lib/quiz-source";
+import { hangulSyllables } from "../lib/hangul";
 import { buildQuiz, quizScore } from "../lib/quiz";
 import { uid, localISO } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
@@ -113,7 +114,20 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
         <p className="mt-2 text-sm leading-relaxed text-muted">
           Misses went into the mistake log. Tagged words and grammar were marked Again, so they come back in about ten minutes.
         </p>
-        <a href="#/" className="mt-4 inline-block font-bold text-pine">
+        <a
+          href="#/speak?quiz=1"
+          className="mt-4 block font-bold text-pine"
+          onClick={() => {
+            const lines = items
+              .map((entry) => entry.audioKo || entry.promptKo || "")
+              .filter((line) => hangulSyllables(line).length >= 2)
+              .slice(0, 3);
+            if (lines.length) sessionStorage.setItem("speak-quiz", JSON.stringify(lines));
+          }}
+        >
+          Say 2 or 3 of these
+        </a>
+        <a href="#/" className="mt-3 inline-block font-bold text-pine">
           Back to today
         </a>
       </div>

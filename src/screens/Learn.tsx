@@ -14,6 +14,7 @@ export function LearnHome() {
     { href: "#/audio", title: "Audio lessons", detail: "English, pause, Korean", meta: `${lessons.length} lessons` },
     { href: "#/read", title: "Reading", detail: "Notices, blanks, order, essays", meta: `${readings.length} texts` },
     { href: "#/listen", title: "Listening", detail: "Pictures, places, talks", meta: `${listenings.length} sets` },
+    { href: "#/speak", title: "Speak", detail: "Record and check the Hangul", meta: "Mic stays here" },
   ];
   return (
     <div>
