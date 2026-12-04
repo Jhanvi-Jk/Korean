@@ -90,6 +90,7 @@ function ChoiceMock({ mock }: { mock: MockSection }) {
           existing.lapses += 1;
           existing.chosen = choice;
           existing.resolved = false;
+          existing.at = new Date().toISOString();
         } else {
           mistakes.push({
             id: mistakeId,

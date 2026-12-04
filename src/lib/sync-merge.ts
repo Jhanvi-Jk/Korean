@@ -1,0 +1,104 @@
+import type { CardState } from "./srs";
+import type { Activity, Mistake, Persisted, WritingDraft } from "./persist";
+
+/**
+ * Merge two copies of progress.
+ * `incoming` is the copy that just arrived (the other device, or this device pushing).
+ * Ties go to `incoming`.
+ *
+ * Cards: one record per id, newest `last` review wins.
+ * Mistakes and activities: union by id, newest `at` wins when both have it.
+ * Completed plan checks: union. A finished task stays finished.
+ * Writings and lesson steps: newest text, furthest step.
+ * Settings: newest `settingsAt` wins.
+ */
+export function mergeProgress(base: Persisted, incoming: Persisted): Persisted {
+  return {
+    version: 1,
+    settings: later(base.settingsAt, incoming.settingsAt) === "incoming" ? incoming.settings : base.settings,
+    settingsAt: later(base.settingsAt, incoming.settingsAt) === "incoming" ? incoming.settingsAt : base.settingsAt,
+    cards: mergeCards(base.cards, incoming.cards),
+    activities: mergeActivities(base.activities, incoming.activities),
+    mistakes: mergeMistakes(base.mistakes, incoming.mistakes),
+    writings: mergeWritings(base.writings, incoming.writings),
+    checks: mergeChecks(base.checks, incoming.checks),
+    lessonStep: mergeSteps(base.lessonStep, incoming.lessonStep),
+  };
+}
+
+function later(baseAt: string | undefined, incomingAt: string | undefined): "base" | "incoming" {
+  const base = baseAt ?? "";
+  const next = incomingAt ?? "";
+  if (next > base) return "incoming";
+  if (base > next) return "base";
+  return "incoming";
+}
+
+function mergeCards(
+  base: Record<string, CardState>,
+  incoming: Record<string, CardState>,
+): Record<string, CardState> {
+  const ids = new Set([...Object.keys(base), ...Object.keys(incoming)]);
+  const cards: Record<string, CardState> = {};
+  for (const id of ids) {
+    const left = base[id];
+    const right = incoming[id];
+    if (left && right) cards[id] = later(left.last, right.last) === "incoming" ? right : left;
+    else if (right) cards[id] = right;
+    else if (left) cards[id] = left;
+  }
+  return cards;
+}
+
+function mergeMistakes(base: Mistake[], incoming: Mistake[]): Mistake[] {
+  const byId = new Map<string, Mistake>();
+  for (const mistake of base) byId.set(mistake.id, mistake);
+  for (const mistake of incoming) {
+    const previous = byId.get(mistake.id);
+    if (!previous || later(previous.at, mistake.at) === "incoming") byId.set(mistake.id, mistake);
+  }
+  return [...byId.values()].sort((a, b) => a.at.localeCompare(b.at));
+}
+
+function mergeActivities(base: Activity[], incoming: Activity[]): Activity[] {
+  const byId = new Map<string, Activity>();
+  for (const activity of base) byId.set(activity.id, activity);
+  for (const activity of incoming) {
+    const previous = byId.get(activity.id);
+    if (!previous || later(previous.at, activity.at) === "incoming") byId.set(activity.id, activity);
+  }
+  return [...byId.values()].sort((a, b) => a.at.localeCompare(b.at)).slice(-2000);
+}
+
+function mergeWritings(
+  base: Record<string, WritingDraft>,
+  incoming: Record<string, WritingDraft>,
+): Record<string, WritingDraft> {
+  const ids = new Set([...Object.keys(base), ...Object.keys(incoming)]);
+  const writings: Record<string, WritingDraft> = {};
+  for (const id of ids) {
+    const left = base[id];
+    const right = incoming[id];
+    if (left && right) writings[id] = later(left.updated, right.updated) === "incoming" ? right : left;
+    else if (right) writings[id] = right;
+    else if (left) writings[id] = left;
+  }
+  return writings;
+}
+
+function mergeChecks(base: Record<string, boolean>, incoming: Record<string, boolean>): Record<string, boolean> {
+  const checks: Record<string, boolean> = {};
+  for (const [key, value] of Object.entries(base)) checks[key] = value;
+  for (const [key, value] of Object.entries(incoming)) {
+    checks[key] = Boolean(checks[key] || value);
+  }
+  return checks;
+}
+
+function mergeSteps(base: Record<string, number>, incoming: Record<string, number>): Record<string, number> {
+  const steps: Record<string, number> = { ...base };
+  for (const [key, value] of Object.entries(incoming)) {
+    steps[key] = Math.max(steps[key] ?? 0, value);
+  }
+  return steps;
+}

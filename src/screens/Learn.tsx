@@ -17,8 +17,8 @@ export function LearnHome() {
   ];
   return (
     <div>
-      <PageIntro kicker="학습" title="Learn" body="One thumb. Start the thing today's plan named, or pick a shelf." />
-      <div className="space-y-2">
+      <PageIntro kicker="학습" title="Learn" body="Start the thing today's plan named, or pick a shelf." />
+      <div className="grid gap-2 sm:grid-cols-2">
         {items.map((item) => (
           <a key={item.href} href={item.href} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
             <span className="flex items-center justify-between">
@@ -73,7 +73,7 @@ export function VocabList() {
         ))}
       </div>
       <p className="mb-2 text-xs text-muted">{rows.length} shown</p>
-      <div className="space-y-2">
+      <div className="grid gap-2 md:grid-cols-2">
         {rows.slice(0, 80).map((item) => (
           <button key={item.id} type="button" onClick={() => setOpen(item.id)} className="block w-full rounded-2xl border border-line bg-paper-2 px-3 py-3 text-left">
             <span className="flex items-center justify-between gap-2">

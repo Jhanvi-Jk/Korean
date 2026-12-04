@@ -1,4 +1,5 @@
 import { Shell } from "./components/Shell";
+import { AccountProvider } from "./lib/account";
 import { useRoute } from "./lib/route";
 import { StoreProvider } from "./lib/store";
 import { AudioList, AudioPlayer } from "./screens/Audio";
@@ -50,9 +51,11 @@ function Routes() {
 export default function App() {
   return (
     <StoreProvider>
-      <Shell>
-        <Routes />
-      </Shell>
+      <AccountProvider>
+        <Shell>
+          <Routes />
+        </Shell>
+      </AccountProvider>
     </StoreProvider>
   );
 }

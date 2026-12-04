@@ -84,7 +84,14 @@ export function MistakeRun() {
                 mistakes: prev.mistakes.map((item) => {
                   if (item.id !== mistake.id) return item;
                   const hits = correct ? item.hits + 1 : 0;
-                  return { ...item, hits, lapses: correct ? item.lapses : item.lapses + 1, resolved: hits >= 2, chosen: picked ?? item.chosen };
+                  return {
+                    ...item,
+                    at: new Date().toISOString(),
+                    hits,
+                    lapses: correct ? item.lapses : item.lapses + 1,
+                    resolved: hits >= 2,
+                    chosen: picked ?? item.chosen,
+                  };
                 }),
                 activities: [
                   ...prev.activities,

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { AccountPanel } from "../components/AccountPanel";
 import { planFile } from "../content";
 import { freshState, migrateState } from "../lib/persist";
 import { useStore } from "../lib/store";
@@ -82,7 +83,14 @@ export function Settings() {
   return (
     <div className="space-y-4">
       <BackButton onClick={() => history.back()} />
-      <PageIntro title="On this phone" body="Progress stays in IndexedDB, with a localStorage copy. Nothing is sent to a server." />
+      <PageIntro
+        title="On this device"
+        body="Progress stays in IndexedDB, with a localStorage copy. Sign in if you want the same deck on your phone and your laptop."
+      />
+      <div className="rounded-3xl border border-line bg-paper-2 p-4">
+        <h2 className="mb-3 font-bold">Account</h2>
+        <AccountPanel />
+      </div>
       <label className="block text-sm font-bold">
         Name, optional
         <input

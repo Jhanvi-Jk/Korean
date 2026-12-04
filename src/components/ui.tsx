@@ -90,7 +90,7 @@ export function Sheet({ title, onClose, children }: { title: string; onClose: ()
   return (
     <div className="fixed inset-0 z-40">
       <button type="button" className="absolute inset-0 bg-ink/40" aria-label="Close" onClick={onClose} />
-      <div className="absolute bottom-0 left-1/2 max-h-[80dvh] w-full max-w-md -translate-x-1/2 overflow-y-auto rounded-t-3xl bg-paper p-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
+      <div className="absolute inset-x-0 bottom-0 max-h-[80dvh] overflow-y-auto rounded-t-3xl bg-paper p-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))] md:inset-x-auto md:top-1/2 md:bottom-auto md:left-1/2 md:w-full md:max-w-lg md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-3xl">
         <div className="mb-3 flex items-center justify-between gap-3">
           <h2 className="text-lg font-bold">{title}</h2>
           <button type="button" onClick={onClose} className="min-h-11 px-2 text-sm font-bold text-muted">

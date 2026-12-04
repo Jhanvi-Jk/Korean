@@ -32,6 +32,7 @@ export default defineConfig({
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,ico,woff2,webmanifest}"],
         navigateFallback: "index.html",
+        navigateFallbackDenylist: [/^\/\.netlify\//],
       },
     }),
   ],

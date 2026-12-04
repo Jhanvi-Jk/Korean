@@ -5,7 +5,11 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Hash routes stay on "/", but this keeps a direct path refresh on the app shell.
+[functions]
+  directory = "netlify/functions"
+
+# The platform serves /.netlify/functions/* and /.netlify/identity/* itself.
+# This fallback is only for the app's own paths.
 [[redirects]]
   from = "/*"
   to = "/index.html"

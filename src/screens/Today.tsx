@@ -14,7 +14,8 @@ export function Today() {
   const done = dayDone(state, today);
 
   return (
-    <div className="space-y-4">
+    <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
+      <div className="space-y-4">
       <section className="rounded-3xl bg-ink p-4 text-[#f4efe6]">
         <p className="text-xs font-bold tracking-wide text-[#f0b59a]">PAPER TOPIK · {formatPretty(parseISODate(state.settings.examDate))}</p>
         <p className="mt-2 text-4xl font-bold tabular text-white">{Math.max(left, 0)} days</p>
@@ -72,14 +73,15 @@ export function Today() {
           })}
         </div>
       </section>
+      </div>
       <section>
         <h2 className="mb-2 text-lg font-bold">Skills</h2>
         <div className="space-y-3">
           {bars.map((bar) => (
             <div key={bar.id}>
-              <div className="mb-1 flex items-baseline justify-between gap-2 text-sm">
+              <div className="mb-1 text-sm">
                 <span className="font-bold">{bar.label}</span>
-                <span className="text-muted">{bar.detail}</span>
+                <span className="mt-0.5 block text-muted">{bar.detail}</span>
               </div>
               <Bar value={bar.value} />
             </div>

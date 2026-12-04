@@ -98,7 +98,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     if (!state) return null;
     return {
       state,
-      update: (fn) => setState((prev) => (prev ? fn(prev) : prev)),
+      update: (fn) =>
+        setState((prev) => {
+          if (!prev) return prev;
+          const next = fn(prev);
+          if (next.settings !== prev.settings && next.settingsAt === prev.settingsAt) {
+            return { ...next, settingsAt: new Date().toISOString() };
+          }
+          return next;
+        }),
       replace: (next) => setState(migrateState(next)),
     };
   }, [state]);

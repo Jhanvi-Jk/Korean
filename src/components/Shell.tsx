@@ -1,8 +1,9 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { useRoute } from "../lib/route";
-import { reviewSnapshot, streakCount } from "../lib/progress";
-import { useStore } from "../lib/store";
+import { useAccount } from "../lib/account";
 import { localISO } from "../lib/dates";
+import { reviewSnapshot, streakCount } from "../lib/progress";
+import { useRoute } from "../lib/route";
+import { useStore } from "../lib/store";
 import { cx } from "./ui";
 
 const tabs = [
@@ -12,7 +13,10 @@ const tabs = [
     href: "#/learn",
     label: "학습",
     en: "Learn",
-    match: (path: string) => ["/learn", "/vocab", "/grammar", "/audio", "/read", "/listen", "/study"].some((item) => path === item || path.startsWith(`${item}/`)),
+    match: (path: string) =>
+      ["/learn", "/vocab", "/grammar", "/audio", "/read", "/listen", "/study"].some(
+        (item) => path === item || path.startsWith(`${item}/`),
+      ),
   },
   {
     id: "review",
@@ -33,13 +37,15 @@ const tabs = [
     href: "#/more",
     label: "더보기",
     en: "More",
-    match: (path: string) => ["/more", "/plan", "/settings", "/mock", "/structure"].some((item) => path === item || path.startsWith(`${item}/`)),
+    match: (path: string) =>
+      ["/more", "/plan", "/settings", "/mock", "/structure"].some((item) => path === item || path.startsWith(`${item}/`)),
   },
 ];
 
 export function Shell({ children }: { children: ReactNode }) {
   const { path } = useRoute();
   const { state } = useStore();
+  const account = useAccount();
   const [online, setOnline] = useState(() => navigator.onLine);
   const streak = streakCount(state);
   const { due } = reviewSnapshot(state);
@@ -60,12 +66,41 @@ export function Shell({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <div className="min-h-dvh bg-[#e7e1d6] text-ink">
-      <div className="mx-auto min-h-dvh w-full max-w-md bg-paper pb-[calc(5.5rem+env(safe-area-inset-bottom))]">
-        <header className="sticky top-0 z-20 flex items-center justify-between border-b border-line bg-paper/95 px-4 py-3 backdrop-blur">
-          <a href="#/" className="text-lg font-bold">
+    <div className="min-h-dvh bg-paper text-ink">
+      <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-line bg-paper-2 px-4 py-6 md:flex">
+        <a href="#/" className="text-2xl font-bold">
+          한걸음
+        </a>
+        <p className="mt-1 text-sm text-muted">TOPIK, one step a day</p>
+        <nav className="mt-8 flex flex-1 flex-col gap-1">
+          {tabs.map((tab) => {
+            const on = tab.match(path);
+            return (
+              <a
+                key={tab.id}
+                href={tab.href}
+                className={cx(
+                  "rounded-2xl px-3 py-3 text-sm",
+                  on ? "bg-[#fde7dc] font-bold text-persimmon-deep" : "text-ink hover:bg-paper",
+                )}
+              >
+                <span className="block">{tab.en}</span>
+                <span className="text-xs text-muted">{tab.label}</span>
+              </a>
+            );
+          })}
+        </nav>
+        <a href="#/settings" className="rounded-2xl border border-line bg-paper px-3 py-3 text-sm">
+          <span className="block font-bold">{account.email || "Sign in to sync"}</span>
+          <span className="mt-1 block text-xs text-muted">{account.user ? account.syncLabel : "Optional account"}</span>
+        </a>
+      </aside>
+      <div className="min-h-dvh md:pl-60">
+        <header className="sticky top-0 z-20 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-3 backdrop-blur md:px-8">
+          <a href="#/" className="text-lg font-bold md:hidden">
             한걸음
           </a>
+          <p className="hidden text-sm text-muted md:block">{account.user ? account.syncLabel : "Saved on this device"}</p>
           <div className="flex items-center gap-2 text-xs font-bold">
             <span className={cx("rounded-full px-2 py-1", online ? "bg-pine-soft text-pine" : "bg-gold-soft text-gold")}>
               {online ? "Online" : "Offline"}
@@ -74,15 +109,20 @@ export function Shell({ children }: { children: ReactNode }) {
             {due > 0 ? <span className="rounded-full bg-sky-soft px-2 py-1 text-sky">{due} due</span> : null}
           </div>
         </header>
-        <main className="px-4 pt-4">{children}</main>
-        <nav className="fixed bottom-0 left-1/2 z-30 grid w-full max-w-md -translate-x-1/2 grid-cols-5 border-t border-line bg-paper-2 pb-[env(safe-area-inset-bottom)]">
+        <main className="mx-auto w-full max-w-3xl px-4 pt-4 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:px-8 md:pb-16">
+          {children}
+        </main>
+        <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-paper-2 pb-[env(safe-area-inset-bottom)] md:hidden">
           {tabs.map((tab) => {
             const on = tab.match(path);
             return (
               <a
                 key={tab.id}
                 href={tab.href}
-                className={cx("flex min-h-16 flex-col items-center justify-center text-xs", on ? "font-bold text-persimmon-deep" : "text-muted")}
+                className={cx(
+                  "flex min-h-16 flex-col items-center justify-center text-xs",
+                  on ? "font-bold text-persimmon-deep" : "text-muted",
+                )}
               >
                 <span className="text-sm">{tab.label}</span>
                 <span>{tab.en}</span>

@@ -50,6 +50,8 @@ export interface Settings {
 export interface Persisted {
   version: 1;
   settings: Settings;
+  /** When settings were last changed on a device. Used when merging accounts. */
+  settingsAt?: string;
   cards: Record<string, CardState>;
   activities: Activity[];
   mistakes: Mistake[];
@@ -90,6 +92,7 @@ export function migrateState(raw: unknown): Persisted {
     ...record,
     version: 1,
     settings: { ...base.settings, ...(record.settings ?? {}) },
+    settingsAt: record.settingsAt,
     cards: record.cards ?? {},
     activities: Array.isArray(record.activities) ? record.activities : [],
     mistakes: Array.isArray(record.mistakes) ? record.mistakes : [],
