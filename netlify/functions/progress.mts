@@ -1,5 +1,5 @@
-import { getDatabase } from "@netlify/database";
-import { getUser } from "@netlify/identity";
+import { getStore } from "@netlify/blobs";
+import { claimsFrom, progressKey } from "./accounts.ts";
 import { migrateState, type Persisted } from "../../src/lib/persist.ts";
 import { mergeProgress } from "../../src/lib/sync-merge.ts";
 
@@ -7,11 +7,8 @@ export default async (req: Request) => {
   if (req.method !== "PUT") {
     return Response.json({ error: "Use PUT with the progress JSON." }, { status: 405 });
   }
-
-  const user = await getUser();
-  if (!user?.id) {
-    return Response.json({ error: "Sign in to sync." }, { status: 401 });
-  }
+  const claims = await claimsFrom(req);
+  if (!claims) return Response.json({ error: "Sign in again to sync." }, { status: 401 });
 
   let body: unknown;
   try {
@@ -20,49 +17,28 @@ export default async (req: Request) => {
     return Response.json({ error: "Progress JSON was not readable." }, { status: 400 });
   }
   const incoming = migrateState(body);
-
   try {
-    const merged = await mergeAndStore(user.id, incoming);
+    const merged = await mergeAndStore(claims.sub, incoming);
     return Response.json(merged);
-  } catch (error) {
-    const detail = error instanceof Error ? error.message : "";
-    const ready = !/not been configured|database not found|ECONNREFUSED/i.test(detail);
-    return Response.json(
-      {
-        error: ready
-          ? "Progress could not be saved."
-          : "Netlify Database is not ready yet. Enable it on a credit-based plan and redeploy.",
-      },
-      { status: 503 },
-    );
+  } catch {
+    return Response.json({ error: "Progress could not be saved." }, { status: 503 });
   }
 };
 
 async function mergeAndStore(userId: string, incoming: Persisted): Promise<Persisted> {
-  const db = getDatabase();
-  const client = await db.pool.connect();
-  try {
-    await client.query("BEGIN");
-    const existing = await client.query<{ payload: unknown }>(
-      "SELECT payload FROM progress WHERE user_id = $1 FOR UPDATE",
-      [userId],
-    );
-    const row = existing.rows[0];
-    const remote = row ? migrateState(row.payload) : null;
-    const merged = remote ? mergeProgress(remote, incoming) : incoming;
-    await client.query(
-      `INSERT INTO progress (user_id, payload, updated_at)
-       VALUES ($1, $2::jsonb, NOW())
-       ON CONFLICT (user_id)
-       DO UPDATE SET payload = EXCLUDED.payload, updated_at = NOW()`,
-      [userId, JSON.stringify(merged)],
-    );
-    await client.query("COMMIT");
-    return merged;
-  } catch (error) {
-    await client.query("ROLLBACK");
-    throw error;
-  } finally {
-    client.release();
+  const blobs = getStore({ name: "hangyeoreum", consistency: "strong" });
+  const key = progressKey(userId);
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    const entry = await blobs.getWithMetadata(key, { type: "json", consistency: "strong" });
+    if (entry === null) {
+      const created = await blobs.setJSON(key, incoming, { onlyIfNew: true });
+      if (created.modified) return incoming;
+      continue;
+    }
+    const remote = migrateState(entry.data);
+    const merged = mergeProgress(remote, incoming);
+    const saved = await blobs.setJSON(key, merged, { onlyIfMatch: entry.etag });
+    if (saved.modified) return merged;
   }
+  throw new Error("progress conflict");
 }

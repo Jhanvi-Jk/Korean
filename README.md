@@ -2,6 +2,8 @@
 
 A phone-first study app for the paper TOPIK. It is built for a learner who already reads Hangul, is starting from beginner level in December 2026, and sits the paper test on **Sunday 11 July 2027**. The aim is level 4. Level 3 is the floor.
 
+The live app is https://hangeoreum-topik.netlify.app.
+
 Everything stays on the phone. There is no account and no server. Progress is stored in IndexedDB, with a localStorage copy, and can be exported or imported as JSON.
 
 ## Run it
@@ -112,26 +114,14 @@ Sign-in is optional. With no account, the deck stays on that device. With an acc
 
 Sync runs after you log in, when the app opens or the window is focused, and about a second after a change. Offline, the device copy is the one you study from. The next time you are online and signed in, that copy is merged.
 
-Signing in uses Netlify Identity. The progress row is in Netlify Database, written by a function at `/.netlify/functions/progress`. Identity sets a secure cookie, so login works on the HTTPS site, not on a plain `http://localhost` preview.
+Signing in is email and password, handled by `/.netlify/functions/auth`. Passwords are hashed with scrypt and a per-user salt. The session token is an HMAC. If `AUTH_SECRET` is not set, the function generates one on first use and stores it in Netlify Blobs. Accounts and progress live in the same Blobs store, read with strong consistency. Creating an account shows a recovery code once. There is no email reset. Nothing has to be switched on in the Netlify dashboard.
 
 ## Deploy on Netlify
 
-Connect the Git repository. `netlify.toml` already sets the build command to `npm run build`, the publish directory to `dist`, and the functions directory to `netlify/functions`. A Git deploy is the one that publishes the static app, the progress function, and the database migration together.
+Connect the Git repository, or upload with the Netlify MCP deploy. `netlify.toml` sets the build command to `npm run build`, the publish directory to `dist`, and the functions directory to `netlify/functions`.
 
-Dragging the `dist` folder onto Netlify Drop publishes the pages only. Sign-in and sync need the Git deploy.
+Dragging the `dist` folder onto Netlify Drop publishes the pages only. Sign-in and sync need the functions.
 
-Nothing in this repo needs a hand-written environment variable. Do not commit `NETLIFY_DB_URL` or any token. `.netlify/` is gitignored.
+Nothing in this repo needs a hand-written environment variable. An optional `AUTH_SECRET` overrides the generated signing key. Do not commit that value. `.netlify/` is gitignored.
 
-### Turn these on
-
-1. **Identity.** Open `https://app.netlify.com/projects/<your-site>/identity` and choose **Enable Identity**. This is dashboard-only. There is no API to switch it on from the repo.
-   - Registration: **Open**, so she can create her own account. Invite-only means the sign-up form cannot create one.
-   - Email confirmation is on unless you check **autoconfirm** under Identity → Emails. With confirmation on, she opens the link in the message, which returns to this site and finishes the account. With autoconfirm, she is signed in as soon as she submits the form.
-   - Google, GitHub, GitLab, and Bitbucket are optional. Enable one under Identity → Registration → External providers. The app shows a button only for providers that are turned on. Put any client id and secret in that settings screen, not in the code.
-   - Identity sends mail from `no-reply@netlify.com` unless the site is on a Pro plan with custom SMTP.
-2. **Database.** `@netlify/database` is installed, which is what tells Netlify to provision Postgres on deploy. The account needs a **credit-based plan**. The table is created by `netlify/database/migrations/20261204120000_create_progress.sql`, applied before the deploy is published. You do not create the table by hand, and you do not set the connection string. Netlify injects `NETLIFY_DB_URL` for the function.
-3. **HTTPS.** Identity cookies are secure cookies. Use the `https://….netlify.app` address (or a custom domain with SSL). A local `http://` preview can study offline, but it cannot complete login.
-
-After the first successful production deploy, open the site, choose **More → Settings**, and create the account. Then open the same site on the other device and log in with that email. The deck merges.
-
-If the function answers that the database is not ready, the plan does not include Netlify Database yet. The app still studies on one device. The Identity page is the place to confirm registration and email confirmation if the sign-up form itself fails.
+After deploy, open https://hangeoreum-topik.netlify.app, choose **More → Settings**, and create the account. Write down the recovery code. Then open the same site on the other device and log in with that email. The deck merges.

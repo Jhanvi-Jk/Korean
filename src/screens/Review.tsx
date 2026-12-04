@@ -19,9 +19,9 @@ export function ReviewHome() {
         body="Cards use SM-2. A miss comes back in about ten minutes. A good recall waits a day, then about six. Missed test questions stay here until you get them right twice."
       />
       <div className="space-y-2">
-        <a href="#/study/mix" className="block rounded-3xl bg-ink px-4 py-4 text-white">
+        <a href="#/study/mix" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
           <span className="block text-lg font-bold">Review due cards</span>
-          <span className="text-sm text-[#f4efe6]">{due === 0 ? "None due. The session can still introduce a few." : `${due} due now`}</span>
+          <span className="text-sm text-on-brand/90">{due === 0 ? "None due. The session can still introduce a few." : `${due} due now`}</span>
         </a>
         <a href="#/mistakes" className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
           <span className="block text-lg font-bold">Mistake log</span>

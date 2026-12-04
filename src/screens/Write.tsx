@@ -83,7 +83,7 @@ function DrillPad({ drill }: { drill: Drill }) {
                 <button
                   key={`${word}-${index}`}
                   type="button"
-                  className="rounded-full bg-ink px-3 py-2 text-sm font-bold text-white"
+                  className="rounded-full bg-brand px-3 py-2 text-sm font-bold text-on-brand"
                   onClick={() => setPicked((prev) => prev.filter((_, item) => item !== index))}
                 >
                   {word}

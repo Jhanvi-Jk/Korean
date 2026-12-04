@@ -94,7 +94,7 @@ export function QuestionBlock({
                 "min-h-14 rounded-2xl border px-3 py-2 text-left text-sm",
                 correct && "border-pine bg-pine-soft",
                 wrong && "border-danger bg-[#fde8ee]",
-                !correct && !wrong && picked && "border-persimmon bg-[#fde7dc]",
+                !correct && !wrong && picked && "border-persimmon bg-seal",
                 !picked && !correct && "border-line bg-paper-2",
               )}
             >

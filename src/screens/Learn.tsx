@@ -66,7 +66,7 @@ export function VocabList() {
             key={item}
             type="button"
             onClick={() => setLevel(item)}
-            className={`min-h-10 rounded-full px-3 text-sm font-bold ${level === item ? "bg-ink text-white" : "bg-paper-2"}`}
+            className={`min-h-10 rounded-full px-3 text-sm font-bold ${level === item ? "bg-brand text-on-brand" : "bg-paper-2"}`}
           >
             {item === 0 ? "All" : `L${item}`}
           </button>

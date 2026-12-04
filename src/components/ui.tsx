@@ -8,7 +8,7 @@ export function levelTone(level: number): string {
   if (level <= 1) return "bg-pine-soft text-pine";
   if (level === 2) return "bg-sky-soft text-sky";
   if (level === 3) return "bg-gold-soft text-gold";
-  return "bg-[#fde7dc] text-persimmon-deep";
+  return "bg-seal text-persimmon-deep";
 }
 
 export function Chip({ children, className }: { children: ReactNode; className?: string }) {
@@ -89,7 +89,7 @@ export function EmptyState({ title, body, action }: { title: string; body: strin
 export function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   return (
     <div className="fixed inset-0 z-40">
-      <button type="button" className="absolute inset-0 bg-ink/40" aria-label="Close" onClick={onClose} />
+      <button type="button" className="absolute inset-0 bg-brand/40" aria-label="Close" onClick={onClose} />
       <div className="absolute inset-x-0 bottom-0 max-h-[80dvh] overflow-y-auto rounded-t-3xl bg-paper p-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))] md:inset-x-auto md:top-1/2 md:bottom-auto md:left-1/2 md:w-full md:max-w-lg md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-3xl">
         <div className="mb-3 flex items-center justify-between gap-3">
           <h2 className="text-lg font-bold">{title}</h2>

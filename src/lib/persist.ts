@@ -48,6 +48,8 @@ export interface Settings {
   showRoman: boolean;
   cardDirection: "ko-en" | "en-ko";
   examMode: boolean;
+  theme: "light" | "dark";
+  sound: boolean;
 }
 
 export interface QuizAttempt {
@@ -85,6 +87,8 @@ export const defaultSettings = (): Settings => ({
   showRoman: false,
   cardDirection: "ko-en",
   examMode: false,
+  theme: "light",
+  sound: true,
 });
 
 export function freshState(): Persisted {

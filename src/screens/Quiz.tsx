@@ -5,6 +5,7 @@ import { buildQuiz, quizScore } from "../lib/quiz";
 import { uid, localISO } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
 import { loadVoices, pickVoices, speakText } from "../lib/speech";
+import { playTone } from "../lib/sound";
 import { useStore } from "../lib/store";
 import { BackButton, Button, EmptyState } from "../components/ui";
 
@@ -149,12 +150,12 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
           const show = checked && (choiceIndex === item.answer || selected);
           const tone = !checked
             ? selected
-              ? "border-persimmon bg-[#fde7dc]"
+              ? "border-persimmon bg-seal"
               : "border-line bg-paper-2"
             : choiceIndex === item.answer
               ? "border-pine bg-pine-soft"
               : selected
-                ? "border-danger bg-[#fde7dc]"
+                ? "border-danger bg-seal"
                 : "border-line bg-paper-2";
           return (
             <button
@@ -175,6 +176,7 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
         disabled={picked == null}
         onClick={() => {
           if (!checked) {
+            playTone(state.settings.sound, picked === item.answer ? "ok" : "miss");
             setChecked(true);
             return;
           }

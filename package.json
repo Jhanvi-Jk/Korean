@@ -5,16 +5,17 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 47321 --strictPort",
-    "check": "node scripts/check-content.mjs && node --experimental-strip-types scripts/check-sync.ts && node --experimental-strip-types scripts/check-exam.ts && node --experimental-strip-types scripts/check-quiz.ts",
+    "check": "node scripts/check-content.mjs && node --experimental-strip-types scripts/check-sync.ts && node --experimental-strip-types scripts/check-exam.ts && node --experimental-strip-types scripts/check-quiz.ts && node --experimental-strip-types scripts/check-session.ts",
     "build": "node scripts/check-content.mjs && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview --host 0.0.0.0 --port 47321 --strictPort"
   },
   "dependencies": {
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/gaegu": "^5.3.0",
     "@fontsource/noto-sans-kr": "^5.3.1",
-    "@netlify/database": "^2.0.4",
+    "@netlify/blobs": "^11.1.12",
     "@netlify/functions": "^6.1.2",
-    "@netlify/identity": "^2.0.1",
     "idb": "^8.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

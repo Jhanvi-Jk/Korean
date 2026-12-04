@@ -8,7 +8,7 @@
 [functions]
   directory = "netlify/functions"
 
-# The platform serves /.netlify/functions/* and /.netlify/identity/* itself.
+# The platform serves /.netlify/functions/* itself.
 # This fallback is only for the app's own paths.
 [[redirects]]
   from = "/*"

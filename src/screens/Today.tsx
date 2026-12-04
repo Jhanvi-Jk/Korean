@@ -4,6 +4,8 @@ import { buildDay } from "../lib/plan";
 import { dayDone, skillBars, taskComplete } from "../lib/progress";
 import { useStore } from "../lib/store";
 import { MockAgenda } from "../components/MockAgenda";
+import { Mascot } from "../components/Mascot";
+import { playTone } from "../lib/sound";
 import { Bar, Card, Chip, cx } from "../components/ui";
 
 export function Today() {
@@ -17,21 +19,24 @@ export function Today() {
   return (
     <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
       <div className="space-y-4">
-      <section className="rounded-3xl bg-ink p-4 text-[#f4efe6]">
-        <p className="text-xs font-bold tracking-wide text-[#f0b59a]">PAPER TOPIK · {formatPretty(parseISODate(state.settings.examDate))}</p>
-        <p className="mt-2 text-4xl font-bold tabular text-white">{Math.max(left, 0)} days</p>
-        <a href="#/dashboard" className="mt-3 inline-block text-sm font-bold text-[#f0b59a]">
+      <section className="flex items-start gap-3 rounded-3xl bg-brand p-4 text-on-brand">
+        <Mascot mood={done ? "stamp" : "happy"} />
+        <div>
+        <p className="text-xs font-bold tracking-wide text-seal">PAPER TOPIK · {formatPretty(parseISODate(state.settings.examDate))}</p>
+        <p className="mt-2 text-4xl font-bold tabular">{Math.max(left, 0)} days</p>
+        <a href="#/dashboard" className="mt-3 inline-block text-sm font-bold text-seal">
           See if you are on track
         </a>
-        <p className="mt-2 text-sm leading-relaxed text-[#f4efe6]">
+        <p className="mt-2 text-sm leading-relaxed">
           Aim level {planFile.aimLevel}. Floor level {planFile.floorLevel}.{" "}
           {state.settings.name ? `${state.settings.name}, you` : "You"} already read Hangul. The rest is daily.
         </p>
+        </div>
       </section>
       <Card>
         <div className="flex items-start justify-between gap-3">
           <div>
-            <Chip className="bg-[#fde7dc] text-persimmon-deep">{plan.phaseName}</Chip>
+            <Chip className="bg-seal text-persimmon-deep">{plan.phaseName}</Chip>
             <h1 className="mt-2 text-xl font-bold">{plan.theme}</h1>
             <p className="mt-1 text-sm leading-relaxed text-muted">{plan.detail}</p>
           </div>
@@ -53,10 +58,13 @@ export function Today() {
                   type="button"
                   aria-label={complete ? "Mark not done" : "Mark done"}
                   onClick={() =>
-                    update((prev) => ({
-                      ...prev,
-                      checks: { ...prev.checks, [task.id]: !prev.checks[task.id] },
-                    }))
+                    update((prev) => {
+                      playTone(prev.settings.sound, "stamp");
+                      return {
+                        ...prev,
+                        checks: { ...prev.checks, [task.id]: !prev.checks[task.id] },
+                      };
+                    })
                   }
                   className={cx(
                     "w-12 shrink-0 rounded-2xl border text-lg font-bold",
@@ -78,9 +86,9 @@ export function Today() {
         </div>
       </section>
       {done ? (
-        <a href={`#/quiz/plan/${today}`} className="block rounded-3xl bg-ink px-4 py-4 text-white">
+        <a href={`#/quiz/plan/${today}`} className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
           <span className="block font-bold">Pop quiz for today</span>
-          <span className="text-sm text-[#f4efe6]">5–10 questions on what this day covered.</span>
+          <span className="text-sm">5–10 questions on what this day covered.</span>
         </a>
       ) : null}
       <MockAgenda />

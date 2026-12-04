@@ -3,7 +3,9 @@ import { useAccount } from "../lib/account";
 import { localISO } from "../lib/dates";
 import { reviewSnapshot, streakCount } from "../lib/progress";
 import { useRoute } from "../lib/route";
+import { playTone } from "../lib/sound";
 import { useStore } from "../lib/store";
+import { Mascot, Seal } from "./Mascot";
 import { cx } from "./ui";
 
 const sideExtra = {
@@ -54,11 +56,16 @@ const tabs = [
 
 export function Shell({ children }: { children: ReactNode }) {
   const { path } = useRoute();
-  const { state } = useStore();
+  const { state, update } = useStore();
   const account = useAccount();
   const [online, setOnline] = useState(() => navigator.onLine);
   const streak = streakCount(state);
   const { due } = reviewSnapshot(state);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = state.settings.theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", state.settings.theme === "dark" ? "#241c16" : "#f6ead6");
+  }, [state.settings.theme]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -78,10 +85,13 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-dvh bg-paper text-ink">
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-line bg-paper-2 px-4 py-6 md:flex">
-        <a href="#/" className="text-2xl font-bold">
-          한걸음
+        <a href="#/" className="flex items-center gap-2">
+          <Mascot />
+          <span>
+            <span className="ko-display block text-3xl leading-none">한걸음</span>
+            <span className="text-sm text-muted">one step a day</span>
+          </span>
         </a>
-        <p className="mt-1 text-sm text-muted">TOPIK, one step a day</p>
         <nav className="mt-8 flex flex-1 flex-col gap-1">
           {[tabs[0], sideExtra, ...tabs.slice(1)].map((tab) => {
             const on = tab.match(path);
@@ -91,7 +101,7 @@ export function Shell({ children }: { children: ReactNode }) {
                 href={tab.href}
                 className={cx(
                   "rounded-2xl px-3 py-3 text-sm",
-                  on ? "bg-[#fde7dc] font-bold text-persimmon-deep" : "text-ink hover:bg-paper",
+                  on ? "bg-seal font-bold text-persimmon-deep" : "text-ink hover:bg-paper",
                 )}
               >
                 <span className="block">{tab.en}</span>
@@ -107,15 +117,41 @@ export function Shell({ children }: { children: ReactNode }) {
       </aside>
       <div className="min-h-dvh md:pl-60">
         <header className="sticky top-0 z-20 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-3 backdrop-blur md:px-8">
-          <a href="#/" className="text-lg font-bold md:hidden">
+          <a href="#/" className="ko-display shrink-0 whitespace-nowrap text-2xl leading-none md:hidden">
             한걸음
           </a>
           <p className="hidden text-sm text-muted md:block">{account.user ? account.syncLabel : "Saved on this device"}</p>
-          <div className="flex items-center gap-2 text-xs font-bold">
+          <div className="flex flex-wrap items-center justify-end gap-2 text-xs font-bold">
             <span className={cx("rounded-full px-2 py-1", online ? "bg-pine-soft text-pine" : "bg-gold-soft text-gold")}>
               {online ? "Online" : "Offline"}
             </span>
-            <span className="rounded-full bg-[#fde7dc] px-2 py-1 text-persimmon-deep">{streak} day streak</span>
+            <span className="flex items-center gap-1 rounded-full bg-seal px-2 py-1 text-persimmon-deep">
+              {streak > 0 ? <Seal label="학" /> : null}
+              {streak} day streak
+            </span>
+            <button
+              type="button"
+              className="rounded-full bg-paper-2 px-2 py-1"
+              onClick={() =>
+                update((prev) => ({
+                  ...prev,
+                  settings: { ...prev.settings, theme: prev.settings.theme === "dark" ? "light" : "dark" },
+                }))
+              }
+            >
+              {state.settings.theme === "dark" ? "Light" : "Dark"}
+            </button>
+            <button
+              type="button"
+              className="rounded-full bg-paper-2 px-2 py-1"
+              onClick={() => {
+                const next = !state.settings.sound;
+                update((prev) => ({ ...prev, settings: { ...prev.settings, sound: next } }));
+                playTone(next, "ok");
+              }}
+            >
+              {state.settings.sound ? "Sound on" : "Muted"}
+            </button>
             {due > 0 ? <span className="rounded-full bg-sky-soft px-2 py-1 text-sky">{due} due</span> : null}
           </div>
         </header>

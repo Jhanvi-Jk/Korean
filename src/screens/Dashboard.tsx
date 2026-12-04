@@ -7,7 +7,7 @@ import { PageIntro } from "../components/ui";
 const tone: Record<PaceStatus, string> = {
   "on-track": "bg-pine-soft text-pine",
   "slightly-behind": "bg-gold-soft text-gold",
-  behind: "bg-[#fde7dc] text-persimmon-deep",
+  behind: "bg-seal text-persimmon-deep",
 };
 
 const words: Record<PaceStatus, string> = {

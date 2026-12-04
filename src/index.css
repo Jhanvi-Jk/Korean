@@ -1,39 +1,78 @@
 @import "tailwindcss";
+@import "@fontsource/gaegu/korean-400.css";
+@import "@fontsource/gaegu/korean-700.css";
+@import "@fontsource/gaegu/latin-400.css";
+@import "@fontsource/gaegu/latin-700.css";
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/noto-sans-kr/korean-400.css";
+@import "@fontsource/noto-sans-kr/korean-700.css";
+@import "@fontsource/noto-sans-kr/latin-400.css";
+@import "@fontsource/noto-sans-kr/latin-700.css";
 
-@font-face {
-  font-family: "Noto Sans KR";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("../node_modules/@fontsource/noto-sans-kr/files/noto-sans-kr-korean-400-normal.woff2")
-    format("woff2");
+:root {
+  --paper: #f6ead6;
+  --paper-2: #fff8ee;
+  --ink: #2c2118;
+  --muted: #6d5848;
+  --line: #e4c9a8;
+  --persimmon: #c23b22;
+  --persimmon-deep: #8c2414;
+  --pine: #0f6e78;
+  --pine-soft: #d5eef0;
+  --gold: #8a5a12;
+  --gold-soft: #f8e7c0;
+  --seal: #f6d3c0;
+  --sky: #1e4d6b;
+  --sky-soft: #d7e7f2;
+  --danger: #9f1239;
+  --brand: #0f4c52;
+  --on-brand: #fff8ee;
+  --desk: #e7d3b4;
+  color-scheme: light;
 }
 
-@font-face {
-  font-family: "Noto Sans KR";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("../node_modules/@fontsource/noto-sans-kr/files/noto-sans-kr-korean-700-normal.woff2")
-    format("woff2");
+[data-theme="dark"] {
+  --paper: #241c16;
+  --paper-2: #31261e;
+  --ink: #f6ead8;
+  --muted: #cbb8a2;
+  --line: #4a3b30;
+  --persimmon: #ff8a6a;
+  --persimmon-deep: #ffc2b0;
+  --pine: #8fd8dc;
+  --pine-soft: #1c3d40;
+  --gold: #e7c27a;
+  --gold-soft: #3d3220;
+  --seal: #4a2e28;
+  --sky: #9fd0ea;
+  --sky-soft: #1c3344;
+  --danger: #ff8aa0;
+  --brand: #145c64;
+  --on-brand: #fff8ee;
+  --desk: #1a1410;
+  color-scheme: dark;
 }
 
 @theme {
   --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
-  --color-paper: #f4efe6;
-  --color-paper-2: #fffdf8;
-  --color-ink: #1c1916;
-  --color-muted: #6b645c;
-  --color-line: #e4dccf;
-  --color-persimmon: #e15b2a;
-  --color-persimmon-deep: #9a3412;
-  --color-pine: #1f6b56;
-  --color-pine-soft: #e6f3ee;
-  --color-gold: #8a5a12;
-  --color-gold-soft: #f8efd4;
-  --color-sky: #24597a;
-  --color-sky-soft: #e6f1f7;
-  --color-danger: #9f1239;
+  --font-display: "Fraunces", "Gaegu", "Noto Sans KR", serif;
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-persimmon: var(--persimmon);
+  --color-persimmon-deep: var(--persimmon-deep);
+  --color-pine: var(--pine);
+  --color-pine-soft: var(--pine-soft);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-seal: var(--seal);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+  --color-danger: var(--danger);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
 }
 
 html,
@@ -44,11 +83,14 @@ body,
 
 body {
   margin: 0;
-  color: var(--color-ink);
-  background: #e7e1d6;
+  color: var(--ink);
+  background-color: var(--desk);
+  background-image:
+    radial-gradient(circle at 20% 10%, color-mix(in srgb, var(--persimmon) 12%, transparent), transparent 28%),
+    radial-gradient(circle at 80% 0%, color-mix(in srgb, var(--pine) 16%, transparent), transparent 26%),
+    repeating-linear-gradient(0deg, transparent, transparent 27px, color-mix(in srgb, var(--line) 70%, transparent) 28px);
   font-family: var(--font-sans);
   font-weight: 400;
-  color-scheme: light;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -60,12 +102,23 @@ textarea {
   font-size: 16px;
 }
 
+h1,
+.h-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.ko-display {
+  font-family: "Gaegu", "Noto Sans KR", sans-serif;
+}
+
 * {
   -webkit-tap-highlight-color: transparent;
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-persimmon);
+  outline: 2px solid var(--persimmon);
   outline-offset: 2px;
 }
 
@@ -76,4 +129,54 @@ textarea {
 .ko {
   word-break: keep-all;
   overflow-wrap: anywhere;
+}
+
+button,
+a {
+  transition: transform 120ms ease;
+}
+
+button:active,
+a:active {
+  transform: scale(0.98);
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(2deg);
+  }
+}
+
+@keyframes stamp-in {
+  0% {
+    transform: scale(1.35) rotate(-12deg);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1) rotate(-8deg);
+    opacity: 1;
+  }
+}
+
+.mascot {
+  animation: bob 2.6s ease-in-out infinite;
+  transform-origin: 50% 80%;
+}
+
+.stamp {
+  animation: stamp-in 0.35s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascot,
+  .stamp,
+  button,
+  a {
+    animation: none;
+    transition: none;
+  }
 }

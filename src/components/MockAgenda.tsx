@@ -32,7 +32,7 @@ export function MockAgenda({ focus }: { focus?: string }) {
       {missed.map((slot) => {
         const next = dayAfter(slot.when);
         return (
-          <article key={slot.id} className="rounded-3xl border border-danger bg-[#fde7dc] px-4 py-3">
+          <article key={slot.id} className="rounded-3xl border border-danger bg-seal px-4 py-3">
             <p className="text-xs font-bold text-persimmon-deep">Missed · {formatPretty(parseISODate(slot.when))} · {slot.start}</p>
             <p className="font-bold">{slot.title}</p>
             <p className="text-sm">{slot.detail}</p>

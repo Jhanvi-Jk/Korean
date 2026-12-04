@@ -187,10 +187,10 @@ export function CardSession({ mode }: { mode: Mode }) {
                 key={name}
                 type="button"
                 onClick={() => grade(name)}
-                className="min-h-14 rounded-2xl bg-ink text-sm font-bold text-white"
+                className="min-h-14 rounded-2xl bg-brand text-sm font-bold text-on-brand"
               >
                 {name === "again" ? "Again" : name === "hard" ? "Hard" : name === "good" ? "Good" : "Easy"}
-                <span className="mt-1 block text-[10px] font-normal text-[#f4efe6]">
+                <span className="mt-1 block text-[10px] font-normal text-on-brand">
                   {previewLabel(progress, name, kind)}
                 </span>
               </button>

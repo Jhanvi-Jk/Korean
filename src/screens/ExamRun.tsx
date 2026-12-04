@@ -268,7 +268,7 @@ export function ExamRun({ id }: { id: string }) {
           <p className={`tabular text-2xl font-bold ${left < 60 ? "text-danger" : ""}`}>{clock(left)}</p>
         </div>
         {warning ? (
-          <p className="mt-3 rounded-2xl bg-[#fde7dc] px-3 py-2 text-sm text-persimmon-deep">
+          <p className="mt-3 rounded-2xl bg-seal px-3 py-2 text-sm text-persimmon-deep">
             {warning} Strikes: {strikes.length}. iPhone: Guided Access. Android: screen pinning.
           </p>
         ) : null}
@@ -397,7 +397,7 @@ function QuestionView({
               key={image}
               type="button"
               onClick={() => onChoice(imageIndex)}
-              className={`rounded-2xl border p-2 ${answer?.choice === imageIndex ? "border-persimmon bg-[#fde7dc]" : "border-line bg-paper-2"}`}
+              className={`rounded-2xl border p-2 ${answer?.choice === imageIndex ? "border-persimmon bg-seal" : "border-line bg-paper-2"}`}
             >
               {image.startsWith("http") || image.startsWith("data:") ? (
                 <img src={image} alt="" className="h-20 w-full object-contain" />
@@ -415,7 +415,7 @@ function QuestionView({
               key={`${choice}-${choiceIndex}`}
               type="button"
               onClick={() => onChoice(choiceIndex)}
-              className={`block w-full rounded-2xl border px-3 py-3 text-left text-sm ${answer?.choice === choiceIndex ? "border-persimmon bg-[#fde7dc]" : "border-line bg-paper-2"}`}
+              className={`block w-full rounded-2xl border px-3 py-3 text-left text-sm ${answer?.choice === choiceIndex ? "border-persimmon bg-seal" : "border-line bg-paper-2"}`}
             >
               {choiceIndex + 1}. {choice}
             </button>
