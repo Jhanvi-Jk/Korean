@@ -31,8 +31,11 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,ico,woff2,webmanifest}"],
+        globIgnores: ["**/sw.js"],
+        skipWaiting: true,
+        clientsClaim: true,
         navigateFallback: "index.html",
-        navigateFallbackDenylist: [/^\/\.netlify\//],
+        navigateFallbackDenylist: [/^\/\.netlify\//, /^\/sw\.js$/],
       },
     }),
   ],

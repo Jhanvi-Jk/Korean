@@ -18,6 +18,20 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        var reloading = false;
+        navigator.serviceWorker.addEventListener("controllerchange", function () {
+          if (reloading || sessionStorage.getItem("hangyeoreum-sw-reload") === "1") return;
+          reloading = true;
+          sessionStorage.setItem("hangyeoreum-sw-reload", "1");
+          window.location.reload();
+        });
+        navigator.serviceWorker.getRegistration().then(function (registration) {
+          if (registration) registration.update();
+        });
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
