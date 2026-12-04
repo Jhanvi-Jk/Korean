@@ -1,0 +1,583 @@
+[
+  {
+    "id": "a01",
+    "level": 1,
+    "title": "Hello and your name",
+    "titleKo": "인사와 이름",
+    "minutes": 8,
+    "intro": "Say who you are before you say anything else. English first, then a pause, then Korean.",
+    "items": [
+      {
+        "id": "a01-1",
+        "en": "Hello.",
+        "ko": "안녕하세요.",
+        "rom": "annyeonghaseyo"
+      },
+      {
+        "id": "a01-2",
+        "en": "Nice to meet you.",
+        "ko": "만나서 반가워요.",
+        "rom": "mannaseo bangawoyo"
+      },
+      {
+        "id": "a01-3",
+        "en": "My name is Mina.",
+        "ko": "제 이름은 미나예요.",
+        "rom": "je ireumeun minayeyo",
+        "note": "Swap in your own name."
+      },
+      {
+        "id": "a01-4",
+        "en": "I am a student.",
+        "ko": "저는 학생이에요.",
+        "rom": "jeoneun haksaengieyo"
+      },
+      {
+        "id": "a01-5",
+        "en": "I am a high school student.",
+        "ko": "저는 고등학생이에요.",
+        "rom": "jeoneun godeunghaksaengieyo"
+      },
+      {
+        "id": "a01-6",
+        "en": "I am in 11th grade.",
+        "ko": "저는 고등학교 2학년이에요.",
+        "rom": "jeoneun godeunghakgyo ihangnyeonieyo"
+      },
+      {
+        "id": "a01-7",
+        "en": "What is your name?",
+        "ko": "이름이 뭐예요?",
+        "rom": "ireumi mwoyeyo"
+      },
+      {
+        "id": "a01-8",
+        "en": "See you tomorrow.",
+        "ko": "내일 봐요.",
+        "rom": "naeil bwayo"
+      }
+    ]
+  },
+  {
+    "id": "a02",
+    "level": 1,
+    "title": "I don't know it yet",
+    "titleKo": "아직 몰라요",
+    "minutes": 8,
+    "intro": "Classroom lines you will actually need. Say them before the Korean arrives.",
+    "items": [
+      {
+        "id": "a02-1",
+        "en": "I am learning Korean.",
+        "ko": "한국어를 배워요.",
+        "rom": "hangugeoreul baewoyo"
+      },
+      {
+        "id": "a02-2",
+        "en": "I can read Hangul.",
+        "ko": "한글은 읽을 수 있어요.",
+        "rom": "hangeureun ilgeul su isseoyo"
+      },
+      {
+        "id": "a02-3",
+        "en": "I don't speak well yet.",
+        "ko": "아직 잘 못해요.",
+        "rom": "ajik jal mothaeyo"
+      },
+      {
+        "id": "a02-4",
+        "en": "Please speak slowly.",
+        "ko": "천천히 말해 주세요.",
+        "rom": "cheoncheonhi malhae juseyo"
+      },
+      {
+        "id": "a02-5",
+        "en": "One more time, please.",
+        "ko": "다시 한번 말씀해 주세요.",
+        "rom": "dasi hanbeon malsseumhae juseyo"
+      },
+      {
+        "id": "a02-6",
+        "en": "I understand.",
+        "ko": "알겠어요.",
+        "rom": "algesseoyo"
+      },
+      {
+        "id": "a02-7",
+        "en": "I'm not sure.",
+        "ko": "잘 모르겠어요.",
+        "rom": "jal moreugesseoyo"
+      },
+      {
+        "id": "a02-8",
+        "en": "Thank you.",
+        "ko": "감사합니다.",
+        "rom": "gamsahamnida"
+      }
+    ]
+  },
+  {
+    "id": "a03",
+    "level": 1,
+    "title": "This, that, and the classroom",
+    "titleKo": "교실의 물건",
+    "minutes": 8,
+    "intro": "Point at things you can see. The pause is the recall.",
+    "items": [
+      {
+        "id": "a03-1",
+        "en": "This is a book.",
+        "ko": "이것은 책이에요.",
+        "rom": "igeoseun chaegieyo"
+      },
+      {
+        "id": "a03-2",
+        "en": "That is a notebook.",
+        "ko": "저것은 공책이에요.",
+        "rom": "jeogeoseun gongchaegieyo"
+      },
+      {
+        "id": "a03-3",
+        "en": "The pen is in the bag.",
+        "ko": "펜이 가방에 있어요.",
+        "rom": "peni gabange isseoyo"
+      },
+      {
+        "id": "a03-4",
+        "en": "There is a book on the desk.",
+        "ko": "책상 위에 책이 있어요.",
+        "rom": "chaeksang wie chaegi isseoyo"
+      },
+      {
+        "id": "a03-5",
+        "en": "Please sit here.",
+        "ko": "여기 앉으세요.",
+        "rom": "yeogi anjeuseyo"
+      },
+      {
+        "id": "a03-6",
+        "en": "Please close the door.",
+        "ko": "문을 닫아 주세요.",
+        "rom": "muneul dada juseyo"
+      },
+      {
+        "id": "a03-7",
+        "en": "Where is the bathroom?",
+        "ko": "화장실이 어디예요?",
+        "rom": "hwajangsiri eodiyeyo"
+      },
+      {
+        "id": "a03-8",
+        "en": "I don't have a pencil.",
+        "ko": "연필이 없어요.",
+        "rom": "yeonpili eopseoyo"
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "level": 1,
+    "title": "Going places",
+    "titleKo": "가는 곳",
+    "minutes": 8,
+    "intro": "에 is the destination. 에서 is where the action happens.",
+    "items": [
+      {
+        "id": "a04-1",
+        "en": "I go to school.",
+        "ko": "학교에 가요.",
+        "rom": "hakgyoe gayo"
+      },
+      {
+        "id": "a04-2",
+        "en": "I am at home.",
+        "ko": "집에 있어요.",
+        "rom": "jibe isseoyo"
+      },
+      {
+        "id": "a04-3",
+        "en": "I read at the library.",
+        "ko": "도서관에서 읽어요.",
+        "rom": "doseogwaneseo ilgeoyo"
+      },
+      {
+        "id": "a04-4",
+        "en": "Let's meet in front of the station.",
+        "ko": "역 앞에서 만나요.",
+        "rom": "yeok apeseo mannayo"
+      },
+      {
+        "id": "a04-5",
+        "en": "I go by bus.",
+        "ko": "버스로 가요.",
+        "rom": "beoseuro gayo"
+      },
+      {
+        "id": "a04-6",
+        "en": "The subway is fast.",
+        "ko": "지하철이 빨라요.",
+        "rom": "jihacheori ppallayo"
+      },
+      {
+        "id": "a04-7",
+        "en": "How do I get there?",
+        "ko": "어떻게 가요?",
+        "rom": "eotteoke gayo"
+      },
+      {
+        "id": "a04-8",
+        "en": "I'll wait five minutes.",
+        "ko": "오 분만 기다릴게요.",
+        "rom": "o bunman gidarilgeyo"
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "level": 1,
+    "title": "Time and the week",
+    "titleKo": "시간과 요일",
+    "minutes": 8,
+    "intro": "TOPIK loves times. Say the day, then the hour.",
+    "items": [
+      {
+        "id": "a05-1",
+        "en": "What day is it today?",
+        "ko": "오늘은 무슨 요일이에요?",
+        "rom": "oneureun museun yoirieyo"
+      },
+      {
+        "id": "a05-2",
+        "en": "Today is Friday.",
+        "ko": "오늘은 금요일이에요.",
+        "rom": "oneureun geumyoirieyo"
+      },
+      {
+        "id": "a05-3",
+        "en": "What time is it?",
+        "ko": "지금 몇 시예요?",
+        "rom": "jigeum myeot siyeyo"
+      },
+      {
+        "id": "a05-4",
+        "en": "Class starts at nine.",
+        "ko": "수업은 아홉 시에 시작해요.",
+        "rom": "sueobeun ahop sie sijakaeyo"
+      },
+      {
+        "id": "a05-5",
+        "en": "I get up at seven.",
+        "ko": "일곱 시에 일어나요.",
+        "rom": "ilgop sie ireonayo"
+      },
+      {
+        "id": "a05-6",
+        "en": "See you on Saturday.",
+        "ko": "토요일에 봐요.",
+        "rom": "toyoirie bwayo"
+      },
+      {
+        "id": "a05-7",
+        "en": "I study every day.",
+        "ko": "매일 공부해요.",
+        "rom": "maeil gongbuhaeyo"
+      },
+      {
+        "id": "a05-8",
+        "en": "I have a little time today.",
+        "ko": "오늘은 시간이 조금 있어요.",
+        "rom": "oneureun sigani jogeum isseoyo"
+      }
+    ]
+  },
+  {
+    "id": "a06",
+    "level": 2,
+    "title": "Ordering food",
+    "titleKo": "주문",
+    "minutes": 8,
+    "intro": "Short lines from a school cafeteria or a cafe.",
+    "items": [
+      {
+        "id": "a06-1",
+        "en": "May I see the menu?",
+        "ko": "메뉴 좀 주세요.",
+        "rom": "menyu jom juseyo"
+      },
+      {
+        "id": "a06-2",
+        "en": "I want to drink water.",
+        "ko": "물을 마시고 싶어요.",
+        "rom": "mureul masigo sipeoyo"
+      },
+      {
+        "id": "a06-3",
+        "en": "One juice, please.",
+        "ko": "주스 하나 주세요.",
+        "rom": "juseu hana juseyo"
+      },
+      {
+        "id": "a06-4",
+        "en": "How much is it?",
+        "ko": "얼마예요?",
+        "rom": "eolmayeyo"
+      },
+      {
+        "id": "a06-5",
+        "en": "It is 2,000 won.",
+        "ko": "이천 원이에요.",
+        "rom": "icheon wonieyo"
+      },
+      {
+        "id": "a06-6",
+        "en": "It is delicious.",
+        "ko": "맛있어요.",
+        "rom": "masisseoyo"
+      },
+      {
+        "id": "a06-7",
+        "en": "I will enjoy the meal.",
+        "ko": "잘 먹겠습니다.",
+        "rom": "jal meokgetseumnida"
+      },
+      {
+        "id": "a06-8",
+        "en": "May I pay by card?",
+        "ko": "카드로 계산해도 돼요?",
+        "rom": "kadeuro gyesanhaedo dwaeyo"
+      }
+    ]
+  },
+  {
+    "id": "a07",
+    "level": 2,
+    "title": "Yesterday",
+    "titleKo": "어제",
+    "minutes": 8,
+    "intro": "Past tense. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a07-1",
+        "en": "I met a friend yesterday.",
+        "ko": "어제 친구를 만났어요.",
+        "rom": "eoje chingureul mannasseoyo"
+      },
+      {
+        "id": "a07-2",
+        "en": "I went to the library.",
+        "ko": "도서관에 갔어요.",
+        "rom": "doseogwane gasseoyo"
+      },
+      {
+        "id": "a07-3",
+        "en": "I studied ten words.",
+        "ko": "단어를 열 개 공부했어요.",
+        "rom": "daneoreul yeol gae gongbuhaesseoyo"
+      },
+      {
+        "id": "a07-4",
+        "en": "I was late.",
+        "ko": "늦었어요.",
+        "rom": "neujeosseoyo"
+      },
+      {
+        "id": "a07-5",
+        "en": "I missed the bus.",
+        "ko": "버스를 놓쳤어요.",
+        "rom": "beoseureul nochyeosseoyo"
+      },
+      {
+        "id": "a07-6",
+        "en": "Sorry I am late.",
+        "ko": "늦어서 미안해요.",
+        "rom": "neujeoseo mianhaeyo"
+      },
+      {
+        "id": "a07-7",
+        "en": "I bought a notebook.",
+        "ko": "공책을 샀어요.",
+        "rom": "gongchaegeul sasseoyo"
+      },
+      {
+        "id": "a07-8",
+        "en": "It rained.",
+        "ko": "비가 왔어요.",
+        "rom": "biga wasseoyo"
+      }
+    ]
+  },
+  {
+    "id": "a08",
+    "level": 2,
+    "title": "Can, must, don't",
+    "titleKo": "할 수 있어요",
+    "minutes": 8,
+    "intro": "These four patterns carry a lot of TOPIK I items.",
+    "items": [
+      {
+        "id": "a08-1",
+        "en": "I can read it.",
+        "ko": "읽을 수 있어요.",
+        "rom": "ilgeul su isseoyo"
+      },
+      {
+        "id": "a08-2",
+        "en": "I can't go today.",
+        "ko": "오늘은 못 가요.",
+        "rom": "oneureun mot gayo"
+      },
+      {
+        "id": "a08-3",
+        "en": "I have to bring a pencil.",
+        "ko": "연필을 가져가야 해요.",
+        "rom": "yeonpireul gajyeogaya haeyo"
+      },
+      {
+        "id": "a08-4",
+        "en": "Please don't rush.",
+        "ko": "서두르지 마세요.",
+        "rom": "seodureuji maseyo"
+      },
+      {
+        "id": "a08-5",
+        "en": "Try saying it.",
+        "ko": "말해 보세요.",
+        "rom": "malhae boseyo"
+      },
+      {
+        "id": "a08-6",
+        "en": "If it rains, I stay home.",
+        "ko": "비가 오면 집에 있어요.",
+        "rom": "biga omyeon jibe isseoyo"
+      },
+      {
+        "id": "a08-7",
+        "en": "I will text you.",
+        "ko": "문자할게요.",
+        "rom": "munjahalgeyo"
+      },
+      {
+        "id": "a08-8",
+        "en": "Shall we meet at the library?",
+        "ko": "도서관에서 만날까요?",
+        "rom": "doseogwaneseo mannalkkayo"
+      }
+    ]
+  },
+  {
+    "id": "a09",
+    "level": 3,
+    "title": "Reasons in a row",
+    "titleKo": "이유",
+    "minutes": 9,
+    "intro": "Bridge from speech to paragraphs. One reason, then a result.",
+    "items": [
+      {
+        "id": "a09-1",
+        "en": "I was late because of the rain.",
+        "ko": "비 때문에 늦었어요.",
+        "rom": "bi ttaemune neujeosseoyo"
+      },
+      {
+        "id": "a09-2",
+        "en": "I only do listening, because there is no time.",
+        "ko": "시간이 없기 때문에 듣기만 해요.",
+        "rom": "sigani eopgi ttaemune deutgiman haeyo"
+      },
+      {
+        "id": "a09-3",
+        "en": "It seems difficult.",
+        "ko": "어려운 것 같아요.",
+        "rom": "eoryeoun geot gatayo"
+      },
+      {
+        "id": "a09-4",
+        "en": "I decided to rest on Sunday.",
+        "ko": "일요일에는 쉬기로 했어요.",
+        "rom": "iryoileneut neun swigiro haesseoyo"
+      },
+      {
+        "id": "a09-5",
+        "en": "As soon as class ends, I write the misses.",
+        "ko": "수업이 끝나자마자 오답을 적어요.",
+        "rom": "sueobi kkeunnajamaja odabeul jeogeoyo"
+      },
+      {
+        "id": "a09-6",
+        "en": "The teacher said there is a test tomorrow.",
+        "ko": "선생님이 내일 시험이 있다고 했어요.",
+        "rom": "seonsaengnimi naeil siheomi itdago haesseoyo"
+      },
+      {
+        "id": "a09-7",
+        "en": "Even if the score is low, I don't give up.",
+        "ko": "점수가 낮더라도 포기하지 않아요.",
+        "rom": "jeomsuga natdeorado pogihaji anayo"
+      },
+      {
+        "id": "a09-8",
+        "en": "It has not been long since I started.",
+        "ko": "시작한 지 얼마 안 됐어요.",
+        "rom": "sijakan ji eolma an dwaesseoyo"
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "level": 4,
+    "title": "Lines you can reuse in an essay",
+    "titleKo": "글에 다시 쓰는 문장",
+    "minutes": 9,
+    "intro": "Formal style, the one you write on the paper. Speak it, then later you will write it.",
+    "items": [
+      {
+        "id": "a10-1",
+        "en": "I think phones should stay in bags during class.",
+        "ko": "수업 시간에는 휴대폰을 가방에 넣어야 한다고 생각합니다.",
+        "rom": "sueop siganeneun hyudaeponeul gabange neoeoya handago saenggakamnida"
+      },
+      {
+        "id": "a10-2",
+        "en": "The first reason is focus.",
+        "ko": "첫 번째 이유는 집중입니다.",
+        "rom": "cheot beonjjae iyuneun jipjungimnida"
+      },
+      {
+        "id": "a10-3",
+        "en": "For example, an alert breaks the sentence.",
+        "ko": "예를 들어 알림이 오면 문장이 끊깁니다.",
+        "rom": "yereul deureo allimi omyeon munjangi kkeunkimnida"
+      },
+      {
+        "id": "a10-4",
+        "en": "It is convenient, but there is a downside.",
+        "ko": "편리하기는 하지만 단점이 있습니다.",
+        "rom": "pyeollihagineun hajiman danjeomi itseumnida"
+      },
+      {
+        "id": "a10-5",
+        "en": "Compared with last year, the number grew.",
+        "ko": "작년에 비해 숫자가 늘었습니다.",
+        "rom": "jangnyeone bihae sutjaga neureotseumnida"
+      },
+      {
+        "id": "a10-6",
+        "en": "Not only is it fast, it is also cheap.",
+        "ko": "빠를 뿐만 아니라 저렴합니다.",
+        "rom": "ppareul ppunman anira jeoryeomhamnida"
+      },
+      {
+        "id": "a10-7",
+        "en": "Therefore I agree with the rule.",
+        "ko": "따라서 그 규칙에 찬성합니다.",
+        "rom": "ttaraseo geu gyuchige chanseonghamnida"
+      },
+      {
+        "id": "a10-8",
+        "en": "In the end, a daily habit becomes the score.",
+        "ko": "결국 매일의 습관이 점수가 됩니다.",
+        "rom": "gyeolguk maeirui seupgwani jeomsuga doemnida"
+      }
+    ]
+  }
+]

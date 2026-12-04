@@ -1,0 +1,97 @@
+import { useEffect, useState, type ReactNode } from "react";
+import { useRoute } from "../lib/route";
+import { reviewSnapshot, streakCount } from "../lib/progress";
+import { useStore } from "../lib/store";
+import { localISO } from "../lib/dates";
+import { cx } from "./ui";
+
+const tabs = [
+  { id: "today", href: "#/", label: "오늘", en: "Today", match: (path: string) => path === "/" },
+  {
+    id: "learn",
+    href: "#/learn",
+    label: "학습",
+    en: "Learn",
+    match: (path: string) => ["/learn", "/vocab", "/grammar", "/audio", "/read", "/listen", "/study"].some((item) => path === item || path.startsWith(`${item}/`)),
+  },
+  {
+    id: "review",
+    href: "#/review",
+    label: "복습",
+    en: "Review",
+    match: (path: string) => path === "/review" || path.startsWith("/mistakes"),
+  },
+  {
+    id: "write",
+    href: "#/write",
+    label: "쓰기",
+    en: "Write",
+    match: (path: string) => path === "/write" || path.startsWith("/write/"),
+  },
+  {
+    id: "more",
+    href: "#/more",
+    label: "더보기",
+    en: "More",
+    match: (path: string) => ["/more", "/plan", "/settings", "/mock", "/structure"].some((item) => path === item || path.startsWith(`${item}/`)),
+  },
+];
+
+export function Shell({ children }: { children: ReactNode }) {
+  const { path } = useRoute();
+  const { state } = useStore();
+  const [online, setOnline] = useState(() => navigator.onLine);
+  const streak = streakCount(state);
+  const { due } = reviewSnapshot(state);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [path]);
+
+  useEffect(() => {
+    const on = () => setOnline(true);
+    const off = () => setOnline(false);
+    window.addEventListener("online", on);
+    window.addEventListener("offline", off);
+    return () => {
+      window.removeEventListener("online", on);
+      window.removeEventListener("offline", off);
+    };
+  }, []);
+
+  return (
+    <div className="min-h-dvh bg-[#e7e1d6] text-ink">
+      <div className="mx-auto min-h-dvh w-full max-w-md bg-paper pb-[calc(5.5rem+env(safe-area-inset-bottom))]">
+        <header className="sticky top-0 z-20 flex items-center justify-between border-b border-line bg-paper/95 px-4 py-3 backdrop-blur">
+          <a href="#/" className="text-lg font-bold">
+            한걸음
+          </a>
+          <div className="flex items-center gap-2 text-xs font-bold">
+            <span className={cx("rounded-full px-2 py-1", online ? "bg-pine-soft text-pine" : "bg-gold-soft text-gold")}>
+              {online ? "Online" : "Offline"}
+            </span>
+            <span className="rounded-full bg-[#fde7dc] px-2 py-1 text-persimmon-deep">{streak} day streak</span>
+            {due > 0 ? <span className="rounded-full bg-sky-soft px-2 py-1 text-sky">{due} due</span> : null}
+          </div>
+        </header>
+        <main className="px-4 pt-4">{children}</main>
+        <nav className="fixed bottom-0 left-1/2 z-30 grid w-full max-w-md -translate-x-1/2 grid-cols-5 border-t border-line bg-paper-2 pb-[env(safe-area-inset-bottom)]">
+          {tabs.map((tab) => {
+            const on = tab.match(path);
+            return (
+              <a
+                key={tab.id}
+                href={tab.href}
+                className={cx("flex min-h-16 flex-col items-center justify-center text-xs", on ? "font-bold text-persimmon-deep" : "text-muted")}
+              >
+                <span className="text-sm">{tab.label}</span>
+                <span>{tab.en}</span>
+              </a>
+            );
+          })}
+        </nav>
+        <p className="sr-only">Today is {localISO()}.</p>
+      </div>
+    </div>
+  );
+}

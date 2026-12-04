@@ -1,0 +1,607 @@
+[
+  {
+    "id": "l01",
+    "level": 1,
+    "title": "Four short pictures",
+    "titleKo": "알맞은 그림",
+    "minutes": 6,
+    "intro": "TOPIK I listening starts with short talks and four pictures. Play each clip, then choose.",
+    "clips": [
+      {
+        "id": "l01c1",
+        "lines": [
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "비가 와요. 우산이 있어요.",
+            "en": "It is raining. I have an umbrella."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l01q1",
+            "type": "picture",
+            "format": "TOPIK I listening 1–4 · picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "scenes": [
+              "umbrella",
+              "soccer",
+              "bowl",
+              "bed"
+            ],
+            "choices": [
+              "Person with an umbrella",
+              "Soccer",
+              "A bowl of soup",
+              "Someone sleeping"
+            ],
+            "answer": 0,
+            "why": "비 and 우산 match the umbrella picture."
+          }
+        ]
+      },
+      {
+        "id": "l01c2",
+        "lines": [
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "배가 고파요. 따뜻한 국을 먹어요.",
+            "en": "I am hungry. I am eating warm soup."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l01q2",
+            "type": "picture",
+            "format": "TOPIK I listening 1–4 · picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "scenes": [
+              "books",
+              "bowl",
+              "bus",
+              "bike"
+            ],
+            "choices": [
+              "Books",
+              "Soup",
+              "A bus",
+              "A bicycle"
+            ],
+            "answer": 1,
+            "why": "국을 먹어요 matches the bowl."
+          }
+        ]
+      },
+      {
+        "id": "l01c3",
+        "lines": [
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "버스 정류장에서 기다려요. 버스가 곧 와요.",
+            "en": "I am waiting at the bus stop. The bus is coming soon."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l01q3",
+            "type": "picture",
+            "format": "TOPIK I listening 1–4 · picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "scenes": [
+              "library",
+              "bus",
+              "pharmacy",
+              "park"
+            ],
+            "choices": [
+              "A library",
+              "A bus stop",
+              "A pharmacy",
+              "A park"
+            ],
+            "answer": 1,
+            "why": "버스 정류장 is the bus picture."
+          }
+        ]
+      },
+      {
+        "id": "l01c4",
+        "lines": [
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "도서관에서 책을 읽어요. 조용해요.",
+            "en": "I am reading a book in the library. It is quiet."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l01q4",
+            "type": "picture",
+            "format": "TOPIK I listening 1–4 · picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "scenes": [
+              "cafe",
+              "soccer",
+              "library",
+              "market"
+            ],
+            "choices": [
+              "A cafe",
+              "Soccer",
+              "A library",
+              "A market"
+            ],
+            "answer": 2,
+            "why": "도서관에서 책을 읽어요 matches the library."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l02",
+    "level": 1,
+    "title": "Where are they?",
+    "titleKo": "대화의 장소",
+    "minutes": 6,
+    "intro": "Listen for the place word. You do not need every word.",
+    "clips": [
+      {
+        "id": "l02c1",
+        "lines": [
+          {
+            "speaker": "손님",
+            "pitch": "high",
+            "ko": "주스 하나 주세요.",
+            "en": "One juice, please."
+          },
+          {
+            "speaker": "직원",
+            "pitch": "low",
+            "ko": "여기 있습니다. 이천 원이에요.",
+            "en": "Here you are. It is 2,000 won."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l02q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · place",
+            "stem": "Where is this conversation?",
+            "stemKo": "이 대화는 어디에서 일어납니까?",
+            "choices": [
+              "A pharmacy",
+              "A cafe",
+              "A classroom",
+              "A station"
+            ],
+            "answer": 1,
+            "why": "Ordering juice and paying is a cafe."
+          }
+        ]
+      },
+      {
+        "id": "l02c2",
+        "lines": [
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "감기약이 있어요?",
+            "en": "Do you have cold medicine?"
+          },
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "네, 이쪽입니다. 식사 후에 드세요.",
+            "en": "Yes, this way. Take it after meals."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l02q2",
+            "type": "dialogue",
+            "format": "TOPIK I listening · place",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "choices": [
+              "A pharmacy",
+              "A bookstore",
+              "A park",
+              "A gym"
+            ],
+            "answer": 0,
+            "why": "감기약 is sold at a pharmacy."
+          }
+        ]
+      },
+      {
+        "id": "l02c3",
+        "lines": [
+          {
+            "speaker": "학생",
+            "pitch": "high",
+            "ko": "이 책 빌릴 수 있어요?",
+            "en": "Can I borrow this book?"
+          },
+          {
+            "speaker": "직원",
+            "pitch": "low",
+            "ko": "네. 학생증 주세요. 2주 뒤까지입니다.",
+            "en": "Yes. Your student ID, please. It is due in two weeks."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l02q3",
+            "type": "dialogue",
+            "format": "TOPIK I listening · place",
+            "stem": "Where does this happen?",
+            "stemKo": "대화의 장소는?",
+            "choices": [
+              "A library",
+              "A hospital",
+              "A market",
+              "Home"
+            ],
+            "answer": 0,
+            "why": "Borrowing a book with a student ID is a library."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l03",
+    "level": 2,
+    "title": "What happens next",
+    "titleKo": "이어질 행동",
+    "minutes": 6,
+    "intro": "The last line usually tells you the next action.",
+    "clips": [
+      {
+        "id": "l03c1",
+        "lines": [
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "비가 오네요. 우산이 없어요.",
+            "en": "Oh, it is raining. I don't have an umbrella."
+          },
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "학교 앞 가게에서 하나 사요.",
+            "en": "Let's buy one at the shop in front of the school."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l03q1",
+            "type": "response",
+            "format": "TOPIK I listening · next action",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "choices": [
+              "Go home to sleep",
+              "Buy an umbrella",
+              "Play soccer",
+              "Cancel class"
+            ],
+            "answer": 1,
+            "why": "우산을 가게에서 사요."
+          }
+        ]
+      },
+      {
+        "id": "l03c2",
+        "lines": [
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "버스가 이미 떠났어요.",
+            "en": "The bus has already left."
+          },
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "그럼 지하철을 탑시다.",
+            "en": "Then let's take the subway."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l03q2",
+            "type": "response",
+            "format": "TOPIK I listening · next action",
+            "stem": "What will they do?",
+            "stemKo": "두 사람은 어떻게 갑니까?",
+            "choices": [
+              "Wait for the next bus only",
+              "Take the subway",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 1,
+            "why": "지하철을 탑시다 is the decision."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l04",
+    "level": 2,
+    "title": "A school announcement",
+    "titleKo": "학교 안내",
+    "minutes": 7,
+    "intro": "Write nothing yet. Listen for day, time, and place. Then answer.",
+    "clips": [
+      {
+        "id": "l04c1",
+        "lines": [
+          {
+            "speaker": "안내",
+            "pitch": "high",
+            "ko": "이번 주 토요일 오후 2시에 체육관에서 학교 축제가 있습니다.",
+            "en": "This Saturday at 2 p.m. there is a school festival in the gym."
+          },
+          {
+            "speaker": "안내",
+            "pitch": "high",
+            "ko": "학생증을 가져오세요. 비가 오면 강당으로 장소를 바꿉니다.",
+            "en": "Bring your student ID. If it rains, the place changes to the auditorium."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l04q1",
+            "type": "notice",
+            "format": "TOPIK I listening · announcement",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "choices": [
+              "Friday at 2",
+              "Saturday at 2",
+              "Sunday at 9",
+              "Saturday at 7"
+            ],
+            "answer": 1,
+            "why": "토요일 오후 2시."
+          },
+          {
+            "id": "l04q2",
+            "type": "detail",
+            "format": "TOPIK I listening · announcement",
+            "stem": "What if it rains?",
+            "stemKo": "비가 오면 어떻게 됩니까?",
+            "choices": [
+              "The festival is canceled",
+              "It moves to the auditorium",
+              "It stays in the gym",
+              "Students go home"
+            ],
+            "answer": 1,
+            "why": "비가 오면 강당으로 장소를 바꿉니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l05",
+    "level": 2,
+    "title": "A bookstore ad",
+    "titleKo": "서점 광고",
+    "minutes": 6,
+    "intro": "Ads hide the useful fact in a price or a date. Catch those.",
+    "clips": [
+      {
+        "id": "l05c1",
+        "lines": [
+          {
+            "speaker": "안내",
+            "pitch": "low",
+            "ko": "학교 앞 서점입니다. 이번 주만 공책을 30퍼센트 할인합니다.",
+            "en": "This is the bookstore in front of the school. This week only, notebooks are 30 percent off."
+          },
+          {
+            "speaker": "안내",
+            "pitch": "low",
+            "ko": "2층에서 팝니다. 학생증을 보여 주세요.",
+            "en": "We sell them on the second floor. Please show your student ID."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l05q1",
+            "type": "notice",
+            "format": "TOPIK I listening · ad",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "choices": [
+              "Novels",
+              "Notebooks",
+              "Bags",
+              "Umbrellas"
+            ],
+            "answer": 1,
+            "why": "공책을 30퍼센트 할인합니다."
+          },
+          {
+            "id": "l05q2",
+            "type": "detail",
+            "format": "TOPIK I listening · ad",
+            "stem": "What must a student show?",
+            "stemKo": "학생이 보여 줘야 하는 것은?",
+            "choices": [
+              "Cash",
+              "A student ID",
+              "A parent",
+              "A timetable"
+            ],
+            "answer": 1,
+            "why": "학생증을 보여 주세요."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l06",
+    "level": 3,
+    "title": "A plan that changes",
+    "titleKo": "바뀌는 약속",
+    "minutes": 7,
+    "intro": "The first plan is not always the final plan. Listen to the turn.",
+    "clips": [
+      {
+        "id": "l06c1",
+        "lines": [
+          {
+            "speaker": "미나",
+            "pitch": "high",
+            "ko": "네 시에 도서관에서 같이 읽기 할래?",
+            "en": "Want to do reading together at the library at four?"
+          },
+          {
+            "speaker": "준호",
+            "pitch": "low",
+            "ko": "네 시에는 병원 예약이 있어. 다섯 시에는 괜찮아.",
+            "en": "I have a hospital appointment at four. Five is fine."
+          },
+          {
+            "speaker": "미나",
+            "pitch": "high",
+            "ko": "그럼 다섯 시에 학교 앞 카페에서 보자.",
+            "en": "Then let's meet at the cafe in front of the school at five."
+          },
+          {
+            "speaker": "준호",
+            "pitch": "low",
+            "ko": "좋아. 노트 가져갈게.",
+            "en": "Good. I'll bring my notes."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l06q1",
+            "type": "inference",
+            "format": "TOPIK II listening · plan",
+            "stem": "What did they finally decide?",
+            "stemKo": "결국 어떻게 약속했습니까?",
+            "choices": [
+              "Library at 4",
+              "Hospital at 4 together",
+              "Cafe at 5",
+              "Cancel the meeting"
+            ],
+            "answer": 2,
+            "why": "The last plan is 다섯 시에 학교 앞 카페."
+          },
+          {
+            "id": "l06q2",
+            "type": "detail",
+            "format": "TOPIK II listening · detail",
+            "stem": "Why can't Junho come at 4?",
+            "stemKo": "준호가 네 시에 못 오는 이유는?",
+            "choices": [
+              "He has a test",
+              "He has a hospital appointment",
+              "The library is closed",
+              "He lost his notes"
+            ],
+            "answer": 1,
+            "why": "네 시에는 병원 예약이 있어."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l07",
+    "level": 4,
+    "title": "Numbers in a short talk",
+    "titleKo": "숫자가 있는 이야기",
+    "minutes": 8,
+    "intro": "TOPIK II talks often hide one number you must not swap. Note 62, 25, and 13 if you can.",
+    "clips": [
+      {
+        "id": "l07c1",
+        "lines": [
+          {
+            "speaker": "학생",
+            "pitch": "high",
+            "ko": "2학년 100명에게 수업 중 휴대폰에 대해 물었습니다.",
+            "en": "We asked 100 second-year students about phones during class."
+          },
+          {
+            "speaker": "학생",
+            "pitch": "high",
+            "ko": "62명은 가방에 넣어야 한다고 답했습니다. 반대는 25명, 잘 모르겠다는 13명이었습니다.",
+            "en": "62 said phones should go in bags. 25 disagreed. 13 were not sure."
+          },
+          {
+            "speaker": "학생",
+            "pitch": "high",
+            "ko": "찬성이 반대보다 훨씬 많았습니다. 하지만 사전을 써야 할 때도 있다고 말한 학생이 있었습니다.",
+            "en": "Agreement was much higher than disagreement. But some students said there are times you need a dictionary."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l07q1",
+            "type": "main-idea",
+            "format": "TOPIK II listening · main point",
+            "stem": "What is the main point?",
+            "stemKo": "이야기에서 가장 중요한 것은?",
+            "choices": [
+              "Most of the class wants phones in bags",
+              "Nobody uses a dictionary",
+              "Only 13 students have phones",
+              "The survey was canceled"
+            ],
+            "answer": 0,
+            "why": "62 out of 100 agreed, and the speaker says agreement was much higher."
+          },
+          {
+            "id": "l07q2",
+            "type": "detail",
+            "format": "TOPIK II listening · number",
+            "stem": "How many disagreed?",
+            "stemKo": "반대한 학생은 몇 명입니까?",
+            "choices": [
+              "13",
+              "25",
+              "62",
+              "100"
+            ],
+            "answer": 1,
+            "why": "반대는 25명."
+          },
+          {
+            "id": "l07q3",
+            "type": "inference",
+            "format": "TOPIK II listening · inference",
+            "stem": "What else did some students mention?",
+            "stemKo": "일부 학생이 함께 말한 것은?",
+            "choices": [
+              "They never need a dictionary",
+              "Sometimes a dictionary is needed",
+              "Phones should be sold",
+              "The gym is too loud"
+            ],
+            "answer": 1,
+            "why": "사전을 써야 할 때도 있다고 말한 학생이 있었습니다."
+          }
+        ]
+      }
+    ]
+  }
+]

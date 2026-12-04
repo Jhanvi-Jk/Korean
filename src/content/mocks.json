@@ -1,0 +1,666 @@
+[
+  {
+    "id": "mock-i-listen",
+    "paper": "I",
+    "skill": "listening",
+    "title": "TOPIK I listening mini",
+    "minutes": 8,
+    "blurb": "The real TOPIK I listening is 30 questions in about 40 minutes. This mini set copies the early shapes: a picture, a place, and a next step. Six questions, eight minutes. In exam rules the clip plays once.",
+    "clips": [
+      {
+        "id": "mil1",
+        "lines": [
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "공원에서 축구를 해요. 날씨가 좋아요.",
+            "en": "I play soccer in the park. The weather is nice."
+          }
+        ],
+        "questions": [
+          {
+            "id": "mil1q",
+            "type": "picture",
+            "format": "Q1–4 picture",
+            "stem": "Choose the picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "scenes": [
+              "soccer",
+              "bed",
+              "bowl",
+              "pharmacy"
+            ],
+            "choices": [
+              "Soccer",
+              "Sleeping",
+              "Soup",
+              "Pharmacy"
+            ],
+            "answer": 0,
+            "why": "축구를 해요 matches soccer."
+          }
+        ]
+      },
+      {
+        "id": "mil2",
+        "lines": [
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "자전거를 타고 학교에 가요.",
+            "en": "I ride a bicycle to school."
+          }
+        ],
+        "questions": [
+          {
+            "id": "mil2q",
+            "type": "picture",
+            "format": "Q1–4 picture",
+            "stem": "Choose the picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "scenes": [
+              "bus",
+              "bike",
+              "train",
+              "cafe"
+            ],
+            "choices": [
+              "Bus",
+              "Bicycle",
+              "Train",
+              "Cafe"
+            ],
+            "answer": 1,
+            "why": "자전거 is the bicycle."
+          }
+        ]
+      },
+      {
+        "id": "mil3",
+        "lines": [
+          {
+            "speaker": "학생",
+            "pitch": "high",
+            "ko": "머리가 아파요. 오늘 수업은 못 들을 것 같아요.",
+            "en": "My head hurts. I don't think I can attend class today."
+          },
+          {
+            "speaker": "선생님",
+            "pitch": "low",
+            "ko": "보건실에 먼저 가세요. 나중에 숙제를 알려 줄게요.",
+            "en": "Go to the health room first. I'll tell you the homework later."
+          }
+        ],
+        "questions": [
+          {
+            "id": "mil3q",
+            "type": "dialogue",
+            "format": "Place and next step",
+            "stem": "Where should the student go first?",
+            "stemKo": "학생은 먼저 어디로 갑니까?",
+            "choices": [
+              "The library",
+              "The health room",
+              "The bookstore",
+              "Home"
+            ],
+            "answer": 1,
+            "why": "보건실에 먼저 가세요."
+          }
+        ]
+      },
+      {
+        "id": "mil4",
+        "lines": [
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "이 사과 얼마예요?",
+            "en": "How much are these apples?"
+          },
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "세 개에 이천 원이에요.",
+            "en": "Three for 2,000 won."
+          }
+        ],
+        "questions": [
+          {
+            "id": "mil4q",
+            "type": "dialogue",
+            "format": "Place",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "choices": [
+              "A market",
+              "A classroom",
+              "A hospital",
+              "A station"
+            ],
+            "answer": 0,
+            "why": "Buying apples by the piece is a shop or market."
+          }
+        ]
+      },
+      {
+        "id": "mil5",
+        "lines": [
+          {
+            "speaker": "남자",
+            "pitch": "low",
+            "ko": "연필이 없네요.",
+            "en": "I don't have a pencil."
+          },
+          {
+            "speaker": "여자",
+            "pitch": "high",
+            "ko": "서점이 은행 옆이에요. 같이 가요.",
+            "en": "The bookstore is next to the bank. Let's go together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "mil5q",
+            "type": "response",
+            "format": "Next action",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "choices": [
+              "Buy a pencil",
+              "Go to the hospital",
+              "Take a test now",
+              "Cook dinner"
+            ],
+            "answer": 0,
+            "why": "They head to the bookstore because there is no pencil."
+          }
+        ]
+      },
+      {
+        "id": "mil6",
+        "lines": [
+          {
+            "speaker": "안내",
+            "pitch": "high",
+            "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+            "en": "Tomorrow period 1 is in the library. Don't bring the textbook. A student ID is enough."
+          }
+        ],
+        "questions": [
+          {
+            "id": "mil6q",
+            "type": "notice",
+            "format": "Announcement",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "choices": [
+              "A textbook",
+              "Only a student ID",
+              "A lunch box",
+              "An umbrella"
+            ],
+            "answer": 1,
+            "why": "학생증만 있으면 됩니다. Don't bring the textbook."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-i-read",
+    "paper": "I",
+    "skill": "reading",
+    "title": "TOPIK I reading mini",
+    "minutes": 12,
+    "blurb": "The real TOPIK I reading is questions 31–70, about 60 minutes. This mini set is a message, a notice, and a short blank. Six questions, twelve minutes.",
+    "passages": [
+      {
+        "id": "mir1",
+        "title": "문자",
+        "paragraphs": [
+          {
+            "ko": "수진: 민수 씨, 오늘 오후에 시간 있어요?",
+            "glosses": {}
+          },
+          {
+            "ko": "민수: 네. 그런데 네 시에는 치과에 가요.",
+            "glosses": {}
+          },
+          {
+            "ko": "수진: 그럼 여섯 시에 학교 앞에서 봐요. 노트 가져오세요.",
+            "glosses": {}
+          }
+        ],
+        "questions": [
+          {
+            "id": "mir1q1",
+            "type": "detail",
+            "format": "Q31–39 message",
+            "stem": "What time will they meet?",
+            "stemKo": "몇 시에 만납니까?",
+            "choices": [
+              "At 4",
+              "At 5",
+              "At 6",
+              "At 7"
+            ],
+            "answer": 2,
+            "why": "여섯 시에 학교 앞에서 봐요."
+          },
+          {
+            "id": "mir1q2",
+            "type": "detail",
+            "format": "Q31–39 message",
+            "stem": "What should Minsu bring?",
+            "stemKo": "민수가 가져올 것은?",
+            "choices": [
+              "A notebook",
+              "A textbook",
+              "Lunch",
+              "A ticket"
+            ],
+            "answer": 0,
+            "why": "노트 가져오세요."
+          }
+        ]
+      },
+      {
+        "id": "mir2",
+        "title": "도서관 안내",
+        "paragraphs": [
+          {
+            "ko": "시험 기간 도서관은 밤 9시까지 엽니다. 평소에는 6시까지입니다.",
+            "glosses": {}
+          },
+          {
+            "ko": "음식물은 가져오지 마세요. 물은 가능합니다. 자리는 먼저 온 학생 순서입니다.",
+            "glosses": {}
+          }
+        ],
+        "questions": [
+          {
+            "id": "mir2q1",
+            "type": "notice",
+            "format": "Q40–48 notice",
+            "stem": "During exams, when does the library close?",
+            "stemKo": "시험 기간에 도서관은 몇 시까지입니까?",
+            "choices": [
+              "4 p.m.",
+              "6 p.m.",
+              "9 p.m.",
+              "10 p.m."
+            ],
+            "answer": 2,
+            "why": "밤 9시까지."
+          },
+          {
+            "id": "mir2q2",
+            "type": "notice",
+            "format": "Q40–48 notice",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은?",
+            "choices": [
+              "Food",
+              "Water",
+              "A loud call",
+              "Saving a seat all day"
+            ],
+            "answer": 1,
+            "why": "물은 가능합니다. Food is not."
+          }
+        ]
+      },
+      {
+        "id": "mir3",
+        "title": "빈칸",
+        "paragraphs": [
+          {
+            "ko": "저는 아침에는 단어를 봅니다. 하지만 쓰기는 ( ). 저녁이 더 조용하기 때문입니다.",
+            "glosses": {}
+          }
+        ],
+        "questions": [
+          {
+            "id": "mir3q1",
+            "type": "blank",
+            "format": "Blank",
+            "stem": "Which line fits?",
+            "stemKo": "빈칸에 알맞은 것은?",
+            "choices": [
+              "아침에 합니다",
+              "저녁에 합니다",
+              "하지 않습니다",
+              "친구만 합니다"
+            ],
+            "answer": 1,
+            "why": "하지만 contrasts morning words with writing, and the next line says evening is quieter."
+          },
+          {
+            "id": "mir3q2",
+            "type": "detail",
+            "format": "Detail",
+            "stem": "What does the writer do in the morning?",
+            "stemKo": "아침에 하는 일은?",
+            "choices": [
+              "Writes an essay",
+              "Looks at words",
+              "Sleeps until noon",
+              "Works a job"
+            ],
+            "answer": 1,
+            "why": "아침에는 단어를 봅니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-ii-listen",
+    "paper": "II",
+    "skill": "listening",
+    "title": "TOPIK II listening mini",
+    "minutes": 10,
+    "blurb": "The real TOPIK II listening is 50 questions in about 60 minutes. This mini set is a changed plan and a short talk with numbers. Six questions, ten minutes.",
+    "clips": [
+      {
+        "id": "m2l1",
+        "lines": [
+          {
+            "speaker": "여학생",
+            "pitch": "high",
+            "ko": "모의 듣기를 토요일 오전에 하려고 했는데, 봉사 활동이 생겼어요.",
+            "en": "I was going to do a practice listening Saturday morning, but volunteer work came up."
+          },
+          {
+            "speaker": "남학생",
+            "pitch": "low",
+            "ko": "그럼 오후 3시는 어때요? 저는 오전에 치과예요.",
+            "en": "Then how about 3 in the afternoon? I have the dentist in the morning."
+          },
+          {
+            "speaker": "여학생",
+            "pitch": "high",
+            "ko": "좋아요. 학교 스터디룸에서 봐요. 이어폰은 각자 가져와요.",
+            "en": "Good. Let's meet in the school study room. Everyone brings their own earphones."
+          }
+        ],
+        "questions": [
+          {
+            "id": "m2l1q1",
+            "type": "inference",
+            "format": "TOPIK II · plan",
+            "stem": "When will they meet?",
+            "stemKo": "언제 만납니까?",
+            "choices": [
+              "Saturday morning",
+              "Saturday at 3 p.m.",
+              "Friday night",
+              "They canceled"
+            ],
+            "answer": 1,
+            "why": "오후 3시로 바꿨습니다."
+          },
+          {
+            "id": "m2l1q2",
+            "type": "detail",
+            "format": "TOPIK II · detail",
+            "stem": "What must each person bring?",
+            "stemKo": "각자 가져올 것은?",
+            "choices": [
+              "Earphones",
+              "A textbook",
+              "Lunch",
+              "A laptop"
+            ],
+            "answer": 0,
+            "why": "이어폰은 각자 가져와요."
+          },
+          {
+            "id": "m2l1q3",
+            "type": "detail",
+            "format": "TOPIK II · detail",
+            "stem": "Why did the morning plan fail for her?",
+            "stemKo": "여학생의 오전 계획이 바뀐 이유는?",
+            "choices": [
+              "Volunteer work",
+              "A dentist visit",
+              "A lost ticket",
+              "Rain"
+            ],
+            "answer": 0,
+            "why": "봉사 활동이 생겼어요. The dentist is his reason."
+          }
+        ]
+      },
+      {
+        "id": "m2l2",
+        "lines": [
+          {
+            "speaker": "발표",
+            "pitch": "low",
+            "ko": "우리 학교 90명에게 방과 후 공부 시간을 물었습니다.",
+            "en": "We asked 90 students at our school about after-school study time."
+          },
+          {
+            "speaker": "발표",
+            "pitch": "low",
+            "ko": "1학년은 평균 40분, 2학년은 55분, 3학년은 30분이었습니다.",
+            "en": "Year 1 averaged 40 minutes, year 2 averaged 55, and year 3 averaged 30."
+          },
+          {
+            "speaker": "발표",
+            "pitch": "low",
+            "ko": "학년이 높다고 시간이 늘지는 않았습니다. 3학년이 가장 짧았습니다.",
+            "en": "A higher year did not mean more time. Year 3 was the shortest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "m2l2q1",
+            "type": "main-idea",
+            "format": "TOPIK II · talk",
+            "stem": "What is the talk mainly saying?",
+            "stemKo": "이야기의 중심은?",
+            "choices": [
+              "Study time rises every year",
+              "Year 2 studies the longest after school",
+              "Nobody studies",
+              "The survey had 200 people"
+            ],
+            "answer": 1,
+            "why": "55 minutes is the longest, and the speaker says year 3 is shortest."
+          },
+          {
+            "id": "m2l2q2",
+            "type": "detail",
+            "format": "TOPIK II · number",
+            "stem": "How long do third-years study after school?",
+            "stemKo": "3학년의 시간은?",
+            "choices": [
+              "30 minutes",
+              "40 minutes",
+              "55 minutes",
+              "90 minutes"
+            ],
+            "answer": 0,
+            "why": "3학년은 30분."
+          },
+          {
+            "id": "m2l2q3",
+            "type": "inference",
+            "format": "TOPIK II · inference",
+            "stem": "Which statement matches the talk?",
+            "stemKo": "내용과 같은 것은?",
+            "choices": [
+              "Higher year always means more study",
+              "Year 3 is the shortest",
+              "Year 1 studies longer than year 2",
+              "The survey was only about sleep"
+            ],
+            "answer": 1,
+            "why": "3학년이 가장 짧았습니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-ii-read",
+    "paper": "II",
+    "skill": "reading",
+    "title": "TOPIK II reading mini",
+    "minutes": 12,
+    "blurb": "The real TOPIK II reading is 50 questions in about 70 minutes. This mini set uses a notice, an order item, and a short opinion. Six questions, twelve minutes.",
+    "passages": [
+      {
+        "id": "m2r1",
+        "title": "스터디룸 예약",
+        "paragraphs": [
+          {
+            "ko": "스터디룸은 하루 전에 예약해야 합니다. 당일 예약은 받지 않습니다.",
+            "glosses": {}
+          },
+          {
+            "ko": "사용 시간은 최대 2시간입니다. 음식물은 금지이고, 뚜껑 있는 물병만 가능합니다.",
+            "glosses": {}
+          },
+          {
+            "ko": "세 번 오지 않으면 한 달 동안 예약할 수 없습니다.",
+            "glosses": {}
+          }
+        ],
+        "questions": [
+          {
+            "id": "m2r1q1",
+            "type": "notice",
+            "format": "TOPIK II · notice",
+            "stem": "When must you reserve?",
+            "stemKo": "예약은 언제 해야 합니까?",
+            "choices": [
+              "The same day",
+              "One day before",
+              "One week before",
+              "You cannot reserve"
+            ],
+            "answer": 1,
+            "why": "하루 전에 예약해야 합니다."
+          },
+          {
+            "id": "m2r1q2",
+            "type": "detail",
+            "format": "TOPIK II · detail",
+            "stem": "What happens after three no-shows?",
+            "stemKo": "세 번 오지 않으면?",
+            "choices": [
+              "You pay a fee",
+              "You cannot reserve for a month",
+              "You must bring food",
+              "Nothing changes"
+            ],
+            "answer": 1,
+            "why": "한 달 동안 예약할 수 없습니다."
+          }
+        ]
+      },
+      {
+        "id": "m2r2",
+        "title": "순서",
+        "paragraphs": [
+          {
+            "ko": "(가) 그래서 오답 노트를 만들기 시작했습니다. (나) 같은 문법 문제를 세 번 틀렸습니다. (다) 이번 모의고사에서는 그 유형을 맞았습니다. (라) 이유를 한 줄로 적고 다음 날 다시 봤습니다.",
+            "glosses": {}
+          }
+        ],
+        "questions": [
+          {
+            "id": "m2r2q1",
+            "type": "order",
+            "format": "TOPIK II · order",
+            "stem": "Choose the order.",
+            "stemKo": "알맞은 순서는?",
+            "choices": [
+              "나-가-라-다",
+              "가-나-다-라",
+              "다-나-가-라",
+              "라-다-나-가"
+            ],
+            "answer": 0,
+            "why": "Missed the same grammar three times (나), so started an error note (가), wrote the reason and looked again the next day (라), then got that type right (다)."
+          },
+          {
+            "id": "m2r2q2",
+            "type": "inference",
+            "format": "TOPIK II · inference",
+            "stem": "What changed the result?",
+            "stemKo": "결과가 바뀐 계기는?",
+            "choices": [
+              "A new teacher",
+              "Writing the reason and reviewing the next day",
+              "Skipping grammar",
+              "A longer test"
+            ],
+            "answer": 1,
+            "why": "이유를 적고 다음 날 다시 본 뒤에 맞았습니다."
+          }
+        ]
+      },
+      {
+        "id": "m2r3",
+        "title": "혼자와 같이",
+        "paragraphs": [
+          {
+            "ko": "같이 공부하면 질문이 바로 풀립니다. 그러나 제 문장은 생기지 않을 때가 많습니다. 저는 읽기와 쓰기는 혼자 먼저 하고, 틀린 이유만 친구에게 묻습니다. 속도는 내가 정하고, 설명은 나중에 듣는 순서입니다.",
+            "glosses": {}
+          }
+        ],
+        "questions": [
+          {
+            "id": "m2r3q1",
+            "type": "main-idea",
+            "format": "TOPIK II · main idea",
+            "stem": "What is the writer's method?",
+            "stemKo": "필자의 방법은?",
+            "choices": [
+              "Do everything only with friends",
+              "First alone, then ask about misses",
+              "Never ask anyone",
+              "Only study on the bus"
+            ],
+            "answer": 1,
+            "why": "혼자 먼저 하고, 틀린 이유만 친구에게 묻습니다."
+          },
+          {
+            "id": "m2r3q2",
+            "type": "inference",
+            "format": "TOPIK II · inference",
+            "stem": "What problem does the writer see in group study?",
+            "stemKo": "같이 공부할 때의 문제는?",
+            "choices": [
+              "Questions never get answered",
+              "Your own sentences may not appear",
+              "The library closes",
+              "Friends refuse to help"
+            ],
+            "answer": 1,
+            "why": "제 문장은 생기지 않을 때가 많습니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-ii-write",
+    "paper": "II",
+    "skill": "writing",
+    "title": "TOPIK II writing mini",
+    "minutes": 50,
+    "blurb": "The real writing section is 50 minutes for questions 51–54. 51 and 52 are sentence completions. 53 is 200–300 characters on a graph. 54 is 600–700 characters of opinion. This timer is the real 50 minutes. Models stay hidden until you submit.",
+    "writingIds": [
+      "w51b",
+      "w52b",
+      "w53b",
+      "w54b"
+    ]
+  }
+]

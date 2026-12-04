@@ -1,0 +1,229 @@
+[
+  {
+    "id": "d01",
+    "level": 1,
+    "grammarId": "g-ieyo",
+    "kind": "bank",
+    "en": "I am a high school student.",
+    "hint": "이에요 after a batchim",
+    "bank": [
+      "저는",
+      "고등학생이에요",
+      "학교에",
+      "가요"
+    ],
+    "answer": [
+      "저는",
+      "고등학생이에요"
+    ],
+    "accept": [
+      "저는 고등학생이에요.",
+      "저는 고등학생이에요"
+    ]
+  },
+  {
+    "id": "d02",
+    "level": 1,
+    "grammarId": "g-ieyo",
+    "kind": "bank",
+    "en": "I am in 11th grade.",
+    "hint": "고등학교 2학년",
+    "bank": [
+      "저는",
+      "고등학교",
+      "2학년이에요",
+      "선생님이에요"
+    ],
+    "answer": [
+      "저는",
+      "고등학교",
+      "2학년이에요"
+    ],
+    "accept": [
+      "저는 고등학교 2학년이에요.",
+      "저는 고등학교 2학년이에요"
+    ]
+  },
+  {
+    "id": "d03",
+    "level": 1,
+    "grammarId": "g-eul",
+    "kind": "bank",
+    "en": "I study words every day.",
+    "hint": "을/를 on the thing you study",
+    "bank": [
+      "단어를",
+      "매일",
+      "공부해요",
+      "학교에서"
+    ],
+    "answer": [
+      "단어를",
+      "매일",
+      "공부해요"
+    ],
+    "accept": [
+      "단어를 매일 공부해요.",
+      "매일 단어를 공부해요."
+    ]
+  },
+  {
+    "id": "d04",
+    "level": 1,
+    "grammarId": "g-e",
+    "kind": "bank",
+    "en": "I go to the library.",
+    "hint": "destination takes 에",
+    "bank": [
+      "도서관에",
+      "가요",
+      "도서관에서",
+      "읽어요"
+    ],
+    "answer": [
+      "도서관에",
+      "가요"
+    ],
+    "accept": [
+      "도서관에 가요.",
+      "도서관에 가요"
+    ]
+  },
+  {
+    "id": "d05",
+    "level": 1,
+    "grammarId": "g-want",
+    "kind": "type",
+    "en": "I want to drink water.",
+    "hint": "마시고 싶어요",
+    "accept": [
+      "물을 마시고 싶어요.",
+      "물을 마시고 싶어요",
+      "물 마시고 싶어요."
+    ]
+  },
+  {
+    "id": "d06",
+    "level": 1,
+    "grammarId": "g-please",
+    "kind": "bank",
+    "en": "One juice, please.",
+    "hint": "주세요",
+    "bank": [
+      "주스",
+      "하나",
+      "주세요",
+      "맛있어요"
+    ],
+    "answer": [
+      "주스",
+      "하나",
+      "주세요"
+    ],
+    "accept": [
+      "주스 하나 주세요.",
+      "주스 하나 주세요"
+    ]
+  },
+  {
+    "id": "d07",
+    "level": 2,
+    "grammarId": "g-past",
+    "kind": "type",
+    "en": "I met a friend yesterday.",
+    "hint": "만났어요",
+    "accept": [
+      "어제 친구를 만났어요.",
+      "어제 친구를 만났어요",
+      "친구를 어제 만났어요."
+    ]
+  },
+  {
+    "id": "d08",
+    "level": 2,
+    "grammarId": "g-can",
+    "kind": "type",
+    "en": "I can read Hangul.",
+    "hint": "ㄹ 수 있어요",
+    "accept": [
+      "한글을 읽을 수 있어요.",
+      "한글은 읽을 수 있어요.",
+      "한글을 읽을 수 있어요"
+    ]
+  },
+  {
+    "id": "d09",
+    "level": 2,
+    "grammarId": "g-if",
+    "kind": "type",
+    "en": "If it rains, I take an umbrella.",
+    "hint": "오면 … 가져가요",
+    "accept": [
+      "비가 오면 우산을 가져가요.",
+      "비가 오면 우산을 가져가요"
+    ]
+  },
+  {
+    "id": "d10",
+    "level": 2,
+    "grammarId": "g-because",
+    "kind": "type",
+    "en": "I was late because of the rain.",
+    "hint": "때문에",
+    "accept": [
+      "비 때문에 늦었어요.",
+      "비 때문에 늦었어요"
+    ]
+  },
+  {
+    "id": "d11",
+    "level": 3,
+    "grammarId": "g-seems",
+    "kind": "type",
+    "en": "This question seems difficult.",
+    "hint": "어려운 것 같아요",
+    "accept": [
+      "이 문제는 어려운 것 같아요.",
+      "이 문제가 어려운 것 같아요.",
+      "이 문제는 어려운 것 같아요"
+    ]
+  },
+  {
+    "id": "d12",
+    "level": 3,
+    "grammarId": "g-decide",
+    "kind": "type",
+    "en": "I decided to review words in the morning.",
+    "hint": "기로 했어요",
+    "accept": [
+      "아침에 단어를 복습하기로 했어요.",
+      "단어를 아침에 복습하기로 했어요."
+    ]
+  },
+  {
+    "id": "d13",
+    "level": 4,
+    "grammarId": "g-compared",
+    "kind": "type",
+    "en": "The subway is faster than the bus.",
+    "hint": "보다, or 에 비해",
+    "accept": [
+      "지하철이 버스보다 빨라요.",
+      "지하철은 버스보다 빠릅니다.",
+      "지하철이 버스에 비해 빨라요."
+    ]
+  },
+  {
+    "id": "d14",
+    "level": 4,
+    "grammarId": "g-order",
+    "kind": "type",
+    "en": "I turn off alerts in order to focus.",
+    "hint": "기 위해",
+    "accept": [
+      "집중하기 위해 알림을 꺼요.",
+      "집중하기 위해 알림을 끕니다.",
+      "집중하기 위해서 알림을 꺼요."
+    ]
+  }
+]

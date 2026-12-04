@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Noto Sans KR";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/noto-sans-kr/files/noto-sans-kr-korean-400-normal.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Noto Sans KR";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/noto-sans-kr/files/noto-sans-kr-korean-700-normal.woff2")
+    format("woff2");
+}
+
+@theme {
+  --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+  --color-paper: #f4efe6;
+  --color-paper-2: #fffdf8;
+  --color-ink: #1c1916;
+  --color-muted: #6b645c;
+  --color-line: #e4dccf;
+  --color-persimmon: #e15b2a;
+  --color-persimmon-deep: #9a3412;
+  --color-pine: #1f6b56;
+  --color-pine-soft: #e6f3ee;
+  --color-gold: #8a5a12;
+  --color-gold-soft: #f8efd4;
+  --color-sky: #24597a;
+  --color-sky-soft: #e6f1f7;
+  --color-danger: #9f1239;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: #e7e1d6;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  color-scheme: light;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  font-size: 16px;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-persimmon);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.ko {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

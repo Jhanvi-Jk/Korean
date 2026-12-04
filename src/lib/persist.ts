@@ -1,0 +1,100 @@
+import type { CardState } from "./srs";
+
+export interface Activity {
+  id: string;
+  at: string;
+  day: string;
+  kind: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "mistake";
+  ref?: string;
+  correct?: boolean;
+  score?: number;
+  detail?: string;
+}
+
+export interface Mistake {
+  id: string;
+  at: string;
+  source: string;
+  skill: "listening" | "reading";
+  level: number;
+  prompt: string;
+  stemKo?: string;
+  choices: string[];
+  scenes?: string[];
+  answer: number;
+  chosen: number;
+  why: string;
+  lapses: number;
+  hits: number;
+  resolved: boolean;
+}
+
+export interface WritingDraft {
+  id: string;
+  promptId: string;
+  text: string;
+  updated: string;
+  ticks: boolean[];
+  submitted: boolean;
+}
+
+export interface Settings {
+  name: string;
+  examDate: string;
+  speechRate: number;
+  showRoman: boolean;
+  cardDirection: "ko-en" | "en-ko";
+  examMode: boolean;
+}
+
+export interface Persisted {
+  version: 1;
+  settings: Settings;
+  cards: Record<string, CardState>;
+  activities: Activity[];
+  mistakes: Mistake[];
+  writings: Record<string, WritingDraft>;
+  checks: Record<string, boolean>;
+  lessonStep: Record<string, number>;
+}
+
+export const defaultSettings = (): Settings => ({
+  name: "",
+  examDate: "2027-07-11",
+  speechRate: 0.92,
+  showRoman: false,
+  cardDirection: "ko-en",
+  examMode: false,
+});
+
+export function freshState(): Persisted {
+  return {
+    version: 1,
+    settings: defaultSettings(),
+    cards: {},
+    activities: [],
+    mistakes: [],
+    writings: {},
+    checks: {},
+    lessonStep: {},
+  };
+}
+
+export function migrateState(raw: unknown): Persisted {
+  const base = freshState();
+  if (!raw || typeof raw !== "object") return base;
+  const record = raw as Partial<Persisted>;
+  if (record.version !== 1) return base;
+  return {
+    ...base,
+    ...record,
+    version: 1,
+    settings: { ...base.settings, ...(record.settings ?? {}) },
+    cards: record.cards ?? {},
+    activities: Array.isArray(record.activities) ? record.activities : [],
+    mistakes: Array.isArray(record.mistakes) ? record.mistakes : [],
+    writings: record.writings ?? {},
+    checks: record.checks ?? {},
+    lessonStep: record.lessonStep ?? {},
+  };
+}

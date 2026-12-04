@@ -1,0 +1,246 @@
+[
+  {
+    "id": "w51a",
+    "task": "51",
+    "level": 2,
+    "title": "A note after a sick day",
+    "situation": "You missed class because of a cold. Finish the note to your teacher in one polite sentence. Say when you will turn in the homework.",
+    "stem": "선생님께\n오늘 감기에 걸려서 수업에 가지 못했습니다.\n________________________________\n미나 올림",
+    "targetMin": 12,
+    "targetMax": 50,
+    "patterns": [
+      "-(으)ㄹ 수 있습니다",
+      "-겠습니다",
+      "내일까지"
+    ],
+    "model": "숙제는 내일 오전까지 제출하겠습니다.",
+    "modelEn": "I will turn in the homework by tomorrow morning.",
+    "rubric": [
+      "The sentence fits a note to a teacher",
+      "It says something about the homework",
+      "The ending is polite (습니다/ㅂ니다 or 아요/어요, not 반말)",
+      "Particles are possible (숙제를, 내일까지)"
+    ]
+  },
+  {
+    "id": "w51b",
+    "task": "51",
+    "level": 2,
+    "title": "Running late to a cafe",
+    "situation": "You will reach the cafe at 5:20, not 5:00. Complete the message.",
+    "stem": "준호에게\n약속에 조금 늦겠습니다.\n________________________________",
+    "targetMin": 12,
+    "targetMax": 50,
+    "patterns": [
+      "에 도착하겠습니다",
+      "분"
+    ],
+    "model": "다섯 시 이십 분에 카페에 도착하겠습니다.",
+    "modelEn": "I will arrive at the cafe at 5:20.",
+    "rubric": [
+      "It gives a time",
+      "It matches being late, not canceling",
+      "The style stays polite",
+      "A place or 도착 is clear"
+    ]
+  },
+  {
+    "id": "w52a",
+    "task": "52",
+    "level": 3,
+    "title": "Why the library",
+    "situation": "The school paper asks why you study in the library after class. Answer in one or two sentences.",
+    "stem": "질문: 방과 후에 도서관에 가는 이유는 무엇입니까?\n답: ________________________________",
+    "targetMin": 20,
+    "targetMax": 90,
+    "patterns": [
+      "-기 때문입니다",
+      "-아/어서",
+      "조용해서"
+    ],
+    "model": "집이 시끄러워서 긴 글을 읽기 어렵습니다. 그래서 도서관에서 복습합니다.",
+    "modelEn": "Home is noisy, so long texts are hard. So I review at the library.",
+    "rubric": [
+      "It answers why, not only where",
+      "There is a reason word (아/어서, 때문에, 기 때문에)",
+      "The place matches the question",
+      "It is at least one full sentence"
+    ]
+  },
+  {
+    "id": "w52b",
+    "task": "52",
+    "level": 3,
+    "title": "You cannot come in the morning",
+    "situation": "Saturday volunteer work starts at 9. You have a hospital appointment in the morning and can come at 1. Write two sentences on the class board.",
+    "stem": "말하기 봉사, 토요일\n오지 못하는 이유는 아래에 쓰세요.\n________________________________\n________________________________",
+    "targetMin": 24,
+    "targetMax": 100,
+    "patterns": [
+      "예약이 있습니다",
+      "오후에는"
+    ],
+    "model": "토요일 오전에 병원 예약이 있습니다. 오후 1시에는 참석할 수 있습니다.",
+    "modelEn": "I have a hospital appointment Saturday morning. I can attend at 1 p.m.",
+    "rubric": [
+      "The reason is specific",
+      "You also say when you can come",
+      "Both parts are complete sentences",
+      "It does not invent a different day"
+    ]
+  },
+  {
+    "id": "w53a",
+    "task": "53",
+    "level": 4,
+    "title": "Phones in one class",
+    "situation": "Describe the chart. Do not add numbers that are not there. 200–300 characters, including spaces.",
+    "targetMin": 200,
+    "targetMax": 300,
+    "patterns": [
+      "조사 결과에 따르면",
+      "가장",
+      "반면에",
+      "따라서"
+    ],
+    "chart": {
+      "title": "수업 중 휴대폰, 2학년 100명",
+      "unit": "명",
+      "note": "Practice numbers. Not a published survey.",
+      "groups": [
+        {
+          "label": "가방에 넣자",
+          "value": 62
+        },
+        {
+          "label": "반대",
+          "value": 25
+        },
+        {
+          "label": "잘 모름",
+          "value": 13
+        }
+      ]
+    },
+    "model": "2학년 100명에게 수업 중 휴대폰을 어떻게 해야 하는지 물었습니다. 조사 결과에 따르면 가방에 넣자는 답이 62명으로 가장 많았습니다. 반대는 25명이었고, 잘 모르겠다는 답은 13명이었습니다. 찬성은 반대보다 두 배 이상 많았습니다. 반면에 의견을 정하지 못한 학생도 적지 않았습니다. 따라서 이 학급에서는 수업 중 휴대폰을 가방에 넣자는 쪽이 더 많았다고 할 수 있습니다.",
+    "modelEn": "100 second-years were asked about phones in class. 62 wanted them in bags, 25 disagreed, and 13 were unsure. Agreement was more than double the disagreement, so that side was larger in this class.",
+    "rubric": [
+      "The first sentence says what was asked",
+      "The biggest and smallest groups are both there",
+      "The numbers match the chart",
+      "There is a short closing, not a new opinion with new facts",
+      "No number was invented"
+    ]
+  },
+  {
+    "id": "w53b",
+    "task": "53",
+    "level": 4,
+    "title": "Weekday study minutes",
+    "situation": "Describe how long students study after school. Stay inside 200–300 characters. Use only these minutes.",
+    "targetMin": 200,
+    "targetMax": 300,
+    "patterns": [
+      "평균",
+      "가장 길다",
+      "가장 짧다",
+      "차이"
+    ],
+    "chart": {
+      "title": "방과 후 공부 시간 (분)",
+      "unit": "분",
+      "note": "Fictional school average. 90 students.",
+      "groups": [
+        {
+          "label": "1학년",
+          "value": 40
+        },
+        {
+          "label": "2학년",
+          "value": 55
+        },
+        {
+          "label": "3학년",
+          "value": 30
+        }
+      ]
+    },
+    "model": "한 고등학교에서 방과 후 공부 시간을 학년별로 조사했습니다. 평균을 보면 2학년이 55분으로 가장 길었습니다. 1학년은 40분이었습니다. 3학년은 30분으로 가장 짧았습니다. 2학년과 3학년의 차이는 25분입니다. 학년이 올라간다고 공부 시간이 계속 늘지는 않았습니다. 이 수치는 학년별 평균이고, 학생 90명의 자료입니다. 따라서 이 자료에서는 2학년의 방과 후 공부가 가장 길다고 정리할 수 있습니다.",
+    "modelEn": "After-school study averages 55 minutes for year 2, 40 for year 1, and 30 for year 3. Year 2 is longest. Higher year does not mean more minutes here.",
+    "rubric": [
+      "All three years appear",
+      "The longest and shortest are named",
+      "A difference or comparison is included",
+      "The closing restates the chart, not a new story",
+      "Characters land between 200 and 300"
+    ]
+  },
+  {
+    "id": "w54a",
+    "task": "54",
+    "level": 4,
+    "title": "Phones during class",
+    "situation": "Write your opinion: should high school students put phones in their bags during class? 600–700 characters. Give two reasons and one concrete example from school life. You may mention a dictionary as the exception.",
+    "bullets": [
+      "First sentence: your opinion, in 합니다체",
+      "Reason 1 plus a specific example",
+      "Reason 2 plus a specific example",
+      "One limit or exception",
+      "Last sentence: the opinion again, in different words"
+    ],
+    "targetMin": 600,
+    "targetMax": 700,
+    "patterns": [
+      "제 생각에는",
+      "첫 번째 이유는",
+      "예를 들어",
+      "두 번째 이유는",
+      "물론",
+      "따라서"
+    ],
+    "model": "제 생각에는 고등학교 수업 시간에는 휴대폰을 가방에 넣는 것이 좋다고 생각합니다.\n\n첫 번째 이유는 집중입니다. 책상 위에 휴대폰이 있으면 알림이 올 때마다 눈이 갑니다. 저는 지난 듣기 연습에서 지문을 따라가다가 문자 소리에 세 번이나 끊겼습니다. 잠깐이라고 생각했지만, 다시 문장으로 돌아오는 데 시간이 걸렸습니다. 알림을 끄고 가방에 넣은 날에는 같은 지문을 끝까지 한 번에 읽었습니다. 그래서 수업 중에는 휴대폰을 보이지 않는 곳에 두는 편이 낫습니다.\n\n두 번째 이유는 공평함입니다. 어떤 학생은 몰래 검색을 하고, 어떤 학생은 규칙을 지킵니다. 그러면 문제 풀이의 출발이 달라집니다. 우리 반은 인원이 많지 않아도 선생님 한 분이 모든 화면을 볼 수는 없습니다. 지난 모의 문제에서 옆 친구가 먼저 답을 말하는 바람에, 저는 제 근거를 적지 못한 적이 있습니다. 규칙을 미리 정하면 서로 눈치를 덜 봅니다.\n\n물론 단어 사전이나 학교 안내문처럼 필요한 때도 있습니다. 그때는 선생님이 허락한 뒤에만 꺼내면 됩니다. 쉬는 시간의 자유는 그대로 둡니다. 수업 밖에서는 써도 됩니다.\n\n따라서 저는 수업이 시작되면 휴대폰을 가방에 넣고, 끝난 뒤에 다시 꺼내는 규칙이 좋다고 생각합니다.",
+    "modelEn": "Phones should go in bags during class because alerts break reading and because secret searching is unfair. A dictionary is fine if the teacher allows it. Breaks are free.",
+    "rubric": [
+      "The opinion is in the first lines",
+      "There are two different reasons",
+      "Each reason has a concrete example",
+      "An exception is handled, not ignored",
+      "The ending repeats the opinion",
+      "The style stays polite and consistent",
+      "It answers phones in class, not a different topic"
+    ]
+  },
+  {
+    "id": "w54b",
+    "task": "54",
+    "level": 4,
+    "title": "Study alone or with a friend",
+    "situation": "Which is better for you before TOPIK: studying alone, or with a friend? Pick one side. 600–700 characters. Two reasons, two examples, and a limit.",
+    "bullets": [
+      "Say the side in sentence one",
+      "Reason 1: what you can control",
+      "Reason 2: what goes wrong in the other way",
+      "A limit: when a friend does help",
+      "Close by repeating the side"
+    ],
+    "targetMin": 600,
+    "targetMax": 700,
+    "patterns": [
+      "저는",
+      "반면에",
+      "예를 들어",
+      "물론",
+      "따라서"
+    ],
+    "model": "저는 토픽을 준비할 때 먼저 혼자 공부하는 편이 낫다고 생각합니다.\n\n첫 번째 이유는 속도를 내가 정할 수 있기 때문입니다. 친구와 같이 읽으면 상대의 속도에 맞추게 됩니다. 저는 지난주에 친구와 긴 지문을 읽다가 모르는 단어를 넘겼습니다. 혼자 다시 읽었을 때는 그 단어가 빈칸의 힌트였습니다. 놓치면 문제가 풀리지 않았습니다. 버스에서 단어만 볼 때도, 긴 글은 집에 와서 혼자 다시 봅니다. 그래서 첫 읽기는 혼자 하는 것이 안전합니다.\n\n두 번째 이유는 쓰기입니다. 의견을 친구와 바로 나누면 내 문장이 생기지 않습니다. 예를 들어 53번 그래프를 같이 보면, 친구가 말한 숫자를 내가 쓴 것처럼 느끼기 쉽습니다. 시험장에서는 옆 사람과 말할 수 없습니다. 혼자 200자 이상을 써 봐야 시간이 얼마나 걸리는지 압니다. 지난 연습에서는 25분이 걸려서야 250자를 넘겼습니다.\n\n물론 친구가 쓸모없을 때는 아닙니다. 답을 고른 뒤에 왜 틀렸는지 물어볼 때는 친구가 도움이 됩니다. 설명은 내가 먼저 쓴 다음에 듣는 것이 좋습니다.\n\n따라서 읽기와 쓰기의 첫 시도는 혼자 하고, 틀린 이유를 나중에 같이 확인하는 순서가 좋다고 생각합니다. 이번 달부터는 이 순서를 꼭 지키겠습니다.",
+    "modelEn": "Study the first pass alone so you keep your own pace and produce your own sentences. Ask a friend after you have an answer, when you need the reason you missed.",
+    "rubric": [
+      "One side is clear",
+      "Two reasons are not the same reason twice",
+      "Examples could have happened at school",
+      "The other side is mentioned as a limit",
+      "The last paragraph matches the first",
+      "Length is inside 600–700"
+    ]
+  }
+]

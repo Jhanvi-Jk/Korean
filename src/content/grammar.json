@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "g-ieyo",
+    "pattern": "N이에요/예요",
+    "name": "to be",
+    "level": 1,
+    "meaning": "Says what something is, in polite speech.",
+    "formation": "Batchim + 이에요. No batchim + 예요. 학생이에요. 친구예요.",
+    "examples": [
+      {
+        "ko": "저는 고등학교 2학년이에요.",
+        "en": "I am in 11th grade."
+      },
+      {
+        "ko": "이 사람은 제 친구예요.",
+        "en": "This person is my friend."
+      }
+    ],
+    "mistake": "학생예요 drops 이. 친구이에요 adds an extra 이.",
+    "tags": [
+      "noun",
+      "polite"
+    ]
+  },
+  {
+    "id": "g-ayo",
+    "pattern": "V-아요/어요",
+    "name": "present polite",
+    "level": 1,
+    "meaning": "The everyday polite ending for verbs and adjectives.",
+    "formation": "ㅏ or ㅗ stem + 아요 (가다 → 가요). Other vowels + 어요 (먹다 → 먹어요). 하다 → 해요.",
+    "examples": [
+      {
+        "ko": "학교에 가요.",
+        "en": "I go to school."
+      },
+      {
+        "ko": "책을 읽어요.",
+        "en": "I read a book."
+      }
+    ],
+    "mistake": "먹아요 uses the wrong vowel. 먹어요 is the polite form.",
+    "tags": [
+      "verb",
+      "polite"
+    ]
+  },
+  {
+    "id": "g-eun",
+    "pattern": "N은/는",
+    "name": "topic",
+    "level": 1,
+    "meaning": "Marks what you are talking about. It is not always the doer.",
+    "formation": "Batchim + 은. No batchim + 는. 책은, 저는.",
+    "examples": [
+      {
+        "ko": "저는 학생이에요.",
+        "en": "As for me, I am a student."
+      },
+      {
+        "ko": "김치는 매워요. 사과는 달아요.",
+        "en": "Kimchi is spicy. Apples are sweet."
+      }
+    ],
+    "mistake": "은/는 does not replace 에 or 을 when the noun is a place or an object. 학교에를 is not a form.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-iga",
+    "pattern": "N이/가",
+    "name": "subject",
+    "level": 1,
+    "meaning": "Marks the thing that exists, or the new information.",
+    "formation": "Batchim + 이. No batchim + 가. 물이 있어요. 시간이 없어요.",
+    "examples": [
+      {
+        "ko": "시간이 있어요.",
+        "en": "I have time."
+      },
+      {
+        "ko": "누가 왔어요?",
+        "en": "Who came?"
+      }
+    ],
+    "mistake": "있다 and 없다 take 이/가, not 을/를. 시간을 있어요 is wrong.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-eul",
+    "pattern": "N을/를",
+    "name": "object",
+    "level": 1,
+    "meaning": "Marks the thing the verb acts on.",
+    "formation": "Batchim + 을. No batchim + 를. 책을 읽어요. 음악을 들어요.",
+    "examples": [
+      {
+        "ko": "단어를 열 개 공부해요.",
+        "en": "I study ten words."
+      },
+      {
+        "ko": "물을 마셔요.",
+        "en": "I drink water."
+      }
+    ],
+    "mistake": "가다 and 오다 take a place with 에, not 을. 학교를 가요 is a common miss.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-e",
+    "pattern": "N에",
+    "name": "time or destination",
+    "level": 1,
+    "meaning": "A time, or the place you go to or put something.",
+    "formation": "Noun + 에. 세 시에. 학교에 가요. 책상 위에 있어요.",
+    "examples": [
+      {
+        "ko": "아홉 시에 수업이 있어요.",
+        "en": "I have class at nine."
+      },
+      {
+        "ko": "도서관에 가요.",
+        "en": "I go to the library."
+      }
+    ],
+    "mistake": "If the action happens at a place, use 에서, not 에. 도서관에 공부해요 is the wrong particle.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-eseo",
+    "pattern": "N에서",
+    "name": "place of an action",
+    "level": 1,
+    "meaning": "Where something happens. Also 'from' a place.",
+    "formation": "Place + 에서 + action. 카페에서 기다려요.",
+    "examples": [
+      {
+        "ko": "도서관에서 책을 읽어요.",
+        "en": "I read in the library."
+      },
+      {
+        "ko": "집에서 학교까지 걸어요.",
+        "en": "I walk from home to school."
+      }
+    ],
+    "mistake": "Destination of 가다 stays 에. 학교에서 가요 means you leave from school.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-do",
+    "pattern": "N도",
+    "name": "also",
+    "level": 1,
+    "meaning": "Adds the same fact about another thing. 도 replaces 은/는 or 이/가.",
+    "formation": "Noun + 도. 저도 학생이에요.",
+    "examples": [
+      {
+        "ko": "저도 한국어를 공부해요.",
+        "en": "I study Korean too."
+      },
+      {
+        "ko": "주스도 주세요.",
+        "en": "Juice as well, please."
+      }
+    ],
+    "mistake": "저도은 is doubled. Pick one particle: 저도.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-an",
+    "pattern": "안 V",
+    "name": "not",
+    "level": 1,
+    "meaning": "Negates a verb or adjective in speech.",
+    "formation": "안 before the verb. 안 먹어요. 하다 → 안 해요.",
+    "examples": [
+      {
+        "ko": "고기를 안 먹어요.",
+        "en": "I don't eat meat."
+      },
+      {
+        "ko": "오늘은 안 바빠요.",
+        "en": "I am not busy today."
+      }
+    ],
+    "mistake": "안 goes before the Korean verb, not before the object. 안 밥을 먹어요 is wrong.",
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "id": "g-mot",
+    "pattern": "못 V",
+    "name": "cannot",
+    "level": 1,
+    "meaning": "You do not do it because you cannot, not because you refuse.",
+    "formation": "못 before the verb. 못 가요. 못 해요.",
+    "examples": [
+      {
+        "ko": "오늘은 도서관에 못 가요.",
+        "en": "I can't go to the library today."
+      },
+      {
+        "ko": "아직 빨리 못 읽어요.",
+        "en": "I can't read quickly yet."
+      }
+    ],
+    "mistake": "안 is choice. 못 is ability or circumstance. 매운 음식을 못 먹어요 means you are unable, not that you refuse.",
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "id": "g-go",
+    "pattern": "V-고",
+    "name": "and then",
+    "level": 1,
+    "meaning": "Links two verbs. Often the first happens, then the second.",
+    "formation": "Stem + 고. 먹고 공부해요.",
+    "examples": [
+      {
+        "ko": "밥을 먹고 단어를 봐요.",
+        "en": "I eat and then look at words."
+      },
+      {
+        "ko": "손을 씻고 도시락을 열어요.",
+        "en": "I wash my hands and open my lunch."
+      }
+    ],
+    "mistake": "Don't put 아요 on the first verb. 먹어요고 is wrong. 먹고 is the link.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-want",
+    "pattern": "V-고 싶다",
+    "name": "want to",
+    "level": 1,
+    "meaning": "Wanting to do something. Polite form is 고 싶어요.",
+    "formation": "Stem + 고 싶다. 가다 → 가고 싶어요.",
+    "examples": [
+      {
+        "ko": "한국 노래를 더 듣고 싶어요.",
+        "en": "I want to listen to more Korean songs."
+      },
+      {
+        "ko": "창가에 앉고 싶어요.",
+        "en": "I want to sit by the window."
+      }
+    ],
+    "mistake": "싶다 attaches to a verb stem, not a noun. 커피 싶어요 is wrong. 커피를 마시고 싶어요.",
+    "tags": [
+      "helper"
+    ]
+  },
+  {
+    "id": "g-please",
+    "pattern": "N 주세요",
+    "name": "please give",
+    "level": 1,
+    "meaning": "Asks for a thing.",
+    "formation": "Object + 주세요. 물 한 잔 주세요.",
+    "examples": [
+      {
+        "ko": "메뉴 좀 주세요.",
+        "en": "The menu, please."
+      },
+      {
+        "ko": "사과 하나 주세요.",
+        "en": "One apple, please."
+      }
+    ],
+    "mistake": "주세요 already includes 주다. 줘 주세요 doubles it.",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "g-juseyo",
+    "pattern": "V-아/어 주세요",
+    "name": "please do it for me",
+    "level": 1,
+    "meaning": "A polite request that someone do an action.",
+    "formation": "아요/어요 stem + 주세요. 말하다 → 말해 주세요. 돕다 → 도와주세요.",
+    "examples": [
+      {
+        "ko": "천천히 말해 주세요.",
+        "en": "Please speak slowly."
+      },
+      {
+        "ko": "문을 닫아 주세요.",
+        "en": "Please close the door."
+      }
+    ],
+    "mistake": "하다 verbs become 해 주세요, not 하 주세요.",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "g-lets",
+    "pattern": "V-(으)ㄹ까요?",
+    "name": "shall we",
+    "level": 1,
+    "meaning": "Suggests doing something together, or wonders aloud.",
+    "formation": "Batchim + 을까요. No batchim + ㄹ까요. 하다 → 할까요.",
+    "examples": [
+      {
+        "ko": "도서관에서 만날까요?",
+        "en": "Shall we meet at the library?"
+      },
+      {
+        "ko": "지금 주문을 할까요?",
+        "en": "Shall we order now?"
+      }
+    ],
+    "mistake": "This is a question. A decision you already made is 기로 했어요, not 할까요.",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "g-past",
+    "pattern": "V-았/었어요",
+    "name": "past",
+    "level": 2,
+    "meaning": "Something finished. Polite past.",
+    "formation": "ㅏ/ㅗ + 았어요 (가다 → 갔어요). Other + 었어요 (먹다 → 먹었어요). 하다 → 했어요.",
+    "examples": [
+      {
+        "ko": "어제 친구를 만났어요.",
+        "en": "I met a friend yesterday."
+      },
+      {
+        "ko": "단어를 열 개 공부했어요.",
+        "en": "I studied ten words."
+      }
+    ],
+    "mistake": "오다 is 왔어요, not 오았어요. 하다 is 했어요, not 하았어요.",
+    "tags": [
+      "tense"
+    ]
+  },
+  {
+    "id": "g-future",
+    "pattern": "V-(으)ㄹ 거예요",
+    "name": "future, plan",
+    "level": 2,
+    "meaning": "A plan or a likely future. Polite: ㄹ 거예요.",
+    "formation": "Batchim + 을 거예요. No batchim + ㄹ 거예요. 하다 → 할 거예요.",
+    "examples": [
+      {
+        "ko": "주말에 영화관에 갈 거예요.",
+        "en": "I will go to the movies on the weekend."
+      },
+      {
+        "ko": "내일 틀린 문제를 다시 볼 거예요.",
+        "en": "Tomorrow I will look at the missed questions again."
+      }
+    ],
+    "mistake": "갈 거예요 needs a space before 거예요 in careful writing: 갈 거예요.",
+    "tags": [
+      "tense"
+    ]
+  },
+  {
+    "id": "g-ing",
+    "pattern": "V-고 있다",
+    "name": "in progress",
+    "level": 2,
+    "meaning": "An action happening now. Polite: 고 있어요.",
+    "formation": "Stem + 고 있어요. 읽다 → 읽고 있어요.",
+    "examples": [
+      {
+        "ko": "지금 안내문을 읽고 있어요.",
+        "en": "I am reading the notice now."
+      },
+      {
+        "ko": "비가 오고 있어요.",
+        "en": "It is raining."
+      }
+    ],
+    "mistake": "있다 here is 있어요, not 있어요요. One polite ending is enough.",
+    "tags": [
+      "tense"
+    ]
+  },
+  {
+    "id": "g-must",
+    "pattern": "V-아/어야 하다",
+    "name": "must",
+    "level": 2,
+    "meaning": "Duty or a strong need. Polite: 아야 해요.",
+    "formation": "아요/어요 stem + 야 해요. 가다 → 가야 해요. 읽다 → 읽어야 해요.",
+    "examples": [
+      {
+        "ko": "수험표를 가져가야 해요.",
+        "en": "I have to bring the admission ticket."
+      },
+      {
+        "ko": "빈칸 앞뒤를 읽어야 해요.",
+        "en": "I have to read before and after the blank."
+      }
+    ],
+    "mistake": "먹다 → 먹어야 해요, not 먹아야 해요 with 아 on an 어 verb. 먹어야.",
+    "tags": [
+      "helper"
+    ]
+  },
+  {
+    "id": "g-dont",
+    "pattern": "V-지 마세요",
+    "name": "please don't",
+    "level": 2,
+    "meaning": "A negative request.",
+    "formation": "Stem + 지 마세요. 찍다 → 찍지 마세요.",
+    "examples": [
+      {
+        "ko": "답을 성급하게 찍지 마세요.",
+        "en": "Please don't mark an answer in a rush."
+      },
+      {
+        "ko": "문 앞에 서지 마세요.",
+        "en": "Please don't stand in front of the door."
+      }
+    ],
+    "mistake": "안 마세요 is not the pattern. The verb stem takes 지 마세요.",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "g-can",
+    "pattern": "V-(으)ㄹ 수 있다",
+    "name": "can",
+    "level": 2,
+    "meaning": "Ability or possibility. Negative: ㄹ 수 없어요.",
+    "formation": "Batchim + 을 수 있어요. No batchim + ㄹ 수 있어요.",
+    "examples": [
+      {
+        "ko": "한글은 읽을 수 있어요.",
+        "en": "I can read Hangul."
+      },
+      {
+        "ko": "시험장에서는 사전을 볼 수 없어요.",
+        "en": "You cannot look at a dictionary in the test room."
+      }
+    ],
+    "mistake": "수 is a noun here, so 수 있어요 keeps the space. 수있어요 runs together.",
+    "tags": [
+      "helper"
+    ]
+  },
+  {
+    "id": "g-try",
+    "pattern": "V-아/어 보다",
+    "name": "try",
+    "level": 2,
+    "meaning": "Try something and see. Polite: 아 보세요.",
+    "formation": "Stem as in 아요/어요 + 보세요. 읽다 → 읽어 보세요.",
+    "examples": [
+      {
+        "ko": "이 문장을 소리 내어 읽어 보세요.",
+        "en": "Try reading this sentence out loud."
+      },
+      {
+        "ko": "그래프 제목부터 봐 보세요.",
+        "en": "Try looking at the graph title first."
+      }
+    ],
+    "mistake": "보다 here means try, not watch. 읽어 보세요 is not 'watch reading'.",
+    "tags": [
+      "helper"
+    ]
+  },
+  {
+    "id": "g-if",
+    "pattern": "V-(으)면",
+    "name": "if, when",
+    "level": 2,
+    "meaning": "A condition. If the first part happens, the second follows.",
+    "formation": "Batchim + 으면. No batchim + 면. 하다 → 하면.",
+    "examples": [
+      {
+        "ko": "비가 오면 우산을 가져가요.",
+        "en": "If it rains, I take an umbrella."
+      },
+      {
+        "ko": "시간이 있으면 오답을 적어요.",
+        "en": "If I have time, I write the misses."
+      }
+    ],
+    "mistake": "The second clause can be a request. 으면서 is a different pattern and means 'while'.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-aseo",
+    "pattern": "V-아/어서",
+    "name": "so, and then",
+    "level": 2,
+    "meaning": "A reason, or the next step in a sequence.",
+    "formation": "Same vowel rule as 아요/어요 + 서. 늦다 → 늦어서. 하다 → 해서.",
+    "examples": [
+      {
+        "ko": "늦어서 미안해요.",
+        "en": "Sorry, because I am late."
+      },
+      {
+        "ko": "집에 가서 단어를 복습해요.",
+        "en": "I go home and review words."
+      }
+    ],
+    "mistake": "Don't put a command or 으세요 after a reason 아서. Use 으니까 for 'so please'.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-because",
+    "pattern": "N 때문에 / V-기 때문에",
+    "name": "because",
+    "level": 2,
+    "meaning": "A clear cause. A bit more formal than 아/어서.",
+    "formation": "Noun + 때문에. Verb stem + 기 때문에.",
+    "examples": [
+      {
+        "ko": "비 때문에 소풍이 취소됐어요.",
+        "en": "The picnic was canceled because of rain."
+      },
+      {
+        "ko": "시간이 없기 때문에 듣기만 해요.",
+        "en": "I only do listening because there is no time."
+      }
+    ],
+    "mistake": "때문에 does not take 아서 as well. Pick one reason marker.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-neyo",
+    "pattern": "V-네요",
+    "name": "oh, I see",
+    "level": 2,
+    "meaning": "You just noticed something. It is a reaction, not a plan.",
+    "formation": "Stem + 네요. 춥다 → 춥네요. 하다 → 하네요.",
+    "examples": [
+      {
+        "ko": "이 문제가 생각보다 쉽네요.",
+        "en": "This question is easier than I thought."
+      },
+      {
+        "ko": "벌써 저녁이네요.",
+        "en": "Oh, it is already evening."
+      }
+    ],
+    "mistake": "네요 is not a question by itself. 춥네요? sounds like you are surprised, not asking the temperature.",
+    "tags": [
+      "ending"
+    ]
+  },
+  {
+    "id": "g-promise",
+    "pattern": "V-(으)ㄹ게요",
+    "name": "I'll do it",
+    "level": 2,
+    "meaning": "A promise to the listener, or a decision you tell them now.",
+    "formation": "Batchim + 을게요. No batchim + ㄹ게요. 하다 → 할게요.",
+    "examples": [
+      {
+        "ko": "도착하면 문자할게요.",
+        "en": "I'll text when I arrive."
+      },
+      {
+        "ko": "오 분만 기다릴게요.",
+        "en": "I'll wait just five minutes."
+      }
+    ],
+    "mistake": "ㄹ게요 is first person. Don't use it for the teacher's future. That is ㄹ 거예요.",
+    "tags": [
+      "tense"
+    ]
+  },
+  {
+    "id": "g-than",
+    "pattern": "N보다",
+    "name": "more than",
+    "level": 2,
+    "meaning": "Compares two things.",
+    "formation": "The standard comes after 보다. 버스보다 지하철이 빨라요.",
+    "examples": [
+      {
+        "ko": "택시가 버스보다 비싸요.",
+        "en": "A taxi is more expensive than the bus."
+      },
+      {
+        "ko": "혼자 쓰는 글이 같이 쓰는 글보다 느려요.",
+        "en": "A text I write alone is slower than one we write together."
+      }
+    ],
+    "mistake": "보다 is not the verb 보다 (to see) here. 버스보다 means 'than the bus'.",
+    "tags": [
+      "compare"
+    ]
+  },
+  {
+    "id": "g-not",
+    "pattern": "V-지 않다",
+    "name": "not (long form)",
+    "level": 2,
+    "meaning": "The written negative. Same idea as 안, with a different shape.",
+    "formation": "Stem + 지 않아요. 가다 → 가지 않아요.",
+    "examples": [
+      {
+        "ko": "밤에는 라면을 자주 먹지 않아요.",
+        "en": "I don't often eat ramyeon at night."
+      },
+      {
+        "ko": "답을 바로 보지 않아요.",
+        "en": "I don't look at the answer right away."
+      }
+    ],
+    "mistake": "In one sentence use either 안 or 지 않다, not both.",
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "id": "g-before",
+    "pattern": "V-기 전에",
+    "name": "before doing",
+    "level": 2,
+    "meaning": "Before another action.",
+    "formation": "Stem + 기 전에. 먹다 → 먹기 전에.",
+    "examples": [
+      {
+        "ko": "답을 고르기 전에 질문을 다시 읽어요.",
+        "en": "I read the question again before I choose."
+      },
+      {
+        "ko": "자기 전에 틀린 카드를 봐요.",
+        "en": "I look at missed cards before I sleep."
+      }
+    ],
+    "mistake": "전에 attaches to 기, not to 아요. 먹어요 전에 is wrong.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-after",
+    "pattern": "V-(으)ㄴ 후에",
+    "name": "after doing",
+    "level": 2,
+    "meaning": "After an action is finished.",
+    "formation": "Batchim + 은 후에. No batchim + ㄴ 후에. 하다 → 한 후에.",
+    "examples": [
+      {
+        "ko": "수업을 들은 후에 오답을 적어요.",
+        "en": "After class I write the misses."
+      },
+      {
+        "ko": "밥을 먹은 후에 산책해요.",
+        "en": "After eating I take a walk."
+      }
+    ],
+    "mistake": "After a noun, 후에 is enough: 수업 후에. Don't add 기.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-seems",
+    "pattern": "V-는 것 같다",
+    "name": "it seems",
+    "level": 3,
+    "meaning": "A guess from what you see or read. Useful in inference questions.",
+    "formation": "Verb now: stem + 는 것 같아요. Adjective now: (으)ㄴ 것 같아요. Past verb: (으)ㄴ 것 같아요.",
+    "examples": [
+      {
+        "ko": "학생이 피곤해하는 것 같아요.",
+        "en": "The student seems tired."
+      },
+      {
+        "ko": "이 글은 반대 의견인 것 같아요.",
+        "en": "This text seems to be the opposing view."
+      }
+    ],
+    "mistake": "Adjective present is 큰 것 같아요, not 크는 것 같아요. 는 is for action verbs.",
+    "tags": [
+      "guess"
+    ]
+  },
+  {
+    "id": "g-decide",
+    "pattern": "V-기로 하다",
+    "name": "decide to",
+    "level": 3,
+    "meaning": "A decision. Past 기로 했어요 means you already decided.",
+    "formation": "Stem + 기로 하다. 쉬다 → 쉬기로 했어요.",
+    "examples": [
+      {
+        "ko": "주말에는 쉬기로 했어요.",
+        "en": "I decided to rest on the weekend."
+      },
+      {
+        "ko": "단어를 아침에 하기로 했어요.",
+        "en": "I decided to do words in the morning."
+      }
+    ],
+    "mistake": "기로 하다 is the decision. 고 싶다 is only the wish.",
+    "tags": [
+      "plan"
+    ]
+  },
+  {
+    "id": "g-intend",
+    "pattern": "V-(으)려면",
+    "name": "if you intend to",
+    "level": 3,
+    "meaning": "If that is your aim, here is what you need.",
+    "formation": "Batchim + 으려면. No batchim + 려면. 하다 → 하려면.",
+    "examples": [
+      {
+        "ko": "4급을 받으려면 쓰기를 미루면 안 돼요.",
+        "en": "If you want level 4, you can't put off writing."
+      },
+      {
+        "ko": "제시간에 도착하려면 일찍 출발해야 해요.",
+        "en": "If you intend to arrive on time, you have to leave early."
+      }
+    ],
+    "mistake": "려면 already means 'if you want to'. Don't add 싶으면 in the same clause.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-while",
+    "pattern": "V-다가",
+    "name": "and then, interrupted",
+    "level": 3,
+    "meaning": "You were doing one thing, then switched.",
+    "formation": "Stem + 다가. 읽다가 잠이 들었어요.",
+    "examples": [
+      {
+        "ko": "단어를 외우다가 문자 소리에 흐름이 끊겼어요.",
+        "en": "I was memorizing words when a text broke my focus."
+      },
+      {
+        "ko": "학교에 가다가 우산을 샀어요.",
+        "en": "On the way to school I bought an umbrella."
+      }
+    ],
+    "mistake": "다가 is a switch. 고 is a neat sequence. Don't use 다가 for a planned list.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-soon",
+    "pattern": "V-자마자",
+    "name": "as soon as",
+    "level": 3,
+    "meaning": "The next action happens immediately.",
+    "formation": "Stem + 자마자. 끝나다 → 끝나자마자.",
+    "examples": [
+      {
+        "ko": "수업이 끝나자마자 오답을 적어요.",
+        "en": "As soon as class ends I write the misses."
+      },
+      {
+        "ko": "집에 오자마자 물을 마셔요.",
+        "en": "As soon as I get home I drink water."
+      }
+    ],
+    "mistake": "자마자 does not take 아요 on the first verb. 끝나요자마자 is wrong.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-since",
+    "pattern": "V-(으)ㄴ 지",
+    "name": "time since",
+    "level": 3,
+    "meaning": "How long since something happened.",
+    "formation": "Past modifier + 지 + time. 공부한 지 일주일이 됐어요.",
+    "examples": [
+      {
+        "ko": "한국어를 배운 지 얼마 안 됐어요.",
+        "en": "It has not been long since I started Korean."
+      },
+      {
+        "ko": "계획을 세운 지 일주일이 됐어요.",
+        "en": "It has been a week since I made the plan."
+      }
+    ],
+    "mistake": "지 here is time, not the negative 지 않다. The verb before 지 is a past modifier.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-become",
+    "pattern": "A-아/어지다",
+    "name": "become",
+    "level": 3,
+    "meaning": "A change of state.",
+    "formation": "Adjective stem as in 아요/어요 + 지다. 작다 → 작아져요. 조용하다 → 조용해져요.",
+    "examples": [
+      {
+        "ko": "문제 유형이 익숙해졌어요.",
+        "en": "The question types became familiar."
+      },
+      {
+        "ko": "날이 추워졌어요.",
+        "en": "The weather got cold."
+      }
+    ],
+    "mistake": "ㅂ adjectives change: 춥다 → 추워져요, not 춥어져요.",
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "g-endup",
+    "pattern": "V-게 되다",
+    "name": "end up, come to",
+    "level": 3,
+    "meaning": "A result you didn't fully plan, or a change in situation.",
+    "formation": "Stem + 게 되다. 타다 → 타게 됐어요.",
+    "examples": [
+      {
+        "ko": "집과 학교가 멀어서 버스를 타게 됐어요.",
+        "en": "Home and school are far, so I ended up taking the bus."
+      },
+      {
+        "ko": "친구 때문에 한국 노래를 듣게 됐어요.",
+        "en": "Because of a friend I came to listen to Korean songs."
+      }
+    ],
+    "mistake": "게 되다 is not the same as 고 싶다. One is a result. The other is a wish.",
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "g-evenif",
+    "pattern": "V-더라도",
+    "name": "even if",
+    "level": 3,
+    "meaning": "The second clause happens despite the first.",
+    "formation": "Stem + 더라도. 어렵다 → 어렵더라도.",
+    "examples": [
+      {
+        "ko": "듣기 점수가 낮더라도 포기하지 않아요.",
+        "en": "Even if the listening score is low, I don't give up."
+      },
+      {
+        "ko": "시간이 없더라도 단어 다섯 개는 봐요.",
+        "en": "Even if I have no time, I look at five words."
+      }
+    ],
+    "mistake": "더라도 is stronger than 면. 면 is a normal if. 더라도 is even if.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-said",
+    "pattern": "V-다고 하다",
+    "name": "said that",
+    "level": 3,
+    "meaning": "Reports someone's words. Start with statements.",
+    "formation": "Action verb now: stem + ㄴ/는다고 해요 (가다 → 간다고, 먹다 → 먹는다고). Adjective: stem + 다고 해요 (크다 → 크다고). Noun: (이)라고 해요.",
+    "examples": [
+      {
+        "ko": "선생님이 내일 시험이 있다고 했어요.",
+        "en": "The teacher said there is a test tomorrow."
+      },
+      {
+        "ko": "친구는 그 식당이 유명하다고 했어요.",
+        "en": "My friend said that restaurant is famous."
+      }
+    ],
+    "mistake": "Don't keep the listener ending inside the quote. 간다고요 해요 piles endings. 간다고 했어요 is enough.",
+    "tags": [
+      "speech"
+    ]
+  },
+  {
+    "id": "g-order",
+    "pattern": "V-기 위해",
+    "name": "in order to",
+    "level": 4,
+    "meaning": "Purpose. Common in essays and notices.",
+    "formation": "Stem + 기 위해(서). 합격하다 → 합격하기 위해.",
+    "examples": [
+      {
+        "ko": "4급을 받기 위해 쓰기를 매주 해요.",
+        "en": "I do writing every week in order to get level 4."
+      },
+      {
+        "ko": "집중하기 위해 알림을 껐어요.",
+        "en": "I turned off alerts in order to concentrate."
+      }
+    ],
+    "mistake": "위해 follows 기, a noun form. 받기 위해, not 받어요 위해.",
+    "tags": [
+      "essay"
+    ]
+  },
+  {
+    "id": "g-sothat",
+    "pattern": "V-도록",
+    "name": "so that",
+    "level": 4,
+    "meaning": "So that a result happens, or to the point of.",
+    "formation": "Stem + 도록. 잊지 않도록.",
+    "examples": [
+      {
+        "ko": "잊지 않도록 수험표를 가방 앞에 넣었어요.",
+        "en": "I put the ticket at the front of the bag so I wouldn't forget."
+      },
+      {
+        "ko": "늦지 않도록 일찍 출발해요.",
+        "en": "I leave early so that I am not late."
+      }
+    ],
+    "mistake": "도록 is not a command by itself. The main action comes in the next clause.",
+    "tags": [
+      "essay"
+    ]
+  },
+  {
+    "id": "g-more",
+    "pattern": "V-(으)ㄹ수록",
+    "name": "the more",
+    "level": 4,
+    "meaning": "As one side grows, the other changes.",
+    "formation": "Batchim + 을수록. No batchim + ㄹ수록. 하다 → 할수록.",
+    "examples": [
+      {
+        "ko": "읽을수록 문제 유형이 익숙해져요.",
+        "en": "The more I read, the more familiar the types become."
+      },
+      {
+        "ko": "잘수록 다음 날 집중이 잘 돼요.",
+        "en": "The more I sleep, the better I focus the next day."
+      }
+    ],
+    "mistake": "수록 needs the future modifier ㄹ, not 는. 읽는수록 is wrong.",
+    "tags": [
+      "essay"
+    ]
+  },
+  {
+    "id": "g-wind",
+    "pattern": "V-는 바람에",
+    "name": "because (unwanted)",
+    "level": 4,
+    "meaning": "An unwanted result caused by something that just happened.",
+    "formation": "Action stem + 는 바람에. The result is usually negative and already done.",
+    "examples": [
+      {
+        "ko": "버스를 놓치는 바람에 늦었어요.",
+        "en": "I was late because I missed the bus."
+      },
+      {
+        "ko": "알림이 오는 바람에 흐름이 끊겼어요.",
+        "en": "An alert came, so my focus broke."
+      }
+    ],
+    "mistake": "Don't use 는 바람에 for a happy plan, and don't follow it with a command.",
+    "tags": [
+      "connect"
+    ]
+  },
+  {
+    "id": "g-instead",
+    "pattern": "N 대신에",
+    "name": "instead of",
+    "level": 4,
+    "meaning": "One thing replaces another.",
+    "formation": "Noun + 대신에. Verb: stem + 는 대신에.",
+    "examples": [
+      {
+        "ko": "전화 대신에 문자를 보냈어요.",
+        "en": "I sent a text instead of calling."
+      },
+      {
+        "ko": "밤샘하는 대신에 아침 복습을 해요.",
+        "en": "I review in the morning instead of staying up."
+      }
+    ],
+    "mistake": "대신에 is not 대신해 (do it on someone's behalf). Check the meaning in the sentence.",
+    "tags": [
+      "compare"
+    ]
+  },
+  {
+    "id": "g-compared",
+    "pattern": "N에 비해",
+    "name": "compared with",
+    "level": 4,
+    "meaning": "A comparison you will see in graph writing.",
+    "formation": "Noun + 에 비해(서).",
+    "examples": [
+      {
+        "ko": "작년에 비해 커피 소비가 늘었어요.",
+        "en": "Coffee consumption grew compared with last year."
+      },
+      {
+        "ko": "1학년에 비해 3학년의 수면 시간이 적어요.",
+        "en": "Compared with first-years, third-years sleep less."
+      }
+    ],
+    "mistake": "에 비해 needs the baseline first. Say what you compare against.",
+    "tags": [
+      "compare"
+    ]
+  },
+  {
+    "id": "g-notonly",
+    "pattern": "V-(으)ㄹ 뿐만 아니라",
+    "name": "not only",
+    "level": 4,
+    "meaning": "Adds a second, stronger point. Useful in essays.",
+    "formation": "Batchim + 을 뿐만 아니라. No batchim + ㄹ 뿐만 아니라.",
+    "examples": [
+      {
+        "ko": "지하철은 빠를 뿐만 아니라 저렴해요.",
+        "en": "The subway is not only fast but also cheap."
+      },
+      {
+        "ko": "그 규칙은 집중을 도울 뿐만 아니라 공평해요.",
+        "en": "That rule not only helps focus, it is fair."
+      }
+    ],
+    "mistake": "The second clause should add something. Don't repeat the same adjective.",
+    "tags": [
+      "essay"
+    ]
+  },
+  {
+    "id": "g-although",
+    "pattern": "V-기는 하지만",
+    "name": "although",
+    "level": 4,
+    "meaning": "You grant one point, then turn.",
+    "formation": "Stem + 기는 하지만. 편리하기는 하지만.",
+    "examples": [
+      {
+        "ko": "휴대폰은 편리하기는 하지만 수업을 방해해요.",
+        "en": "Phones are convenient, but they disrupt class."
+      },
+      {
+        "ko": "혼자 공부하기는 하지만 질문은 친구에게 해요.",
+        "en": "I do study alone, but I ask friends questions."
+      }
+    ],
+    "mistake": "하지만 alone can start the next sentence. 기는 하지만 stays inside one sentence.",
+    "tags": [
+      "essay"
+    ]
+  },
+  {
+    "id": "g-whether",
+    "pattern": "V-는지",
+    "name": "whether, embedded question",
+    "level": 4,
+    "meaning": "Puts a question inside a sentence. Common in reading blanks.",
+    "formation": "Verb now: stem + 는지. Adjective: (으)ㄴ지. Past: 았/었는지. Noun: 인지.",
+    "examples": [
+      {
+        "ko": "시험장이 어디인지 아직 몰라요.",
+        "en": "I don't know yet where the test center is."
+      },
+      {
+        "ko": "왜 이 보기가 틀렸는지 적어 두세요.",
+        "en": "Write down why this choice was wrong."
+      }
+    ],
+    "mistake": "Don't keep 까요 inside. 어디인가요 몰라요 doubles the question. 어디인지 몰라요.",
+    "tags": [
+      "reading"
+    ]
+  },
+  {
+    "id": "g-tend",
+    "pattern": "V-는 편이다",
+    "name": "tend to",
+    "level": 4,
+    "meaning": "A soft general habit. Polite: 는 편이에요.",
+    "formation": "Action: stem + 는 편이에요. Adjective: (으)ㄴ 편이에요.",
+    "examples": [
+      {
+        "ko": "저는 아침에 공부하는 편이에요.",
+        "en": "I tend to study in the morning."
+      },
+      {
+        "ko": "이 문제는 쉬운 편이에요.",
+        "en": "This question is on the easy side."
+      }
+    ],
+    "mistake": "편이다 is a tendency, not a rule. Don't use it for a one-time event yesterday.",
+    "tags": [
+      "essay"
+    ]
+  },
+  {
+    "id": "g-advance",
+    "pattern": "V-아/어 놓다",
+    "name": "do in advance",
+    "level": 4,
+    "meaning": "Do it now and leave the result in place.",
+    "formation": "아요/어요 stem + 놓다. 열다 → 열어 놓다. 하다 → 해 놓다.",
+    "examples": [
+      {
+        "ko": "연필을 가방에 넣어 놓았어요.",
+        "en": "I put the pencils in the bag ahead of time."
+      },
+      {
+        "ko": "안내문을 읽어 놓으면 당일에 덜 떨려요.",
+        "en": "If you have read the notice ahead, you shake less on the day."
+      }
+    ],
+    "mistake": "놓다 here is not 'put something down' as the main idea. It means the action stays done.",
+    "tags": [
+      "helper"
+    ]
+  }
+]

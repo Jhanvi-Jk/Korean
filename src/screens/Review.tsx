@@ -1,0 +1,114 @@
+import { useState } from "react";
+import { localISO, uid } from "../lib/dates";
+import { openMistakes } from "../lib/progress";
+import { dueCount } from "../lib/queue";
+import { useStore } from "../lib/store";
+import { QuestionBlock, StickyBar } from "../components/Bits";
+import { Button, EmptyState, PageIntro } from "../components/ui";
+import type { Question } from "../types";
+
+export function ReviewHome() {
+  const { state } = useStore();
+  const due = dueCount(state);
+  const mistakes = openMistakes(state);
+  return (
+    <div>
+      <PageIntro
+        kicker="복습"
+        title="What is due"
+        body="Cards use SM-2. A miss comes back in about ten minutes. A good recall waits a day, then about six. Missed test questions stay here until you get them right twice."
+      />
+      <div className="space-y-2">
+        <a href="#/study/mix" className="block rounded-3xl bg-ink px-4 py-4 text-white">
+          <span className="block text-lg font-bold">Review due cards</span>
+          <span className="text-sm text-[#f4efe6]">{due === 0 ? "None due. The session can still introduce a few." : `${due} due now`}</span>
+        </a>
+        <a href="#/mistakes" className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
+          <span className="block text-lg font-bold">Mistake log</span>
+          <span className="text-sm text-muted">{mistakes.length === 0 ? "Empty. A wrong answer will land here." : `${mistakes.length} still open`}</span>
+        </a>
+      </div>
+    </div>
+  );
+}
+
+export function MistakeRun() {
+  const { state, update } = useStore();
+  const items = openMistakes(state);
+  const [index, setIndex] = useState(0);
+  const [picked, setPicked] = useState<number | null>(null);
+  const [revealed, setRevealed] = useState(false);
+  const mistake = items[index];
+  if (!mistake) {
+    return (
+      <div>
+        <PageIntro title="Mistake log" />
+        <EmptyState title="Nothing waiting" body="Wrong reading and listening answers are stored on this phone until you answer them correctly twice." />
+      </div>
+    );
+  }
+  const question: Question = {
+    id: mistake.id,
+    type: "detail",
+    format: mistake.source,
+    stem: mistake.prompt,
+    stemKo: mistake.stemKo,
+    choices: mistake.choices,
+    scenes: mistake.scenes,
+    answer: mistake.answer,
+    why: mistake.why,
+  };
+  return (
+    <div className="pb-28">
+      <p className="text-xs font-bold text-muted">
+        {index + 1} / {items.length} · missed {mistake.lapses} · right in a row {mistake.hits}
+      </p>
+      <div className="mt-3">
+        <QuestionBlock
+          question={question}
+          selected={picked}
+          revealed={revealed}
+          examMode={false}
+          onSelect={(choice) => setPicked(choice)}
+        />
+      </div>
+      <StickyBar>
+        {!revealed ? (
+          <Button
+            className="w-full"
+            disabled={picked == null}
+            onClick={() => {
+              const correct = picked === mistake.answer;
+              update((prev) => ({
+                ...prev,
+                mistakes: prev.mistakes.map((item) => {
+                  if (item.id !== mistake.id) return item;
+                  const hits = correct ? item.hits + 1 : 0;
+                  return { ...item, hits, lapses: correct ? item.lapses : item.lapses + 1, resolved: hits >= 2, chosen: picked ?? item.chosen };
+                }),
+                activities: [
+                  ...prev.activities,
+                  { id: uid(), at: new Date().toISOString(), day: localISO(), kind: "mistake", ref: mistake.id, correct },
+                ],
+              }));
+              setRevealed(true);
+            }}
+          >
+            Check
+          </Button>
+        ) : (
+          <Button
+            className="w-full"
+            onClick={() => {
+              setPicked(null);
+              setRevealed(false);
+              setIndex((value) => value + 1);
+            }}
+          >
+            Next
+          </Button>
+        )}
+      </StickyBar>
+    </div>
+  );
+}

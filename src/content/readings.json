@@ -1,0 +1,757 @@
+[
+  {
+    "id": "r01",
+    "level": 1,
+    "kind": "message",
+    "title": "A text after school",
+    "titleKo": "방과 후 문자",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "ko": "미나: {{준호}} 씨, 저 {{지금}} {{학교}} {{앞}}이에요.",
+        "glosses": {
+          "준호": "Junho (a name)",
+          "지금": "now",
+          "학교": "school",
+          "앞": "front"
+        }
+      },
+      {
+        "ko": "준호: 지금 갈게요. {{도서관}}은 다음에 가요.",
+        "glosses": {
+          "도서관": "library"
+        }
+      },
+      {
+        "ko": "미나: 알겠어요. {{주스}}를 살까요?",
+        "glosses": {
+          "주스": "juice"
+        }
+      },
+      {
+        "ko": "준호: 네. 저는 {{사과}} 주스요. 학교 앞 {{가게}}에서 봐요.",
+        "glosses": {
+          "사과": "apple",
+          "가게": "shop"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r01q1",
+        "type": "detail",
+        "format": "TOPIK I reading · short message",
+        "stem": "Where is Mina now?",
+        "stemKo": "미나는 지금 어디에 있습니까?",
+        "choices": [
+          "In the library",
+          "In front of the school",
+          "At home",
+          "On the bus"
+        ],
+        "answer": 1,
+        "why": "미나 says she is 학교 앞, in front of the school."
+      },
+      {
+        "id": "r01q2",
+        "type": "detail",
+        "format": "TOPIK I reading · short message",
+        "stem": "What will they buy?",
+        "stemKo": "두 사람은 무엇을 삽니까?",
+        "choices": [
+          "A book",
+          "Apple juice",
+          "Coffee",
+          "A bus ticket"
+        ],
+        "answer": 1,
+        "why": "준호 asks for 사과 주스, apple juice."
+      },
+      {
+        "id": "r01q3",
+        "type": "inference",
+        "format": "TOPIK I reading · inference",
+        "stem": "What will they not do right now?",
+        "stemKo": "지금 하지 않을 일은 무엇입니까?",
+        "choices": [
+          "Meet at the shop",
+          "Buy a drink",
+          "Go to the library",
+          "Wait in front of the school"
+        ],
+        "answer": 2,
+        "why": "준호 says the library is for next time: 도서관은 다음에 가요."
+      }
+    ]
+  },
+  {
+    "id": "r02",
+    "level": 1,
+    "kind": "notice",
+    "title": "Lunch this week",
+    "titleKo": "이번 주 점심 안내",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "ko": "{{점심}} 안내. {{월요일}} 비빔밥. {{화요일}} 생선구이. {{수요일}} 김치찌개.",
+        "glosses": {
+          "점심": "lunch",
+          "월요일": "Monday",
+          "화요일": "Tuesday",
+          "수요일": "Wednesday"
+        }
+      },
+      {
+        "ko": "점심시간은 12{{시}}부터 1시{{까지}}입니다. {{우유}}는 {{식당}} 안에서만 마실 수 있습니다.",
+        "glosses": {
+          "시": "o'clock",
+          "까지": "until",
+          "우유": "milk",
+          "식당": "cafeteria"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r02q1",
+        "type": "notice",
+        "format": "TOPIK I reading · notice",
+        "stem": "What is for lunch on Tuesday?",
+        "stemKo": "화요일 점심은 무엇입니까?",
+        "choices": [
+          "Bibimbap",
+          "Grilled fish",
+          "Kimchi stew",
+          "Bread and milk"
+        ],
+        "answer": 1,
+        "why": "화요일 is listed with 생선구이, grilled fish."
+      },
+      {
+        "id": "r02q2",
+        "type": "notice",
+        "format": "TOPIK I reading · notice",
+        "stem": "Where can students drink the milk?",
+        "stemKo": "우유는 어디에서 마실 수 있습니까?",
+        "choices": [
+          "Only on the bus",
+          "Only inside the cafeteria",
+          "Only at home",
+          "Anywhere at school"
+        ],
+        "answer": 1,
+        "why": "식당 안에서만 means only inside the cafeteria."
+      },
+      {
+        "id": "r02q3",
+        "type": "detail",
+        "format": "TOPIK I reading · time",
+        "stem": "When does lunch end?",
+        "stemKo": "점심시간은 언제 끝납니까?",
+        "choices": [
+          "At 11",
+          "At 12",
+          "At 1",
+          "At 2"
+        ],
+        "answer": 2,
+        "why": "12시부터 1시까지. It ends at 1."
+      }
+    ]
+  },
+  {
+    "id": "r03",
+    "level": 1,
+    "kind": "notice",
+    "title": "A found pencil case",
+    "titleKo": "분실물 안내",
+    "minutes": 4,
+    "paragraphs": [
+      {
+        "ko": "분실물. {{파란색}} {{필통}}을 {{도서관}}에서 주웠습니다. {{이름}}이 없습니다.",
+        "glosses": {
+          "파란색": "blue",
+          "필통": "pencil case",
+          "도서관": "library",
+          "이름": "name"
+        }
+      },
+      {
+        "ko": "1층 안내 데스크에 두었습니다. 12월 10일{{까지}} 찾아가세요.",
+        "glosses": {
+          "까지": "by, until"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r03q1",
+        "type": "notice",
+        "format": "TOPIK I reading · notice",
+        "stem": "What was found?",
+        "stemKo": "무엇을 주웠습니까?",
+        "choices": [
+          "A blue bag",
+          "A blue pencil case",
+          "A black pen",
+          "A student ID"
+        ],
+        "answer": 1,
+        "why": "파란색 필통 is a blue pencil case."
+      },
+      {
+        "id": "r03q2",
+        "type": "detail",
+        "format": "TOPIK I reading · notice",
+        "stem": "Where should the owner go?",
+        "stemKo": "주인은 어디로 가야 합니까?",
+        "choices": [
+          "The classroom",
+          "The first-floor desk",
+          "The bookstore",
+          "The gym"
+        ],
+        "answer": 1,
+        "why": "It was put at the 1층 안내 데스크."
+      },
+      {
+        "id": "r03q3",
+        "type": "detail",
+        "format": "TOPIK I reading · date",
+        "stem": "By when should they pick it up?",
+        "stemKo": "언제까지 찾아가야 합니까?",
+        "choices": [
+          "December 1",
+          "December 7",
+          "December 10",
+          "December 18"
+        ],
+        "answer": 2,
+        "why": "The notice says 12월 10일까지."
+      }
+    ]
+  },
+  {
+    "id": "r04",
+    "level": 2,
+    "kind": "ad",
+    "title": "Speaking club flyer",
+    "titleKo": "말하기 동아리",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "한국어 말하기 {{동아리}}. {{화요일}}과 {{목요일}}, {{오후}} 4시. {{교실}} 2-3.",
+        "glosses": {
+          "동아리": "school club",
+          "화요일": "Tuesday",
+          "목요일": "Thursday",
+          "오후": "p.m.",
+          "교실": "classroom"
+        }
+      },
+      {
+        "ko": "{{처음}}인 학생도 괜찮습니다. {{회비}}는 없습니다. 가입은 {{반장}}에게 {{문자}}하세요.",
+        "glosses": {
+          "처음": "first time",
+          "회비": "club fee",
+          "반장": "class president",
+          "문자": "text message"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r04q1",
+        "type": "notice",
+        "format": "TOPIK I reading · ad",
+        "stem": "When does the club meet?",
+        "stemKo": "동아리는 언제 모입니까?",
+        "choices": [
+          "Monday and Wednesday at 4",
+          "Tuesday and Thursday at 4",
+          "Every morning at 8",
+          "Saturday at noon"
+        ],
+        "answer": 1,
+        "why": "화요일과 목요일, 오후 4시."
+      },
+      {
+        "id": "r04q2",
+        "type": "detail",
+        "format": "TOPIK I reading · ad",
+        "stem": "How much is the fee?",
+        "stemKo": "회비는 얼마입니까?",
+        "choices": [
+          "5,000 won a month",
+          "There is no fee",
+          "One book",
+          "It depends on the year"
+        ],
+        "answer": 1,
+        "why": "회비는 없습니다 means there is no fee."
+      },
+      {
+        "id": "r04q3",
+        "type": "detail",
+        "format": "TOPIK I reading · ad",
+        "stem": "Who should a new student text?",
+        "stemKo": "가입하려면 누구에게 문자합니까?",
+        "choices": [
+          "The teacher",
+          "The class president",
+          "The librarian",
+          "A parent"
+        ],
+        "answer": 1,
+        "why": "가입은 반장에게 문자하세요."
+      }
+    ]
+  },
+  {
+    "id": "r05",
+    "level": 2,
+    "kind": "email",
+    "title": "A note to the teacher",
+    "titleKo": "선생님께 보내는 글",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "ko": "{{선생님}}께. 이번 주 {{토요일}} {{봉사}} 활동을 가고 싶습니다.",
+        "glosses": {
+          "선생님": "teacher",
+          "토요일": "Saturday",
+          "봉사": "volunteer work"
+        }
+      },
+      {
+        "ko": "그런데 {{오전}}에 {{병원}} {{예약}}이 있습니다. {{오후}} 1시에는 갈 수 있습니다.",
+        "glosses": {
+          "오전": "morning",
+          "병원": "hospital",
+          "예약": "appointment",
+          "오후": "afternoon"
+        }
+      },
+      {
+        "ko": "괜찮으면 알려 주세요. 미나 올림.",
+        "glosses": {}
+      }
+    ],
+    "questions": [
+      {
+        "id": "r05q1",
+        "type": "detail",
+        "format": "TOPIK I reading · email",
+        "stem": "What does Mina want to join?",
+        "stemKo": "미나가 가고 싶은 것은 무엇입니까?",
+        "choices": [
+          "A Saturday volunteer activity",
+          "A hospital job",
+          "A morning club",
+          "A birthday party"
+        ],
+        "answer": 0,
+        "why": "She wants to go to Saturday 봉사 활동."
+      },
+      {
+        "id": "r05q2",
+        "type": "detail",
+        "format": "TOPIK I reading · email",
+        "stem": "Why can she not come in the morning?",
+        "stemKo": "오전에 왜 못 갑니까?",
+        "choices": [
+          "She has a test",
+          "She has a hospital appointment",
+          "The bus does not run",
+          "She lost her ticket"
+        ],
+        "answer": 1,
+        "why": "오전에 병원 예약이 있습니다."
+      },
+      {
+        "id": "r05q3",
+        "type": "inference",
+        "format": "TOPIK I reading · inference",
+        "stem": "What is she asking the teacher to do?",
+        "stemKo": "선생님께 무엇을 부탁합니까?",
+        "choices": [
+          "Cancel the activity",
+          "Tell her if 1 p.m. is all right",
+          "Write a hospital note",
+          "Change the date to Sunday"
+        ],
+        "answer": 1,
+        "why": "She can come at 1 and asks 괜찮으면 알려 주세요, please tell her if that is okay."
+      }
+    ]
+  },
+  {
+    "id": "r06",
+    "level": 2,
+    "kind": "notice",
+    "title": "Elevator check",
+    "titleKo": "엘리베이터 점검",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "{{엘리베이터}} 점검. 12월 18일 {{오전}} 9{{시}}부터 11시까지 엘리베이터를 사용할 수 없습니다.",
+        "glosses": {
+          "엘리베이터": "elevator",
+          "오전": "a.m.",
+          "시": "o'clock"
+        }
+      },
+      {
+        "ko": "{{계단}}을 이용해 주세요. 짐이 많은 학생은 10시 {{전}}에 미리 옮기세요.",
+        "glosses": {
+          "계단": "stairs",
+          "전": "before"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r06q1",
+        "type": "notice",
+        "format": "TOPIK II reading · notice",
+        "stem": "At 10 a.m. on December 18, what is true?",
+        "stemKo": "12월 18일 오전 10시에 맞는 것은?",
+        "choices": [
+          "The elevator is running",
+          "The elevator cannot be used",
+          "School is closed",
+          "Students must stay home"
+        ],
+        "answer": 1,
+        "why": "The check runs from 9 to 11, so 10 a.m. is inside that time."
+      },
+      {
+        "id": "r06q2",
+        "type": "detail",
+        "format": "TOPIK II reading · notice",
+        "stem": "What should a student with a lot of bags do?",
+        "stemKo": "짐이 많은 학생은 어떻게 해야 합니까?",
+        "choices": [
+          "Move the bags before 10",
+          "Wait until 11 and use the elevator",
+          "Leave the bags in class",
+          "Call a taxi"
+        ],
+        "answer": 0,
+        "why": "짐이 많은 학생은 10시 전에 미리 옮기세요."
+      }
+    ]
+  },
+  {
+    "id": "r07",
+    "level": 3,
+    "kind": "article",
+    "title": "Sleep and the first class",
+    "titleKo": "잠과 첫 수업",
+    "minutes": 8,
+    "chart": {
+      "title": "Weekday sleep, hours",
+      "unit": "h",
+      "note": "One high school, 120 students. Practice data, not a real survey.",
+      "groups": [
+        {
+          "label": "1st year",
+          "value": 7
+        },
+        {
+          "label": "2nd year",
+          "value": 6
+        },
+        {
+          "label": "3rd year",
+          "value": 5
+        }
+      ]
+    },
+    "paragraphs": [
+      {
+        "ko": "우리 {{학교}} {{학생}} 120명에게 평일 {{수면}} 시간을 물었습니다. 1{{학년}}은 평균 7시간, 2학년은 6시간, 3학년은 5시간이었습니다.",
+        "glosses": {
+          "학교": "school",
+          "학생": "student",
+          "수면": "sleep",
+          "학년": "year"
+        }
+      },
+      {
+        "ko": "{{학년}}이 올라갈수록 잠이 줄었습니다. 잠을 6시간보다 적게 잔 학생은 다음 날 첫 {{수업}}에서 {{집중}}하기 어렵다고 답했습니다.",
+        "glosses": {
+          "학년": "year in school",
+          "수업": "class",
+          "집중": "focus"
+        }
+      },
+      {
+        "ko": "이 글은 성적의 비결을 말하는 글이 아닙니다. {{잠}}과 집중의 {{관계}}를 보여 주는 글입니다.",
+        "glosses": {
+          "잠": "sleep",
+          "관계": "relationship"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r07q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What is the text mainly about?",
+        "stemKo": "이 글의 주제로 가장 알맞은 것은?",
+        "choices": [
+          "How to raise a test score in one night",
+          "Sleep hours by year, and focus the next day",
+          "Why third-years should drink coffee",
+          "A new school cafeteria menu"
+        ],
+        "answer": 1,
+        "why": "The text gives hours by year and links short sleep to a hard first class. It says it is not a secret for grades."
+      },
+      {
+        "id": "r07q2",
+        "type": "detail",
+        "format": "TOPIK II reading · graph",
+        "stem": "Who sleeps the least on weekdays?",
+        "stemKo": "평일에 잠을 가장 적게 자는 학생은?",
+        "choices": [
+          "1st year",
+          "2nd year",
+          "3rd year",
+          "The teachers"
+        ],
+        "answer": 2,
+        "why": "3학년 is 5 hours, the smallest number."
+      },
+      {
+        "id": "r07q3",
+        "type": "inference",
+        "format": "TOPIK II reading · inference",
+        "stem": "Which idea does the text not support?",
+        "stemKo": "글의 내용과 다른 것은?",
+        "choices": [
+          "Sleep gets shorter in higher years",
+          "Short sleep makes the first class harder",
+          "The writer is sharing a grade trick",
+          "120 students were asked"
+        ],
+        "answer": 2,
+        "why": "The last paragraph says this is not a text about a grade secret."
+      }
+    ]
+  },
+  {
+    "id": "r08",
+    "level": 3,
+    "kind": "order",
+    "title": "The missed bus",
+    "titleKo": "놓친 버스",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "ko": "다음 문장을 일이 일어난 순서대로 놓으세요.",
+        "glosses": {}
+      },
+      {
+        "ko": "(가) 그래서 {{알람}}을 두 개 맞췄습니다. (나) 어제 첫 {{버스}}를 놓쳤습니다. (다) 오늘은 일찍 {{도착}}했습니다. (라) {{역}}까지 뛰었지만 이미 출발한 뒤였습니다.",
+        "glosses": {
+          "알람": "alarm",
+          "버스": "bus",
+          "도착": "arrival",
+          "역": "station"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r08q1",
+        "type": "order",
+        "format": "TOPIK II reading · sentence order",
+        "stem": "Which order matches what happened?",
+        "stemKo": "문장의 순서로 알맞은 것은?",
+        "choices": [
+          "나-라-가-다",
+          "가-나-다-라",
+          "다-나-라-가",
+          "라-가-나-다"
+        ],
+        "answer": 0,
+        "why": "She missed the bus (나), ran and it had already left (라), so she set two alarms (가), and today she arrived early (다)."
+      },
+      {
+        "id": "r08q2",
+        "type": "inference",
+        "format": "TOPIK II reading · inference",
+        "stem": "Why did she set two alarms?",
+        "stemKo": "알람을 두 개 맞춘 이유로 알맞은 것은?",
+        "choices": [
+          "She likes loud music",
+          "She missed the first bus yesterday",
+          "The teacher told her to",
+          "The station closed"
+        ],
+        "answer": 1,
+        "why": "그래서 links the missed bus to the two alarms."
+      }
+    ]
+  },
+  {
+    "id": "r09",
+    "level": 3,
+    "kind": "blank",
+    "title": "Where to read a long text",
+    "titleKo": "긴 글은 어디서",
+    "minutes": 6,
+    "paragraphs": [
+      {
+        "ko": "저는 {{단어}}는 {{버스}}에서 봅니다. 하지만 긴 글은 (  ). 집 {{책상}}이 {{조용}}하기 때문입니다.",
+        "glosses": {
+          "단어": "word",
+          "버스": "bus",
+          "책상": "desk",
+          "조용": "quiet"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r09q1",
+        "type": "blank",
+        "format": "TOPIK II reading · blank",
+        "stem": "Which sentence fits the blank?",
+        "stemKo": "빈칸에 들어갈 말로 알맞은 것은?",
+        "choices": [
+          "버스에서 끝까지 읽습니다",
+          "집에서 읽는 편입니다",
+          "친구에게 읽어 달라고 합니다",
+          "시험 당일에만 봅니다"
+        ],
+        "answer": 1,
+        "why": "하지만 contrasts words-on-the-bus with long texts. The next sentence gives the reason: the desk at home is quiet."
+      },
+      {
+        "id": "r09q2",
+        "type": "detail",
+        "format": "TOPIK II reading · detail",
+        "stem": "What does she do on the bus?",
+        "stemKo": "버스에서 하는 일은?",
+        "choices": [
+          "Reads long texts",
+          "Looks at words",
+          "Sleeps",
+          "Writes an essay"
+        ],
+        "answer": 1,
+        "why": "단어는 버스에서 봅니다."
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "level": 4,
+    "kind": "essay",
+    "title": "A survey about phones",
+    "titleKo": "휴대폰 설문",
+    "minutes": 9,
+    "chart": {
+      "title": "Phones in class, 100 second-years",
+      "unit": "",
+      "note": "Made-up class survey for practice.",
+      "groups": [
+        {
+          "label": "Agree, bag",
+          "value": 62
+        },
+        {
+          "label": "Disagree",
+          "value": 25
+        },
+        {
+          "label": "Not sure",
+          "value": 13
+        }
+      ]
+    },
+    "paragraphs": [
+      {
+        "ko": "일부 학생은 수업 시간에 {{휴대폰}}으로 {{단어}}를 찾는 것이 좋다고 말합니다. 그러나 제가 다니는 학교의 {{설문}}에서는 다른 결과가 나왔습니다.",
+        "glosses": {
+          "휴대폰": "cell phone",
+          "단어": "word",
+          "설문": "survey"
+        }
+      },
+      {
+        "ko": "2학년 100명 가운데 62명이 수업 중에는 휴대폰을 {{가방}}에 넣어야 한다고 답했습니다. {{반대}}는 25명, 잘 모르겠다는 13명이었습니다.",
+        "glosses": {
+          "가방": "bag",
+          "반대": "disagreement"
+        }
+      },
+      {
+        "ko": "{{찬성}} 이유는 단순했습니다. {{알림}}이 오면 {{지문}}이 끊긴다는 것입니다. 반대하는 학생은 {{사전}}과 안내문을 바로 볼 수 있어야 한다고 했습니다.",
+        "glosses": {
+          "찬성": "agreement",
+          "알림": "alert",
+          "지문": "passage",
+          "사전": "dictionary"
+        }
+      },
+      {
+        "ko": "이 글의 필자는 숫자를 먼저 보여 준 뒤, 양쪽 {{이유}}를 짧게 전합니다. 필자가 규칙을 이미 정했다고 보기는 어렵습니다.",
+        "glosses": {
+          "이유": "reason"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "r10q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer do in this text?",
+        "stemKo": "필자가 이 글에서 하는 일은?",
+        "choices": [
+          "Announces a new school rule",
+          "Reports numbers, then both reasons",
+          "Tells students to throw phones away",
+          "Compares two cities"
+        ],
+        "answer": 1,
+        "why": "The last paragraph says the writer shows numbers first, then both reasons."
+      },
+      {
+        "id": "r10q2",
+        "type": "detail",
+        "format": "TOPIK II reading · data",
+        "stem": "How many students said they were not sure?",
+        "stemKo": "잘 모르겠다고 답한 학생은 몇 명입니까?",
+        "choices": [
+          "13",
+          "25",
+          "62",
+          "100"
+        ],
+        "answer": 0,
+        "why": "잘 모르겠다는 13명."
+      },
+      {
+        "id": "r10q3",
+        "type": "inference",
+        "format": "TOPIK II reading · writer's stance",
+        "stem": "Which reading of the writer is best?",
+        "stemKo": "필자의 태도로 알맞은 것은?",
+        "choices": [
+          "The writer has already made the rule",
+          "The writer is only angry",
+          "The writer is reporting, not deciding the rule",
+          "The writer disagrees with the survey"
+        ],
+        "answer": 2,
+        "why": "필자가 규칙을 이미 정했다고 보기는 어렵습니다."
+      }
+    ]
+  }
+]
