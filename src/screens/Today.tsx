@@ -3,6 +3,7 @@ import { daysBetween, formatPretty, localISO, parseISODate } from "../lib/dates"
 import { buildDay } from "../lib/plan";
 import { dayDone, skillBars, taskComplete } from "../lib/progress";
 import { useStore } from "../lib/store";
+import { MockAgenda } from "../components/MockAgenda";
 import { Bar, Card, Chip, cx } from "../components/ui";
 
 export function Today() {
@@ -76,6 +77,13 @@ export function Today() {
           })}
         </div>
       </section>
+      {done ? (
+        <a href={`#/quiz/plan/${today}`} className="block rounded-3xl bg-ink px-4 py-4 text-white">
+          <span className="block font-bold">Pop quiz for today</span>
+          <span className="text-sm text-[#f4efe6]">5–10 questions on what this day covered.</span>
+        </a>
+      ) : null}
+      <MockAgenda />
       </div>
       <section>
         <h2 className="mb-2 text-lg font-bold">Skills</h2>

@@ -133,7 +133,10 @@ export function AudioPlayer({ id }: { id: string }) {
         <div className="mt-6 rounded-3xl bg-pine-soft p-4">
           <p className="font-bold text-pine">Lesson complete.</p>
           <p className="mt-1 text-sm text-pine">The same lines will return in later reviews as cards, not as a second copy of this tape.</p>
-          <Button className="mt-3" onClick={() => { setCursor(0); cursorRef.current = 0; }}>
+          <a href={`#/quiz/audio/${id}`} className="mt-3 block rounded-2xl bg-ink py-3 text-center font-bold text-white">
+            Pop quiz
+          </a>
+          <Button className="mt-2" variant="quiet" onClick={() => { setCursor(0); cursorRef.current = 0; }}>
             Play again
           </Button>
         </div>

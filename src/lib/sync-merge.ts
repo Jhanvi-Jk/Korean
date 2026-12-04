@@ -1,6 +1,7 @@
 import type { ImportedExam, MockReport } from "./exam";
 import type { CardState } from "./srs";
-import type { Activity, Mistake, Persisted, WritingDraft } from "./persist";
+import type { MockMove } from "./mock-schedule";
+import type { Activity, Mistake, Persisted, QuizAttempt, WritingDraft } from "./persist";
 
 /**
  * Merge two copies of progress.
@@ -26,6 +27,8 @@ export function mergeProgress(base: Persisted, incoming: Persisted): Persisted {
     lessonStep: mergeSteps(base.lessonStep, incoming.lessonStep),
     reports: mergeReports(base.reports ?? [], incoming.reports ?? []),
     importedExams: mergeImports(base.importedExams ?? [], incoming.importedExams ?? []),
+    quizzes: mergeQuizzes(base.quizzes ?? [], incoming.quizzes ?? []),
+    mockMoves: mergeMoves(base.mockMoves ?? {}, incoming.mockMoves ?? {}),
   };
 }
 
@@ -116,6 +119,25 @@ function mergeImports(base: ImportedExam[], incoming: ImportedExam[]): ImportedE
     if (!previous || later(previous.importedAt, exam.importedAt) === "incoming") byId.set(exam.id, exam);
   }
   return [...byId.values()];
+}
+
+function mergeQuizzes(base: QuizAttempt[], incoming: QuizAttempt[]): QuizAttempt[] {
+  const byId = new Map<string, QuizAttempt>();
+  for (const quiz of base) byId.set(quiz.id, quiz);
+  for (const quiz of incoming) {
+    const previous = byId.get(quiz.id);
+    if (!previous || later(previous.at, quiz.at) === "incoming") byId.set(quiz.id, quiz);
+  }
+  return [...byId.values()].sort((a, b) => a.at.localeCompare(b.at));
+}
+
+function mergeMoves(base: Record<string, MockMove>, incoming: Record<string, MockMove>): Record<string, MockMove> {
+  const moves: Record<string, MockMove> = { ...base };
+  for (const [id, move] of Object.entries(incoming)) {
+    const previous = moves[id];
+    if (!previous || later(previous.at, move.at) === "incoming") moves[id] = move;
+  }
+  return moves;
 }
 
 function mergeSteps(base: Record<string, number>, incoming: Record<string, number>): Record<string, number> {

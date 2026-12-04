@@ -176,8 +176,8 @@ export function ReadingView({ id }: { id: string }) {
             {step + 1 >= passage.questions.length ? "Score" : "Next question"}
           </Button>
         ) : (
-          <a href="#/read" className="block rounded-2xl bg-ink py-3 text-center font-bold text-white">
-            More reading
+          <a href={`#/quiz/read/${passage.id}`} className="block rounded-2xl bg-ink py-3 text-center font-bold text-white">
+            Pop quiz
           </a>
         )}
       </StickyBar>
@@ -329,8 +329,8 @@ export function ListeningView({ id }: { id: string }) {
             Next
           </Button>
         ) : (
-          <a href="#/listen" className="block rounded-2xl bg-ink py-3 text-center font-bold text-white">
-            More listening
+          <a href={`#/quiz/listen/${set.id}`} className="block rounded-2xl bg-ink py-3 text-center font-bold text-white">
+            Pop quiz
           </a>
         )}
       </StickyBar>

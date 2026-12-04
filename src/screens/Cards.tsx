@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { rememberQueue } from "./Quiz";
 import { grammar, grammarById, vocab, vocabById } from "../content";
 import { localISO, parseISODate, uid } from "../lib/dates";
 import { dayContext } from "../lib/plan";
@@ -43,6 +44,9 @@ export function CardSession({ mode }: { mode: Mode }) {
   });
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  useEffect(() => {
+    if (queue.length > 0 && index >= queue.length) rememberQueue(mode, dayKey, queue);
+  }, [index, queue, mode, dayKey]);
   const id = queue[index];
   const direction = state.settings.cardDirection;
 
@@ -53,7 +57,11 @@ export function CardSession({ mode }: { mode: Mode }) {
         <EmptyState
           title="Session done"
           body="Those cards are scheduled. Again comes back in about ten minutes. Good waits until tomorrow or longer."
-          action={<a className="font-bold text-pine" href="#/">Back to today</a>}
+          action={
+            <a className="font-bold text-pine" href={`#/quiz/study/${mode}?day=${dayKey}`}>
+              Pop quiz on these cards
+            </a>
+          }
         />
       </div>
     );

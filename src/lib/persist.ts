@@ -1,11 +1,13 @@
 import type { ImportedExam, MockReport } from "./exam";
+import type { MockMove } from "./mock-schedule";
+import type { QuizSkill } from "./quiz";
 import type { CardState } from "./srs";
 
 export interface Activity {
   id: string;
   at: string;
   day: string;
-  kind: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "mistake";
+  kind: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "mistake" | "quiz";
   ref?: string;
   correct?: boolean;
   score?: number;
@@ -48,6 +50,17 @@ export interface Settings {
   examMode: boolean;
 }
 
+export interface QuizAttempt {
+  id: string;
+  at: string;
+  source: string;
+  ref: string;
+  title: string;
+  correct: number;
+  total: number;
+  items: { skill: QuizSkill; correct: boolean; vocabId?: string; grammarId?: string }[];
+}
+
 export interface Persisted {
   version: 1;
   settings: Settings;
@@ -61,6 +74,8 @@ export interface Persisted {
   lessonStep: Record<string, number>;
   reports: MockReport[];
   importedExams: ImportedExam[];
+  quizzes: QuizAttempt[];
+  mockMoves: Record<string, MockMove>;
 }
 
 export const defaultSettings = (): Settings => ({
@@ -84,6 +99,8 @@ export function freshState(): Persisted {
     lessonStep: {},
     reports: [],
     importedExams: [],
+    quizzes: [],
+    mockMoves: {},
   };
 }
 
@@ -106,5 +123,7 @@ export function migrateState(raw: unknown): Persisted {
     lessonStep: record.lessonStep ?? {},
     reports: Array.isArray(record.reports) ? record.reports : [],
     importedExams: Array.isArray(record.importedExams) ? record.importedExams : [],
+    quizzes: Array.isArray(record.quizzes) ? record.quizzes : [],
+    mockMoves: record.mockMoves ?? {},
   };
 }

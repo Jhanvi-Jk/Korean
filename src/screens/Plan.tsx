@@ -4,6 +4,7 @@ import { addDays, formatMonth, formatPretty, localISO, parseISODate } from "../l
 import { buildDay } from "../lib/plan";
 import { taskComplete } from "../lib/progress";
 import { useStore } from "../lib/store";
+import { MockAgenda } from "../components/MockAgenda";
 import { BackButton, PageIntro, cx } from "../components/ui";
 
 export function PlanScreen() {
@@ -71,6 +72,9 @@ export function PlanScreen() {
         <p className="text-xs font-bold text-muted">{formatPretty(parseISODate(selected))}</p>
         <h2 className="mt-1 text-lg font-bold">{plan.theme}</h2>
         <p className="mt-1 text-sm text-muted">{plan.detail}</p>
+        <div className="mt-3">
+          <MockAgenda focus={selected} />
+        </div>
         <ul className="mt-3 space-y-2">
           {plan.tasks.map((task) => (
             <li key={task.id}>

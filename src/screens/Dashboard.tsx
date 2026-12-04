@@ -1,4 +1,6 @@
 import { buildPace, type PacePoint, type PaceStatus } from "../lib/pace";
+import type { QuizAttempt } from "../lib/persist";
+import type { QuizSkill } from "../lib/quiz";
 import { useStore } from "../lib/store";
 import { PageIntro } from "../components/ui";
 
@@ -65,10 +67,81 @@ export function Dashboard() {
           </article>
         ))}
       </section>
+      <QuizTrend quizzes={state.quizzes} />
       <a href="#/reports" className="block text-sm font-bold text-pine">
         Mock report history
       </a>
     </div>
+  );
+}
+
+const SKILLS: QuizSkill[] = ["vocab", "grammar", "listening", "reading"];
+const SKILL_COLOR: Record<QuizSkill, string> = {
+  vocab: "#1f6b56",
+  grammar: "#e15b2a",
+  listening: "#8a6a1f",
+  reading: "#1d4e89",
+};
+
+function QuizTrend({ quizzes }: { quizzes: QuizAttempt[] }) {
+  const recent = quizzes.slice(-10);
+  const summary = SKILLS.map((skill) => {
+    let correct = 0;
+    let total = 0;
+    for (const quiz of recent) {
+      for (const item of quiz.items) {
+        if (item.skill !== skill) continue;
+        total += 1;
+        if (item.correct) correct += 1;
+      }
+    }
+    return { skill, correct, total, percent: total ? Math.round((100 * correct) / total) : null };
+  });
+  return (
+    <section className="rounded-3xl border border-line bg-paper-2 p-4">
+      <h2 className="font-bold">Quiz accuracy</h2>
+      {recent.length === 0 ? (
+        <p className="mt-2 text-sm text-muted">No quiz yet. One starts at the end of a lesson, a reading, a listening set, a card session, or a finished plan day.</p>
+      ) : (
+        <>
+          <QuizChart quizzes={recent} />
+          <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
+            {summary.map((row) => (
+              <li key={row.skill}>
+                <span className="font-bold capitalize" style={{ color: SKILL_COLOR[row.skill] }}>
+                  {row.skill}
+                </span>
+                <span className="text-muted"> {row.percent == null ? "—" : `${row.percent}%`}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-2 text-xs text-muted">Each point is that skill’s share of one quiz. The last ten quizzes are on the chart.</p>
+        </>
+      )}
+    </section>
+  );
+}
+
+function QuizChart({ quizzes }: { quizzes: QuizAttempt[] }) {
+  const width = 640;
+  const height = 180;
+  const x = (index: number) => (index / Math.max(quizzes.length - 1, 1)) * (width - 28) + 14;
+  const y = (percent: number) => height - 24 - (percent / 100) * (height - 40);
+  return (
+    <svg viewBox={`0 0 ${width} ${height}`} className="mt-3 w-full" role="img" aria-label="Quiz accuracy by skill">
+      {SKILLS.map((skill) => {
+        const points = quizzes
+          .map((quiz, index) => {
+            const rows = quiz.items.filter((item) => item.skill === skill);
+            if (rows.length === 0) return null;
+            const percent = Math.round((100 * rows.filter((item) => item.correct).length) / rows.length);
+            return `${x(index)},${y(percent)}`;
+          })
+          .filter((point): point is string => point != null);
+        if (points.length === 0) return null;
+        return <polyline key={skill} fill="none" stroke={SKILL_COLOR[skill]} strokeWidth="3" points={points.join(" ")} />;
+      })}
+    </svg>
   );
 }
 

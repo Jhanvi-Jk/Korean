@@ -97,6 +97,10 @@ Two original samples are built in, one for each paper. They are not past papers.
 
 Do not commit copyrighted TOPIK papers. Audio files chosen on the import screen stay on that device. They are not part of the synced progress JSON.
 
+A short quiz follows each audio lesson, reading, listening set, and vocab or grammar session, and a finished plan day. It mixes meaning, listening, a blank, and word order. The score is saved, misses go into the mistake log, and tagged cards are marked Again. Pace shows accuracy by skill for the last ten quizzes. Quiz history syncs with the account.
+
+Sunday at 9:00 is a full timed mock (TOPIK I until March, then the longer TOPIK II). Thursday at 16:00 is one section, and the skill rotates. From June, Wednesday at 9:00 adds a second full paper. Today and the plan list what is coming, mark a missed one, and can move it to the next day. That move syncs too.
+
 ## Same progress on a phone and a laptop
 
 Sign-in is optional. With no account, the deck stays on that device. With an account, each change is merged onto the copy stored for that person:

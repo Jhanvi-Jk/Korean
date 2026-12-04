@@ -13,6 +13,7 @@ import { ReportHistory, ReportView } from "./screens/Report";
 import { More, Settings, Structure } from "./screens/More";
 import { ListeningList, ListeningView, ReadingList, ReadingView } from "./screens/Passage";
 import { PlanScreen } from "./screens/Plan";
+import { QuizScreen } from "./screens/Quiz";
 import { MistakeRun, ReviewHome } from "./screens/Review";
 import { Today } from "./screens/Today";
 import { WriteEditor, WriteHome } from "./screens/Write";
@@ -44,6 +45,7 @@ function Routes() {
   if (head === "import") return <ImportExam />;
   if (head === "reports") return <ReportHistory />;
   if (head === "report" && tail) return <ReportView id={tail} />;
+  if (head === "quiz" && parts[1] && parts[2]) return <QuizScreen source={parts[1]} refId={parts[2]} />;
   if (head === "plan") return <PlanScreen />;
   if (head === "settings") return <Settings />;
   if (head === "structure") return <Structure />;
