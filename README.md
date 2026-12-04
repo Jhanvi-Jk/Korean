@@ -80,6 +80,23 @@ npm run build
 
 `scripts/build-content.mjs` can regenerate the JSON from the authoring files in `scripts/`. Day-to-day edits belong in the JSON. Do not run the generator after you have edited the JSON by hand, or it will overwrite those edits.
 
+## Full mocks and a paper you downloaded
+
+Full exam mode follows the real order and clocks: TOPIK I is listening 40 minutes then reading 60. TOPIK II is listening 60, writing 50, a break, then reading 70. It asks for fullscreen, logs a strike if the tab blurs or fullscreen drops, blocks the in-app links, hides the key until the end, and submits when the clock hits zero. The browser still cannot lock the device. On iPhone use Guided Access. On Android pin the screen.
+
+The report gives points per section, an estimated level from the official cutoffs, accuracy by question type, time on missed items, and the words that showed up on those misses. Missed objective items go into the mistake log, and tagged words are marked Again in the deck. Reports and imported papers sync with the account.
+
+Two original samples are built in, one for each paper. They are not past papers. To load a paper you downloaded yourself, convert it to JSON and use More → Import a paper. Shape:
+
+- `id`, `title`, `paper` (`"I"` or `"II"`), `sections` in test order
+- each section: `skill` (`listening`, `writing`, or `reading`), `minutes`, `title`, `items`
+- each item: `id`, `number`, `type`, `stem`, `choices`, `answer` (choice index, or `-1` for writing)
+- optional: `stemKo`, `passage`, `passageTitle`, `why`, `points`, `task`, `targetMin`, `targetMax`, `model`, `vocabIds`
+- `audio.url` for a file you host, `audio.file` as the filename note, `audio.lines` so the app can still speak a transcript
+- `images`: picture URLs, or scene names such as `umbrella`, `bus`, `library`
+
+Do not commit copyrighted TOPIK papers. Audio files chosen on the import screen stay on that device. They are not part of the synced progress JSON.
+
 ## Same progress on a phone and a laptop
 
 Sign-in is optional. With no account, the deck stays on that device. With an account, each change is merged onto the copy stored for that person:

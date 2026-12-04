@@ -6,8 +6,10 @@ import mocksJson from "./mocks.json" with { type: "json" };
 import planJson from "./plan.json" with { type: "json" };
 import promptsJson from "./prompts.json" with { type: "json" };
 import readingsJson from "./readings.json" with { type: "json" };
+import sampleExamsJson from "./sample-exams.json" with { type: "json" };
 import toolkitJson from "./toolkit.json" with { type: "json" };
 import vocabJson from "./vocab.json" with { type: "json" };
+import type { ExamPaper } from "../lib/exam";
 import type {
   AudioLesson,
   Drill,
@@ -28,6 +30,7 @@ export const listenings = listeningsJson as ListeningSet[];
 export const drills = drillsJson as Drill[];
 export const prompts = promptsJson as WritingPrompt[];
 export const toolkit = toolkitJson as { sentence: string[]; essay: string[]; graph: string[] };
+export const sampleExams = sampleExamsJson as ExamPaper[];
 export const mocks = mocksJson as MockSection[];
 export const planFile = planJson as PlanFile;
 

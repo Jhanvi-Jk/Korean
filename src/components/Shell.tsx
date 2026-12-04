@@ -6,6 +6,14 @@ import { useRoute } from "../lib/route";
 import { useStore } from "../lib/store";
 import { cx } from "./ui";
 
+const sideExtra = {
+  id: "dashboard",
+  href: "#/dashboard",
+  label: "진도",
+  en: "Pace",
+  match: (path: string) => path === "/dashboard",
+};
+
 const tabs = [
   { id: "today", href: "#/", label: "오늘", en: "Today", match: (path: string) => path === "/" },
   {
@@ -38,7 +46,9 @@ const tabs = [
     label: "더보기",
     en: "More",
     match: (path: string) =>
-      ["/more", "/plan", "/settings", "/mock", "/structure"].some((item) => path === item || path.startsWith(`${item}/`)),
+      ["/more", "/plan", "/settings", "/mock", "/structure", "/exam", "/import", "/reports", "/report"].some(
+        (item) => path === item || path.startsWith(`${item}/`),
+      ),
   },
 ];
 
@@ -73,7 +83,7 @@ export function Shell({ children }: { children: ReactNode }) {
         </a>
         <p className="mt-1 text-sm text-muted">TOPIK, one step a day</p>
         <nav className="mt-8 flex flex-1 flex-col gap-1">
-          {tabs.map((tab) => {
+          {[tabs[0], sideExtra, ...tabs.slice(1)].map((tab) => {
             const on = tab.match(path);
             return (
               <a

@@ -1,0 +1,5233 @@
+[
+  {
+    "id": "sample-topik-i",
+    "title": "한걸음 sample · TOPIK I",
+    "paper": "I",
+    "note": "Original practice in the TOPIK I shape: listening 1–30, then reading 31–70. Not a past paper.",
+    "sections": [
+      {
+        "skill": "listening",
+        "minutes": 40,
+        "title": "듣기",
+        "items": [
+          {
+            "id": "si-l-1",
+            "number": 1,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 와요. 우산이 있어요.",
+                  "en": "It is raining and there is an umbrella.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "soccer",
+              "umbrella",
+              "bowl",
+              "bed"
+            ],
+            "choices": [
+              "Soccer",
+              "Umbrella in the rain",
+              "Soup",
+              "Sleeping"
+            ],
+            "answer": 1,
+            "why": "It is raining and there is an umbrella.",
+            "vocabIds": [
+              "v493"
+            ]
+          },
+          {
+            "id": "si-l-2",
+            "number": 2,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "공원에서 축구를 해요.",
+                  "en": "Someone plays soccer in the park.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "bowl",
+              "soccer",
+              "bed"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soup",
+              "Soccer",
+              "Sleeping"
+            ],
+            "answer": 2,
+            "why": "Someone plays soccer in the park.",
+            "vocabIds": [
+              "v037",
+              "v511"
+            ]
+          },
+          {
+            "id": "si-l-3",
+            "number": 3,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "따뜻한 국을 먹어요.",
+                  "en": "Someone eats warm soup.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "soccer",
+              "bed",
+              "bowl"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soccer",
+              "Sleeping",
+              "Soup"
+            ],
+            "answer": 3,
+            "why": "Someone eats warm soup.",
+            "vocabIds": []
+          },
+          {
+            "id": "si-l-4",
+            "number": 4,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "지금 침대에서 자요.",
+                  "en": "Someone is sleeping in bed.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "bed",
+              "umbrella",
+              "soccer",
+              "bowl"
+            ],
+            "choices": [
+              "Sleeping",
+              "Umbrella in the rain",
+              "Soccer",
+              "Soup"
+            ],
+            "answer": 0,
+            "why": "Someone is sleeping in bed.",
+            "vocabIds": [
+              "v078",
+              "v102"
+            ]
+          },
+          {
+            "id": "si-l-5",
+            "number": 5,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "도서관에서 책을 읽어요.",
+                  "en": "Someone reads in the library.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "library",
+              "soccer",
+              "bowl"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Library",
+              "Soccer",
+              "Soup"
+            ],
+            "answer": 1,
+            "why": "Someone reads in the library.",
+            "vocabIds": [
+              "v029"
+            ]
+          },
+          {
+            "id": "si-l-6",
+            "number": 6,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스 정류장에서 기다려요.",
+                  "en": "Someone waits at the bus stop.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "soccer",
+              "bus",
+              "bowl"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soccer",
+              "Bus",
+              "Soup"
+            ],
+            "answer": 2,
+            "why": "Someone waits at the bus stop.",
+            "vocabIds": [
+              "v483"
+            ]
+          },
+          {
+            "id": "si-l-7",
+            "number": 7,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "자전거를 타고 학교에 가요.",
+                  "en": "Someone rides a bicycle to school.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "soccer",
+              "bowl",
+              "bike"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soccer",
+              "Soup",
+              "Bicycle"
+            ],
+            "answer": 3,
+            "why": "Someone rides a bicycle to school.",
+            "vocabIds": [
+              "v486",
+              "v027"
+            ]
+          },
+          {
+            "id": "si-l-8",
+            "number": 8,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "약국에서 감기약을 사요.",
+                  "en": "Someone buys cold medicine at a pharmacy.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "pharmacy",
+              "umbrella",
+              "soccer",
+              "bowl"
+            ],
+            "choices": [
+              "Pharmacy",
+              "Umbrella in the rain",
+              "Soccer",
+              "Soup"
+            ],
+            "answer": 0,
+            "why": "Someone buys cold medicine at a pharmacy.",
+            "vocabIds": [
+              "v031",
+              "v519"
+            ]
+          },
+          {
+            "id": "si-l-9",
+            "number": 9,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "그들은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "주스 하나 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "이천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A classroom",
+              "A hospital",
+              "A cafe",
+              "A station"
+            ],
+            "answer": 2,
+            "why": "A cafe",
+            "vocabIds": [
+              "v089",
+              "v147",
+              "v362"
+            ]
+          },
+          {
+            "id": "si-l-10",
+            "number": 10,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 오네요. 우산이 없어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학교 앞 가게에서 하나 사요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to sleep",
+              "Play soccer",
+              "Cancel the test",
+              "Buy an umbrella"
+            ],
+            "answer": 3,
+            "why": "Buy an umbrella",
+            "vocabIds": [
+              "v027",
+              "v032",
+              "v137",
+              "v147"
+            ]
+          },
+          {
+            "id": "si-l-11",
+            "number": 11,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Saturday at 2",
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 7"
+            ],
+            "answer": 0,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "si-l-12",
+            "number": 12,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 책 빌릴 수 있어요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학생증 주세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A market",
+              "A gym",
+              "Home",
+              "A library"
+            ],
+            "answer": 3,
+            "why": "A library",
+            "vocabIds": [
+              "v006",
+              "v403"
+            ]
+          },
+          {
+            "id": "si-l-13",
+            "number": 13,
+            "type": "response",
+            "stem": "What will they do?",
+            "stemKo": "어떻게 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스가 이미 떠났어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "그럼 지하철을 탑시다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Take the subway",
+              "Wait only for that bus",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 0,
+            "why": "Take the subway",
+            "vocabIds": [
+              "v367",
+              "v484",
+              "v483"
+            ]
+          },
+          {
+            "id": "si-l-14",
+            "number": 14,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "A textbook",
+              "Only a student ID",
+              "Lunch",
+              "An umbrella"
+            ],
+            "answer": 1,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          },
+          {
+            "id": "si-l-15",
+            "number": 15,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "감기약이 있어요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "식사 후에 드세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A pharmacy",
+              "A bookstore",
+              "A park",
+              "A bus"
+            ],
+            "answer": 0,
+            "why": "A pharmacy",
+            "vocabIds": [
+              "v009",
+              "v362",
+              "v519"
+            ]
+          },
+          {
+            "id": "si-l-16",
+            "number": 16,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "연필이 없네요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "서점이 은행 옆이에요. 같이 가요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to the hospital",
+              "Buy a pencil",
+              "Cook dinner",
+              "Take the exam now"
+            ],
+            "answer": 1,
+            "why": "Buy a pencil",
+            "vocabIds": [
+              "v034",
+              "v041",
+              "v052",
+              "v137"
+            ]
+          },
+          {
+            "id": "si-l-17",
+            "number": 17,
+            "type": "notice",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "이번 주만 공책을 30퍼센트 할인합니다. 2층에서 팝니다. 학생증을 보여 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Novels",
+              "Bags",
+              "Notebooks",
+              "Umbrellas"
+            ],
+            "answer": 2,
+            "why": "Notebooks",
+            "vocabIds": [
+              "v171",
+              "v006",
+              "v050",
+              "v138"
+            ]
+          },
+          {
+            "id": "si-l-18",
+            "number": 18,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "이 대화는 어디에서 일어납니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "사과 세 개에 얼마예요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "사천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A classroom",
+              "A market",
+              "A library",
+              "A bank"
+            ],
+            "answer": 1,
+            "why": "A market",
+            "vocabIds": [
+              "v087",
+              "v362",
+              "v368",
+              "v403"
+            ]
+          },
+          {
+            "id": "si-l-19",
+            "number": 19,
+            "type": "response",
+            "stem": "Where should the student go first?",
+            "stemKo": "학생은 먼저 어디로 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "머리가 아파요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "보건실에 먼저 가세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "The library",
+              "The bookstore",
+              "The health room",
+              "Home"
+            ],
+            "answer": 2,
+            "why": "The health room",
+            "vocabIds": [
+              "v006",
+              "v129",
+              "v362",
+              "v514"
+            ]
+          },
+          {
+            "id": "si-l-20",
+            "number": 20,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 7",
+              "Saturday at 2"
+            ],
+            "answer": 3,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "si-l-21",
+            "number": 21,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "다음 열차는 몇 시예요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "십 분 뒤입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A cafe",
+              "A hospital",
+              "A station",
+              "A classroom"
+            ],
+            "answer": 2,
+            "why": "A station",
+            "vocabIds": [
+              "v137",
+              "v403"
+            ]
+          },
+          {
+            "id": "si-l-22",
+            "number": 22,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 오네요. 우산이 없어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학교 앞 가게에서 하나 사요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to sleep",
+              "Play soccer",
+              "Cancel the test",
+              "Buy an umbrella"
+            ],
+            "answer": 3,
+            "why": "Buy an umbrella",
+            "vocabIds": [
+              "v027",
+              "v032",
+              "v137",
+              "v147"
+            ]
+          },
+          {
+            "id": "si-l-23",
+            "number": 23,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Only a student ID",
+              "A textbook",
+              "Lunch",
+              "An umbrella"
+            ],
+            "answer": 0,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          },
+          {
+            "id": "si-l-24",
+            "number": 24,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 바지 입어 봐도 돼요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "탈의실은 왼쪽입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A pharmacy",
+              "A library",
+              "A park",
+              "A clothes shop"
+            ],
+            "answer": 3,
+            "why": "A clothes shop",
+            "vocabIds": [
+              "v009",
+              "v362",
+              "v539"
+            ]
+          },
+          {
+            "id": "si-l-25",
+            "number": 25,
+            "type": "response",
+            "stem": "What will they do?",
+            "stemKo": "어떻게 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스가 이미 떠났어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "그럼 지하철을 탑시다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Take the subway",
+              "Wait only for that bus",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 0,
+            "why": "Take the subway",
+            "vocabIds": [
+              "v367",
+              "v484",
+              "v483"
+            ]
+          },
+          {
+            "id": "si-l-26",
+            "number": 26,
+            "type": "notice",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "이번 주만 공책을 30퍼센트 할인합니다. 2층에서 팝니다. 학생증을 보여 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Novels",
+              "Notebooks",
+              "Bags",
+              "Umbrellas"
+            ],
+            "answer": 1,
+            "why": "Notebooks",
+            "vocabIds": [
+              "v171",
+              "v006",
+              "v050",
+              "v138"
+            ]
+          },
+          {
+            "id": "si-l-27",
+            "number": 27,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "그들은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "주스 하나 주세요. 10시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "이천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A cafe",
+              "A classroom",
+              "A hospital",
+              "A station"
+            ],
+            "answer": 0,
+            "why": "A cafe",
+            "vocabIds": [
+              "v089",
+              "v147",
+              "v362"
+            ]
+          },
+          {
+            "id": "si-l-28",
+            "number": 28,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "연필이 없네요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "서점이 은행 옆이에요. 같이 가요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to the hospital",
+              "Buy a pencil",
+              "Cook dinner",
+              "Take the exam now"
+            ],
+            "answer": 1,
+            "why": "Buy a pencil",
+            "vocabIds": [
+              "v034",
+              "v041",
+              "v052",
+              "v137"
+            ]
+          },
+          {
+            "id": "si-l-29",
+            "number": 29,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 2",
+              "Saturday at 7"
+            ],
+            "answer": 2,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "si-l-30",
+            "number": 30,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 책 빌릴 수 있어요? 11시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학생증 주세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A market",
+              "A library",
+              "A gym",
+              "Home"
+            ],
+            "answer": 1,
+            "why": "A library",
+            "vocabIds": [
+              "v006",
+              "v403"
+            ]
+          }
+        ]
+      },
+      {
+        "skill": "reading",
+        "minutes": 60,
+        "title": "읽기",
+        "items": [
+          {
+            "id": "si-r-31",
+            "number": 31,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "8시",
+              "16시",
+              "열지 않습니다"
+            ],
+            "answer": 1,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-32",
+            "number": 32,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "물",
+              "학생증",
+              "음식물",
+              "물"
+            ],
+            "answer": 2,
+            "why": "음식물 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-33",
+            "number": 33,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "15시",
+              "밤 12시",
+              "16시"
+            ],
+            "answer": 3,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-34",
+            "number": 34,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "월요일",
+              "토요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 0,
+            "why": "월요일 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-35",
+            "number": 35,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "17시",
+              "9시",
+              "열지 않습니다"
+            ],
+            "answer": 2,
+            "why": "9시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-36",
+            "number": 36,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "물병",
+              "학생증",
+              "물",
+              "간식"
+            ],
+            "answer": 3,
+            "why": "간식 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "si-r-37",
+            "number": 37,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "17시",
+              "9시",
+              "16시",
+              "밤 12시"
+            ],
+            "answer": 0,
+            "why": "17시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-38",
+            "number": 38,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "화요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 1,
+            "why": "화요일 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-39",
+            "number": 39,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "11시",
+              "18시",
+              "열지 않습니다",
+              "10시"
+            ],
+            "answer": 3,
+            "why": "10시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-40",
+            "number": 40,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "큰 소리",
+              "노트북",
+              "학생증",
+              "물"
+            ],
+            "answer": 0,
+            "why": "큰 소리 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-41",
+            "number": 41,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "18시",
+              "17시",
+              "밤 12시"
+            ],
+            "answer": 1,
+            "why": "18시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-42",
+            "number": 42,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "수요일",
+              "공휴일"
+            ],
+            "answer": 2,
+            "why": "수요일 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-43",
+            "number": 43,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "9시",
+              "16시",
+              "열지 않습니다"
+            ],
+            "answer": 0,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v423"
+            ]
+          },
+          {
+            "id": "si-r-44",
+            "number": 44,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "물",
+              "도시락 이외의 배달 음식",
+              "학생증",
+              "물"
+            ],
+            "answer": 1,
+            "why": "도시락 이외의 배달 음식 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "si-r-45",
+            "number": 45,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "15시",
+              "16시",
+              "밤 12시"
+            ],
+            "answer": 2,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v423"
+            ]
+          },
+          {
+            "id": "si-r-46",
+            "number": 46,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "공휴일",
+              "목요일"
+            ],
+            "answer": 3,
+            "why": "목요일 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v423"
+            ]
+          },
+          {
+            "id": "si-r-47",
+            "number": 47,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "9시",
+              "17시",
+              "열지 않습니다"
+            ],
+            "answer": 1,
+            "why": "9시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-48",
+            "number": 48,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "필기 도구",
+              "학생증",
+              "음식",
+              "물"
+            ],
+            "answer": 2,
+            "why": "음식 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-49",
+            "number": 49,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "밤 12시",
+              "17시"
+            ],
+            "answer": 3,
+            "why": "17시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-50",
+            "number": 50,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "금요일",
+              "토요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 0,
+            "why": "금요일 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-51",
+            "number": 51,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "11시",
+              "18시",
+              "10시",
+              "열지 않습니다"
+            ],
+            "answer": 2,
+            "why": "10시 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-52",
+            "number": 52,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "수업 파일",
+              "학생증",
+              "물",
+              "게임"
+            ],
+            "answer": 3,
+            "why": "게임 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-53",
+            "number": 53,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "18시",
+              "10시",
+              "17시",
+              "밤 12시"
+            ],
+            "answer": 0,
+            "why": "18시 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-54",
+            "number": 54,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "월요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 1,
+            "why": "월요일 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-55",
+            "number": 55,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "열지 않습니다",
+              "8시"
+            ],
+            "answer": 3,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-56",
+            "number": 56,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "친구 동행 없이 밤새 있기",
+              "학생증",
+              "학생증",
+              "물"
+            ],
+            "answer": 0,
+            "why": "친구 동행 없이 밤새 있기 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-57",
+            "number": 57,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "16시",
+              "15시",
+              "밤 12시"
+            ],
+            "answer": 1,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-58",
+            "number": 58,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "화요일",
+              "공휴일"
+            ],
+            "answer": 2,
+            "why": "화요일 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "si-r-59",
+            "number": 59,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "10시",
+              "17시",
+              "열지 않습니다"
+            ],
+            "answer": 0,
+            "why": "9시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-60",
+            "number": 60,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "악보",
+              "음식",
+              "학생증",
+              "물"
+            ],
+            "answer": 1,
+            "why": "음식 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "si-r-61",
+            "number": 61,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "17시",
+              "밤 12시"
+            ],
+            "answer": 2,
+            "why": "17시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-62",
+            "number": 62,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "공휴일",
+              "수요일"
+            ],
+            "answer": 3,
+            "why": "수요일 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-63",
+            "number": 63,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "11시",
+              "10시",
+              "18시",
+              "열지 않습니다"
+            ],
+            "answer": 1,
+            "why": "10시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-64",
+            "number": 64,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "노트",
+              "학생증",
+              "음료",
+              "물"
+            ],
+            "answer": 2,
+            "why": "음료 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-65",
+            "number": 65,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "17시",
+              "밤 12시",
+              "18시"
+            ],
+            "answer": 3,
+            "why": "18시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-66",
+            "number": 66,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "목요일",
+              "토요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 0,
+            "why": "목요일 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "si-r-67",
+            "number": 67,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "8시",
+              "열지 않습니다"
+            ],
+            "answer": 2,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-68",
+            "number": 68,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "스케치북",
+              "학생증",
+              "물",
+              "간식"
+            ],
+            "answer": 3,
+            "why": "간식 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "si-r-69",
+            "number": 69,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "16시",
+              "8시",
+              "15시",
+              "밤 12시"
+            ],
+            "answer": 0,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "si-r-70",
+            "number": 70,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "금요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 1,
+            "why": "금요일 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sample-topik-ii",
+    "title": "한걸음 sample · TOPIK II",
+    "paper": "II",
+    "note": "Original practice in the TOPIK II shape: listening, writing, a break, then reading. Not a past paper.",
+    "sections": [
+      {
+        "skill": "listening",
+        "minutes": 60,
+        "title": "듣기",
+        "items": [
+          {
+            "id": "sii-l-1",
+            "number": 1,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 와요. 우산이 있어요.",
+                  "en": "It is raining and there is an umbrella.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "soccer",
+              "umbrella",
+              "bowl",
+              "bed"
+            ],
+            "choices": [
+              "Soccer",
+              "Umbrella in the rain",
+              "Soup",
+              "Sleeping"
+            ],
+            "answer": 1,
+            "why": "It is raining and there is an umbrella.",
+            "vocabIds": [
+              "v493"
+            ]
+          },
+          {
+            "id": "sii-l-2",
+            "number": 2,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "공원에서 축구를 해요.",
+                  "en": "Someone plays soccer in the park.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "bowl",
+              "soccer",
+              "bed"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soup",
+              "Soccer",
+              "Sleeping"
+            ],
+            "answer": 2,
+            "why": "Someone plays soccer in the park.",
+            "vocabIds": [
+              "v037",
+              "v511"
+            ]
+          },
+          {
+            "id": "sii-l-3",
+            "number": 3,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "따뜻한 국을 먹어요.",
+                  "en": "Someone eats warm soup.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "soccer",
+              "bed",
+              "bowl"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soccer",
+              "Sleeping",
+              "Soup"
+            ],
+            "answer": 3,
+            "why": "Someone eats warm soup.",
+            "vocabIds": []
+          },
+          {
+            "id": "sii-l-4",
+            "number": 4,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "지금 침대에서 자요.",
+                  "en": "Someone is sleeping in bed.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "bed",
+              "umbrella",
+              "soccer",
+              "bowl"
+            ],
+            "choices": [
+              "Sleeping",
+              "Umbrella in the rain",
+              "Soccer",
+              "Soup"
+            ],
+            "answer": 0,
+            "why": "Someone is sleeping in bed.",
+            "vocabIds": [
+              "v078",
+              "v102"
+            ]
+          },
+          {
+            "id": "sii-l-5",
+            "number": 5,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "도서관에서 책을 읽어요.",
+                  "en": "Someone reads in the library.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "library",
+              "soccer",
+              "bowl"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Library",
+              "Soccer",
+              "Soup"
+            ],
+            "answer": 1,
+            "why": "Someone reads in the library.",
+            "vocabIds": [
+              "v029"
+            ]
+          },
+          {
+            "id": "sii-l-6",
+            "number": 6,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스 정류장에서 기다려요.",
+                  "en": "Someone waits at the bus stop.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "soccer",
+              "bus",
+              "bowl"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soccer",
+              "Bus",
+              "Soup"
+            ],
+            "answer": 2,
+            "why": "Someone waits at the bus stop.",
+            "vocabIds": [
+              "v483"
+            ]
+          },
+          {
+            "id": "sii-l-7",
+            "number": 7,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "자전거를 타고 학교에 가요.",
+                  "en": "Someone rides a bicycle to school.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "umbrella",
+              "soccer",
+              "bowl",
+              "bike"
+            ],
+            "choices": [
+              "Umbrella in the rain",
+              "Soccer",
+              "Soup",
+              "Bicycle"
+            ],
+            "answer": 3,
+            "why": "Someone rides a bicycle to school.",
+            "vocabIds": [
+              "v486",
+              "v027"
+            ]
+          },
+          {
+            "id": "sii-l-8",
+            "number": 8,
+            "type": "picture",
+            "stem": "Choose the matching picture.",
+            "stemKo": "알맞은 그림을 고르세요.",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "약국에서 감기약을 사요.",
+                  "en": "Someone buys cold medicine at a pharmacy.",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "images": [
+              "pharmacy",
+              "umbrella",
+              "soccer",
+              "bowl"
+            ],
+            "choices": [
+              "Pharmacy",
+              "Umbrella in the rain",
+              "Soccer",
+              "Soup"
+            ],
+            "answer": 0,
+            "why": "Someone buys cold medicine at a pharmacy.",
+            "vocabIds": [
+              "v031",
+              "v519"
+            ]
+          },
+          {
+            "id": "sii-l-9",
+            "number": 9,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "그들은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "주스 하나 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "이천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A classroom",
+              "A hospital",
+              "A cafe",
+              "A station"
+            ],
+            "answer": 2,
+            "why": "A cafe",
+            "vocabIds": [
+              "v089",
+              "v147",
+              "v362"
+            ]
+          },
+          {
+            "id": "sii-l-10",
+            "number": 10,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 오네요. 우산이 없어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학교 앞 가게에서 하나 사요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to sleep",
+              "Play soccer",
+              "Cancel the test",
+              "Buy an umbrella"
+            ],
+            "answer": 3,
+            "why": "Buy an umbrella",
+            "vocabIds": [
+              "v027",
+              "v032",
+              "v137",
+              "v147"
+            ]
+          },
+          {
+            "id": "sii-l-11",
+            "number": 11,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Saturday at 2",
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 7"
+            ],
+            "answer": 0,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "sii-l-12",
+            "number": 12,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 책 빌릴 수 있어요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학생증 주세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A market",
+              "A gym",
+              "Home",
+              "A library"
+            ],
+            "answer": 3,
+            "why": "A library",
+            "vocabIds": [
+              "v006",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-13",
+            "number": 13,
+            "type": "response",
+            "stem": "What will they do?",
+            "stemKo": "어떻게 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스가 이미 떠났어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "그럼 지하철을 탑시다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Take the subway",
+              "Wait only for that bus",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 0,
+            "why": "Take the subway",
+            "vocabIds": [
+              "v367",
+              "v484",
+              "v483"
+            ]
+          },
+          {
+            "id": "sii-l-14",
+            "number": 14,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "A textbook",
+              "Only a student ID",
+              "Lunch",
+              "An umbrella"
+            ],
+            "answer": 1,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-l-15",
+            "number": 15,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "감기약이 있어요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "식사 후에 드세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A pharmacy",
+              "A bookstore",
+              "A park",
+              "A bus"
+            ],
+            "answer": 0,
+            "why": "A pharmacy",
+            "vocabIds": [
+              "v009",
+              "v362",
+              "v519"
+            ]
+          },
+          {
+            "id": "sii-l-16",
+            "number": 16,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "연필이 없네요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "서점이 은행 옆이에요. 같이 가요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to the hospital",
+              "Buy a pencil",
+              "Cook dinner",
+              "Take the exam now"
+            ],
+            "answer": 1,
+            "why": "Buy a pencil",
+            "vocabIds": [
+              "v034",
+              "v041",
+              "v052",
+              "v137"
+            ]
+          },
+          {
+            "id": "sii-l-17",
+            "number": 17,
+            "type": "notice",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "이번 주만 공책을 30퍼센트 할인합니다. 2층에서 팝니다. 학생증을 보여 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Novels",
+              "Bags",
+              "Notebooks",
+              "Umbrellas"
+            ],
+            "answer": 2,
+            "why": "Notebooks",
+            "vocabIds": [
+              "v171",
+              "v006",
+              "v050",
+              "v138"
+            ]
+          },
+          {
+            "id": "sii-l-18",
+            "number": 18,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "이 대화는 어디에서 일어납니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "사과 세 개에 얼마예요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "사천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A classroom",
+              "A market",
+              "A library",
+              "A bank"
+            ],
+            "answer": 1,
+            "why": "A market",
+            "vocabIds": [
+              "v087",
+              "v362",
+              "v368",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-19",
+            "number": 19,
+            "type": "response",
+            "stem": "Where should the student go first?",
+            "stemKo": "학생은 먼저 어디로 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "머리가 아파요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "보건실에 먼저 가세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "The library",
+              "The bookstore",
+              "The health room",
+              "Home"
+            ],
+            "answer": 2,
+            "why": "The health room",
+            "vocabIds": [
+              "v006",
+              "v129",
+              "v362",
+              "v514"
+            ]
+          },
+          {
+            "id": "sii-l-20",
+            "number": 20,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 7",
+              "Saturday at 2"
+            ],
+            "answer": 3,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "sii-l-21",
+            "number": 21,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "다음 열차는 몇 시예요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "십 분 뒤입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A cafe",
+              "A hospital",
+              "A station",
+              "A classroom"
+            ],
+            "answer": 2,
+            "why": "A station",
+            "vocabIds": [
+              "v137",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-22",
+            "number": 22,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 오네요. 우산이 없어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학교 앞 가게에서 하나 사요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to sleep",
+              "Play soccer",
+              "Cancel the test",
+              "Buy an umbrella"
+            ],
+            "answer": 3,
+            "why": "Buy an umbrella",
+            "vocabIds": [
+              "v027",
+              "v032",
+              "v137",
+              "v147"
+            ]
+          },
+          {
+            "id": "sii-l-23",
+            "number": 23,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Only a student ID",
+              "A textbook",
+              "Lunch",
+              "An umbrella"
+            ],
+            "answer": 0,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-l-24",
+            "number": 24,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 바지 입어 봐도 돼요?",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "탈의실은 왼쪽입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A pharmacy",
+              "A library",
+              "A park",
+              "A clothes shop"
+            ],
+            "answer": 3,
+            "why": "A clothes shop",
+            "vocabIds": [
+              "v009",
+              "v362",
+              "v539"
+            ]
+          },
+          {
+            "id": "sii-l-25",
+            "number": 25,
+            "type": "response",
+            "stem": "What will they do?",
+            "stemKo": "어떻게 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스가 이미 떠났어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "그럼 지하철을 탑시다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Take the subway",
+              "Wait only for that bus",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 0,
+            "why": "Take the subway",
+            "vocabIds": [
+              "v367",
+              "v484",
+              "v483"
+            ]
+          },
+          {
+            "id": "sii-l-26",
+            "number": 26,
+            "type": "notice",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "이번 주만 공책을 30퍼센트 할인합니다. 2층에서 팝니다. 학생증을 보여 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Novels",
+              "Notebooks",
+              "Bags",
+              "Umbrellas"
+            ],
+            "answer": 1,
+            "why": "Notebooks",
+            "vocabIds": [
+              "v171",
+              "v006",
+              "v050",
+              "v138"
+            ]
+          },
+          {
+            "id": "sii-l-27",
+            "number": 27,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "그들은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "주스 하나 주세요. 10시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "이천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A cafe",
+              "A classroom",
+              "A hospital",
+              "A station"
+            ],
+            "answer": 0,
+            "why": "A cafe",
+            "vocabIds": [
+              "v089",
+              "v147",
+              "v362"
+            ]
+          },
+          {
+            "id": "sii-l-28",
+            "number": 28,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "연필이 없네요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "서점이 은행 옆이에요. 같이 가요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to the hospital",
+              "Buy a pencil",
+              "Cook dinner",
+              "Take the exam now"
+            ],
+            "answer": 1,
+            "why": "Buy a pencil",
+            "vocabIds": [
+              "v034",
+              "v041",
+              "v052",
+              "v137"
+            ]
+          },
+          {
+            "id": "sii-l-29",
+            "number": 29,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 2",
+              "Saturday at 7"
+            ],
+            "answer": 2,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "sii-l-30",
+            "number": 30,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 책 빌릴 수 있어요? 11시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학생증 주세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A market",
+              "A library",
+              "A gym",
+              "Home"
+            ],
+            "answer": 1,
+            "why": "A library",
+            "vocabIds": [
+              "v006",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-31",
+            "number": 31,
+            "type": "response",
+            "stem": "Where should the student go first?",
+            "stemKo": "학생은 먼저 어디로 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "머리가 아파요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "보건실에 먼저 가세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "The library",
+              "The bookstore",
+              "The health room",
+              "Home"
+            ],
+            "answer": 2,
+            "why": "The health room",
+            "vocabIds": [
+              "v006",
+              "v129",
+              "v362",
+              "v514"
+            ]
+          },
+          {
+            "id": "sii-l-32",
+            "number": 32,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "A textbook",
+              "Lunch",
+              "An umbrella",
+              "Only a student ID"
+            ],
+            "answer": 3,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-l-33",
+            "number": 33,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "감기약이 있어요? 12시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "식사 후에 드세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A bookstore",
+              "A park",
+              "A pharmacy",
+              "A bus"
+            ],
+            "answer": 2,
+            "why": "A pharmacy",
+            "vocabIds": [
+              "v009",
+              "v362",
+              "v519"
+            ]
+          },
+          {
+            "id": "sii-l-34",
+            "number": 34,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 오네요. 우산이 없어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학교 앞 가게에서 하나 사요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to sleep",
+              "Play soccer",
+              "Cancel the test",
+              "Buy an umbrella"
+            ],
+            "answer": 3,
+            "why": "Buy an umbrella",
+            "vocabIds": [
+              "v027",
+              "v032",
+              "v137",
+              "v147"
+            ]
+          },
+          {
+            "id": "sii-l-35",
+            "number": 35,
+            "type": "notice",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "이번 주만 공책을 30퍼센트 할인합니다. 2층에서 팝니다. 학생증을 보여 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Notebooks",
+              "Novels",
+              "Bags",
+              "Umbrellas"
+            ],
+            "answer": 0,
+            "why": "Notebooks",
+            "vocabIds": [
+              "v171",
+              "v006",
+              "v050",
+              "v138"
+            ]
+          },
+          {
+            "id": "sii-l-36",
+            "number": 36,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "이 대화는 어디에서 일어납니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "사과 세 개에 얼마예요? 13시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "사천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A classroom",
+              "A library",
+              "A bank",
+              "A market"
+            ],
+            "answer": 3,
+            "why": "A market",
+            "vocabIds": [
+              "v087",
+              "v362",
+              "v368",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-37",
+            "number": 37,
+            "type": "response",
+            "stem": "What will they do?",
+            "stemKo": "어떻게 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스가 이미 떠났어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "그럼 지하철을 탑시다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Take the subway",
+              "Wait only for that bus",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 0,
+            "why": "Take the subway",
+            "vocabIds": [
+              "v367",
+              "v484",
+              "v483"
+            ]
+          },
+          {
+            "id": "sii-l-38",
+            "number": 38,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Friday at 2",
+              "Saturday at 2",
+              "Sunday at 9",
+              "Saturday at 7"
+            ],
+            "answer": 1,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "sii-l-39",
+            "number": 39,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "다음 열차는 몇 시예요? 9시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "십 분 뒤입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A station",
+              "A cafe",
+              "A hospital",
+              "A classroom"
+            ],
+            "answer": 0,
+            "why": "A station",
+            "vocabIds": [
+              "v137",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-40",
+            "number": 40,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "연필이 없네요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "서점이 은행 옆이에요. 같이 가요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to the hospital",
+              "Buy a pencil",
+              "Cook dinner",
+              "Take the exam now"
+            ],
+            "answer": 1,
+            "why": "Buy a pencil",
+            "vocabIds": [
+              "v034",
+              "v041",
+              "v052",
+              "v137"
+            ]
+          },
+          {
+            "id": "sii-l-41",
+            "number": 41,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "A textbook",
+              "Lunch",
+              "Only a student ID",
+              "An umbrella"
+            ],
+            "answer": 2,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-l-42",
+            "number": 42,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "두 사람은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 바지 입어 봐도 돼요? 10시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "탈의실은 왼쪽입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A pharmacy",
+              "A clothes shop",
+              "A library",
+              "A park"
+            ],
+            "answer": 1,
+            "why": "A clothes shop",
+            "vocabIds": [
+              "v009",
+              "v362",
+              "v539"
+            ]
+          },
+          {
+            "id": "sii-l-43",
+            "number": 43,
+            "type": "response",
+            "stem": "Where should the student go first?",
+            "stemKo": "학생은 먼저 어디로 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "머리가 아파요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "보건실에 먼저 가세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "The library",
+              "The bookstore",
+              "The health room",
+              "Home"
+            ],
+            "answer": 2,
+            "why": "The health room",
+            "vocabIds": [
+              "v006",
+              "v129",
+              "v362",
+              "v514"
+            ]
+          },
+          {
+            "id": "sii-l-44",
+            "number": 44,
+            "type": "notice",
+            "stem": "What is on sale?",
+            "stemKo": "무엇을 할인합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "이번 주만 공책을 30퍼센트 할인합니다. 2층에서 팝니다. 학생증을 보여 주세요.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Novels",
+              "Bags",
+              "Umbrellas",
+              "Notebooks"
+            ],
+            "answer": 3,
+            "why": "Notebooks",
+            "vocabIds": [
+              "v171",
+              "v006",
+              "v050",
+              "v138"
+            ]
+          },
+          {
+            "id": "sii-l-45",
+            "number": 45,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "그들은 어디에 있습니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "주스 하나 주세요. 11시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "이천 원입니다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A classroom",
+              "A hospital",
+              "A cafe",
+              "A station"
+            ],
+            "answer": 2,
+            "why": "A cafe",
+            "vocabIds": [
+              "v089",
+              "v147",
+              "v362"
+            ]
+          },
+          {
+            "id": "sii-l-46",
+            "number": 46,
+            "type": "response",
+            "stem": "What will they do next?",
+            "stemKo": "다음에 무엇을 합니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "비가 오네요. 우산이 없어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학교 앞 가게에서 하나 사요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Go to sleep",
+              "Play soccer",
+              "Cancel the test",
+              "Buy an umbrella"
+            ],
+            "answer": 3,
+            "why": "Buy an umbrella",
+            "vocabIds": [
+              "v027",
+              "v032",
+              "v137",
+              "v147"
+            ]
+          },
+          {
+            "id": "sii-l-47",
+            "number": 47,
+            "type": "notice",
+            "stem": "When is the festival?",
+            "stemKo": "축제는 언제입니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "토요일 오후 2시에 체육관에서 학교 축제가 있습니다. 학생증을 가져오세요. 비가 오면 강당으로 바꿉니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "Saturday at 2",
+              "Friday at 2",
+              "Sunday at 9",
+              "Saturday at 7"
+            ],
+            "answer": 0,
+            "why": "Saturday at 2",
+            "vocabIds": [
+              "v111",
+              "v006",
+              "v027",
+              "v116"
+            ]
+          },
+          {
+            "id": "sii-l-48",
+            "number": 48,
+            "type": "dialogue",
+            "stem": "Where are they?",
+            "stemKo": "대화의 장소는?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "이 책 빌릴 수 있어요? 12시입니다.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "학생증 주세요.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "A market",
+              "A gym",
+              "Home",
+              "A library"
+            ],
+            "answer": 3,
+            "why": "A library",
+            "vocabIds": [
+              "v006",
+              "v403"
+            ]
+          },
+          {
+            "id": "sii-l-49",
+            "number": 49,
+            "type": "response",
+            "stem": "What will they do?",
+            "stemKo": "어떻게 갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "여자",
+                  "ko": "버스가 이미 떠났어요.",
+                  "en": "",
+                  "pitch": "high"
+                },
+                {
+                  "speaker": "남자",
+                  "ko": "그럼 지하철을 탑시다.",
+                  "en": "",
+                  "pitch": "low"
+                }
+              ]
+            },
+            "choices": [
+              "Take the subway",
+              "Wait only for that bus",
+              "Walk to the airport",
+              "Call a teacher"
+            ],
+            "answer": 0,
+            "why": "Take the subway",
+            "vocabIds": [
+              "v367",
+              "v484",
+              "v483"
+            ]
+          },
+          {
+            "id": "sii-l-50",
+            "number": 50,
+            "type": "notice",
+            "stem": "What should students bring?",
+            "stemKo": "무엇을 가져갑니까?",
+            "audio": {
+              "lines": [
+                {
+                  "speaker": "안내",
+                  "ko": "내일 1교시는 도서관에서 합니다. 교과서를 가져오지 마세요. 학생증만 있으면 됩니다.",
+                  "en": "",
+                  "pitch": "high"
+                }
+              ]
+            },
+            "choices": [
+              "A textbook",
+              "Only a student ID",
+              "Lunch",
+              "An umbrella"
+            ],
+            "answer": 1,
+            "why": "Only a student ID",
+            "vocabIds": [
+              "v029",
+              "v006",
+              "v100",
+              "v364"
+            ]
+          }
+        ]
+      },
+      {
+        "skill": "writing",
+        "minutes": 50,
+        "title": "쓰기",
+        "items": [
+          {
+            "id": "w-51",
+            "number": 51,
+            "type": "writing-51",
+            "task": "51",
+            "stem": "You missed class with a cold. Finish the note in one polite sentence and say when the homework will arrive.",
+            "stemKo": "선생님께\n오늘 감기에 걸려서 수업에 가지 못했습니다.\n________\n미나 올림",
+            "choices": [],
+            "answer": -1,
+            "points": 10,
+            "targetMin": 12,
+            "targetMax": 50,
+            "model": "숙제는 내일 오전까지 제출하겠습니다.",
+            "why": "One polite sentence about the homework is enough.",
+            "vocabIds": [
+              "v005",
+              "v047",
+              "v099",
+              "v519"
+            ]
+          },
+          {
+            "id": "w-52",
+            "number": 52,
+            "type": "writing-52",
+            "task": "52",
+            "stem": "The school paper asks why you study in the library after class. Answer in one or two sentences.",
+            "stemKo": "방과 후에 도서관에 가는 이유는 무엇입니까?",
+            "choices": [],
+            "answer": -1,
+            "points": 10,
+            "targetMin": 20,
+            "targetMax": 90,
+            "model": "집이 시끄러워서 긴 글을 읽기 어렵습니다. 그래서 도서관에서 복습합니다.",
+            "why": "Give a reason, then the result.",
+            "vocabIds": [
+              "v029",
+              "v364",
+              "v386"
+            ]
+          },
+          {
+            "id": "w-53",
+            "number": 53,
+            "type": "writing-53",
+            "task": "53",
+            "stem": "Describe only these numbers. 200–300 characters. 2학년 100명: 가방에 넣자 62, 반대 25, 잘 모름 13.",
+            "stemKo": "수업 중 휴대폰, 2학년 100명. 가방에 넣자 62명, 반대 25명, 잘 모름 13명.",
+            "choices": [],
+            "answer": -1,
+            "points": 30,
+            "targetMin": 200,
+            "targetMax": 300,
+            "model": "2학년 100명에게 물었습니다. 가방에 넣자는 답이 62명으로 가장 많았습니다.",
+            "why": "Name the largest and smallest groups and do not invent numbers.",
+            "vocabIds": [
+              "v080",
+              "v047",
+              "v054",
+              "v065"
+            ]
+          },
+          {
+            "id": "w-54",
+            "number": 54,
+            "type": "writing-54",
+            "task": "54",
+            "stem": "Should phones go in bags during class? 600–700 characters, two reasons, one school example.",
+            "stemKo": "고등학교 수업 시간에 휴대폰을 가방에 넣어야 합니까? 600–700자로 쓰세요.",
+            "choices": [],
+            "answer": -1,
+            "points": 50,
+            "targetMin": 600,
+            "targetMax": 700,
+            "model": "제 생각에는 수업 시간에는 휴대폰을 가방에 넣는 것이 좋다고 생각합니다.",
+            "why": "Opinion first, two reasons, then the opinion again.",
+            "vocabIds": [
+              "v064",
+              "v080",
+              "v047",
+              "v054"
+            ]
+          }
+        ]
+      },
+      {
+        "skill": "reading",
+        "minutes": 70,
+        "title": "읽기",
+        "items": [
+          {
+            "id": "sii-r-1",
+            "number": 1,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "8시",
+              "16시",
+              "열지 않습니다"
+            ],
+            "answer": 1,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-2",
+            "number": 2,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "물",
+              "학생증",
+              "음식물",
+              "물"
+            ],
+            "answer": 2,
+            "why": "음식물 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-3",
+            "number": 3,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "15시",
+              "밤 12시",
+              "16시"
+            ],
+            "answer": 3,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-4",
+            "number": 4,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "월요일",
+              "토요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 0,
+            "why": "월요일 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-5",
+            "number": 5,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "도서관 안내",
+            "passage": [
+              "도서관 안내입니다. 월요일에는 8시부터 16시까지 엽니다.",
+              "책을 빌리려면 학생증이 필요합니다. 음식물은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "음식물",
+              "물",
+              "배달 음식",
+              "큰 소리"
+            ],
+            "answer": 1,
+            "why": "물 is stated in the notice.",
+            "vocabIds": [
+              "v029",
+              "v106",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-6",
+            "number": 6,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "17시",
+              "9시",
+              "열지 않습니다"
+            ],
+            "answer": 2,
+            "why": "9시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-7",
+            "number": 7,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "물병",
+              "학생증",
+              "물",
+              "간식"
+            ],
+            "answer": 3,
+            "why": "간식 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-8",
+            "number": 8,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "17시",
+              "9시",
+              "16시",
+              "밤 12시"
+            ],
+            "answer": 0,
+            "why": "17시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-9",
+            "number": 9,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "화요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 1,
+            "why": "화요일 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-10",
+            "number": 10,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "체육관 안내",
+            "passage": [
+              "체육관 안내입니다. 화요일에는 9시부터 17시까지 엽니다.",
+              "실내화를 신어야 합니다. 간식은 가져오지 마세요. 물병은 가능합니다."
+            ],
+            "choices": [
+              "간식",
+              "배달 음식",
+              "물병",
+              "큰 소리"
+            ],
+            "answer": 2,
+            "why": "물병 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-11",
+            "number": 11,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "11시",
+              "18시",
+              "열지 않습니다",
+              "10시"
+            ],
+            "answer": 3,
+            "why": "10시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-12",
+            "number": 12,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "큰 소리",
+              "노트북",
+              "학생증",
+              "물"
+            ],
+            "answer": 0,
+            "why": "큰 소리 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-13",
+            "number": 13,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "18시",
+              "17시",
+              "밤 12시"
+            ],
+            "answer": 1,
+            "why": "18시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-14",
+            "number": 14,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "수요일",
+              "공휴일"
+            ],
+            "answer": 2,
+            "why": "수요일 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-15",
+            "number": 15,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "동아리실 안내",
+            "passage": [
+              "동아리실 안내입니다. 수요일에는 10시부터 18시까지 엽니다.",
+              "하루 전에 예약해야 합니다. 큰 소리은 가져오지 마세요. 노트북은 가능합니다."
+            ],
+            "choices": [
+              "큰 소리",
+              "배달 음식",
+              "큰 소리",
+              "노트북"
+            ],
+            "answer": 3,
+            "why": "노트북 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-16",
+            "number": 16,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "9시",
+              "16시",
+              "열지 않습니다"
+            ],
+            "answer": 0,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v423"
+            ]
+          },
+          {
+            "id": "sii-r-17",
+            "number": 17,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "물",
+              "도시락 이외의 배달 음식",
+              "학생증",
+              "물"
+            ],
+            "answer": 1,
+            "why": "도시락 이외의 배달 음식 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-18",
+            "number": 18,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "15시",
+              "16시",
+              "밤 12시"
+            ],
+            "answer": 2,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v423"
+            ]
+          },
+          {
+            "id": "sii-r-19",
+            "number": 19,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "공휴일",
+              "목요일"
+            ],
+            "answer": 3,
+            "why": "목요일 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v423"
+            ]
+          },
+          {
+            "id": "sii-r-20",
+            "number": 20,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "급식실 안내",
+            "passage": [
+              "급식실 안내입니다. 목요일에는 8시부터 16시까지 엽니다.",
+              "줄은 12시부터입니다. 도시락 이외의 배달 음식은 가져오지 마세요. 물은 가능합니다."
+            ],
+            "choices": [
+              "물",
+              "도시락 이외의 배달 음식",
+              "배달 음식",
+              "큰 소리"
+            ],
+            "answer": 0,
+            "why": "물 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-21",
+            "number": 21,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "9시",
+              "17시",
+              "열지 않습니다"
+            ],
+            "answer": 1,
+            "why": "9시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-22",
+            "number": 22,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "필기 도구",
+              "학생증",
+              "음식",
+              "물"
+            ],
+            "answer": 2,
+            "why": "음식 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-23",
+            "number": 23,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "밤 12시",
+              "17시"
+            ],
+            "answer": 3,
+            "why": "17시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-24",
+            "number": 24,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "금요일",
+              "토요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 0,
+            "why": "금요일 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-25",
+            "number": 25,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "시청각실 안내",
+            "passage": [
+              "시청각실 안내입니다. 금요일에는 9시부터 17시까지 엽니다.",
+              "영화 동아리는 목요일입니다. 음식은 가져오지 마세요. 필기 도구은 가능합니다."
+            ],
+            "choices": [
+              "음식",
+              "필기 도구",
+              "배달 음식",
+              "큰 소리"
+            ],
+            "answer": 1,
+            "why": "필기 도구 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v110",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-26",
+            "number": 26,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "11시",
+              "18시",
+              "10시",
+              "열지 않습니다"
+            ],
+            "answer": 2,
+            "why": "10시 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-27",
+            "number": 27,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "수업 파일",
+              "학생증",
+              "물",
+              "게임"
+            ],
+            "answer": 3,
+            "why": "게임 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-28",
+            "number": 28,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "18시",
+              "10시",
+              "17시",
+              "밤 12시"
+            ],
+            "answer": 0,
+            "why": "18시 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-29",
+            "number": 29,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "월요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 1,
+            "why": "월요일 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-30",
+            "number": 30,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "컴퓨터실 안내",
+            "passage": [
+              "컴퓨터실 안내입니다. 월요일에는 10시부터 18시까지 엽니다.",
+              "비밀번호는 매주 바뀝니다. 게임은 가져오지 마세요. 수업 파일은 가능합니다."
+            ],
+            "choices": [
+              "게임",
+              "배달 음식",
+              "수업 파일",
+              "큰 소리"
+            ],
+            "answer": 2,
+            "why": "수업 파일 is stated in the notice.",
+            "vocabIds": [
+              "v079",
+              "v106",
+              "v047",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-31",
+            "number": 31,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "열지 않습니다",
+              "8시"
+            ],
+            "answer": 3,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-32",
+            "number": 32,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "친구 동행 없이 밤새 있기",
+              "학생증",
+              "학생증",
+              "물"
+            ],
+            "answer": 0,
+            "why": "친구 동행 없이 밤새 있기 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-33",
+            "number": 33,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "8시",
+              "16시",
+              "15시",
+              "밤 12시"
+            ],
+            "answer": 1,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-34",
+            "number": 34,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "화요일",
+              "공휴일"
+            ],
+            "answer": 2,
+            "why": "화요일 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-35",
+            "number": 35,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "보건실 안내",
+            "passage": [
+              "보건실 안내입니다. 화요일에는 8시부터 16시까지 엽니다.",
+              "약을 먹은 뒤 10분 쉽니다. 친구 동행 없이 밤새 있기은 가져오지 마세요. 학생증은 가능합니다."
+            ],
+            "choices": [
+              "친구 동행 없이 밤새 있기",
+              "배달 음식",
+              "큰 소리",
+              "학생증"
+            ],
+            "answer": 3,
+            "why": "학생증 is stated in the notice.",
+            "vocabIds": [
+              "v107",
+              "v004",
+              "v006",
+              "v132"
+            ]
+          },
+          {
+            "id": "sii-r-36",
+            "number": 36,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "10시",
+              "17시",
+              "열지 않습니다"
+            ],
+            "answer": 0,
+            "why": "9시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-37",
+            "number": 37,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "악보",
+              "음식",
+              "학생증",
+              "물"
+            ],
+            "answer": 1,
+            "why": "음식 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-38",
+            "number": 38,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "17시",
+              "밤 12시"
+            ],
+            "answer": 2,
+            "why": "17시 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-39",
+            "number": 39,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "일요일",
+              "공휴일",
+              "수요일"
+            ],
+            "answer": 3,
+            "why": "수요일 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-40",
+            "number": 40,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "음악실 안내",
+            "passage": [
+              "음악실 안내입니다. 수요일에는 9시부터 17시까지 엽니다.",
+              "방과 후 4시까지 엽니다. 음식은 가져오지 마세요. 악보은 가능합니다."
+            ],
+            "choices": [
+              "악보",
+              "음식",
+              "배달 음식",
+              "큰 소리"
+            ],
+            "answer": 0,
+            "why": "악보 is stated in the notice.",
+            "vocabIds": [
+              "v108",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-41",
+            "number": 41,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "11시",
+              "10시",
+              "18시",
+              "열지 않습니다"
+            ],
+            "answer": 1,
+            "why": "10시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-42",
+            "number": 42,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "노트",
+              "학생증",
+              "음료",
+              "물"
+            ],
+            "answer": 2,
+            "why": "음료 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-43",
+            "number": 43,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "10시",
+              "17시",
+              "밤 12시",
+              "18시"
+            ],
+            "answer": 3,
+            "why": "18시 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-44",
+            "number": 44,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "목요일",
+              "토요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 0,
+            "why": "목요일 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-45",
+            "number": 45,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "과학실 안내",
+            "passage": [
+              "과학실 안내입니다. 목요일에는 10시부터 18시까지 엽니다.",
+              "실험 가운을 입습니다. 음료은 가져오지 마세요. 노트은 가능합니다."
+            ],
+            "choices": [
+              "음료",
+              "노트",
+              "배달 음식",
+              "큰 소리"
+            ],
+            "answer": 1,
+            "why": "노트 is stated in the notice.",
+            "vocabIds": [
+              "v109",
+              "v051",
+              "v132",
+              "v133"
+            ]
+          },
+          {
+            "id": "sii-r-46",
+            "number": 46,
+            "type": "notice",
+            "stem": "What time does it open?",
+            "stemKo": "이 장소는 몇 시에 엽니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "9시",
+              "16시",
+              "8시",
+              "열지 않습니다"
+            ],
+            "answer": 2,
+            "why": "8시 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-47",
+            "number": 47,
+            "type": "detail",
+            "stem": "What is not allowed?",
+            "stemKo": "무엇을 가져오면 안 됩니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "스케치북",
+              "학생증",
+              "물",
+              "간식"
+            ],
+            "answer": 3,
+            "why": "간식 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          },
+          {
+            "id": "sii-r-48",
+            "number": 48,
+            "type": "inference",
+            "stem": "Until what time is it open?",
+            "stemKo": "몇 시까지 엽니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "16시",
+              "8시",
+              "15시",
+              "밤 12시"
+            ],
+            "answer": 0,
+            "why": "16시 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-49",
+            "number": 49,
+            "type": "inference",
+            "stem": "Which day is this notice about?",
+            "stemKo": "어느 요일 안내입니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "토요일",
+              "금요일",
+              "일요일",
+              "공휴일"
+            ],
+            "answer": 1,
+            "why": "금요일 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v455"
+            ]
+          },
+          {
+            "id": "sii-r-50",
+            "number": 50,
+            "type": "inference",
+            "stem": "What is allowed?",
+            "stemKo": "가능한 것은 무엇입니까?",
+            "passageTitle": "미술실 안내",
+            "passage": [
+              "미술실 안내입니다. 금요일에는 8시부터 16시까지 엽니다.",
+              "앞치마는 입구에 있습니다. 간식은 가져오지 마세요. 스케치북은 가능합니다."
+            ],
+            "choices": [
+              "간식",
+              "배달 음식",
+              "스케치북",
+              "큰 소리"
+            ],
+            "answer": 2,
+            "why": "스케치북 is stated in the notice.",
+            "vocabIds": [
+              "v110",
+              "v132",
+              "v133",
+              "v364"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

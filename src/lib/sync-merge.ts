@@ -1,3 +1,4 @@
+import type { ImportedExam, MockReport } from "./exam";
 import type { CardState } from "./srs";
 import type { Activity, Mistake, Persisted, WritingDraft } from "./persist";
 
@@ -23,6 +24,8 @@ export function mergeProgress(base: Persisted, incoming: Persisted): Persisted {
     writings: mergeWritings(base.writings, incoming.writings),
     checks: mergeChecks(base.checks, incoming.checks),
     lessonStep: mergeSteps(base.lessonStep, incoming.lessonStep),
+    reports: mergeReports(base.reports ?? [], incoming.reports ?? []),
+    importedExams: mergeImports(base.importedExams ?? [], incoming.importedExams ?? []),
   };
 }
 
@@ -93,6 +96,26 @@ function mergeChecks(base: Record<string, boolean>, incoming: Record<string, boo
     checks[key] = Boolean(checks[key] || value);
   }
   return checks;
+}
+
+function mergeReports(base: MockReport[], incoming: MockReport[]): MockReport[] {
+  const byId = new Map<string, MockReport>();
+  for (const report of base) byId.set(report.id, report);
+  for (const report of incoming) {
+    const previous = byId.get(report.id);
+    if (!previous || later(previous.at, report.at) === "incoming") byId.set(report.id, report);
+  }
+  return [...byId.values()].sort((a, b) => a.at.localeCompare(b.at));
+}
+
+function mergeImports(base: ImportedExam[], incoming: ImportedExam[]): ImportedExam[] {
+  const byId = new Map<string, ImportedExam>();
+  for (const exam of base) byId.set(exam.id, exam);
+  for (const exam of incoming) {
+    const previous = byId.get(exam.id);
+    if (!previous || later(previous.importedAt, exam.importedAt) === "incoming") byId.set(exam.id, exam);
+  }
+  return [...byId.values()];
 }
 
 function mergeSteps(base: Record<string, number>, incoming: Record<string, number>): Record<string, number> {

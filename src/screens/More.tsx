@@ -15,8 +15,11 @@ export function More() {
       <PageIntro kicker="더보기" title="More" body="The plan, the test shape, and the copy of your progress." />
       <div className="space-y-2">
         {[
+          ["#/dashboard", "On-track dashboard", "Pace against the plan, and a July projection"],
           ["#/plan", "Study plan", "Every day from 4 Dec 2026 to 10 July 2027"],
-          ["#/mock", "Timed mocks", "TOPIK I and II section shapes"],
+          ["#/exam", "Full mock", "Real section times, with a lock warning"],
+          ["#/mock", "Short timed sets", "Smaller practice before a full paper"],
+          ["#/import", "Import a paper", "JSON you made from a file you downloaded"],
           ["#/structure", "How the test is built", "Question counts and level cuts"],
           ["#/settings", "Settings", "Voice, export, install"],
         ].map(([href, title, detail]) => (

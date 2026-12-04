@@ -1,3 +1,4 @@
+import type { ImportedExam, MockReport } from "./exam";
 import type { CardState } from "./srs";
 
 export interface Activity {
@@ -58,6 +59,8 @@ export interface Persisted {
   writings: Record<string, WritingDraft>;
   checks: Record<string, boolean>;
   lessonStep: Record<string, number>;
+  reports: MockReport[];
+  importedExams: ImportedExam[];
 }
 
 export const defaultSettings = (): Settings => ({
@@ -79,6 +82,8 @@ export function freshState(): Persisted {
     writings: {},
     checks: {},
     lessonStep: {},
+    reports: [],
+    importedExams: [],
   };
 }
 
@@ -99,5 +104,7 @@ export function migrateState(raw: unknown): Persisted {
     writings: record.writings ?? {},
     checks: record.checks ?? {},
     lessonStep: record.lessonStep ?? {},
+    reports: Array.isArray(record.reports) ? record.reports : [],
+    importedExams: Array.isArray(record.importedExams) ? record.importedExams : [],
   };
 }

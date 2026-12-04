@@ -19,6 +19,9 @@ export function Today() {
       <section className="rounded-3xl bg-ink p-4 text-[#f4efe6]">
         <p className="text-xs font-bold tracking-wide text-[#f0b59a]">PAPER TOPIK · {formatPretty(parseISODate(state.settings.examDate))}</p>
         <p className="mt-2 text-4xl font-bold tabular text-white">{Math.max(left, 0)} days</p>
+        <a href="#/dashboard" className="mt-3 inline-block text-sm font-bold text-[#f0b59a]">
+          See if you are on track
+        </a>
         <p className="mt-2 text-sm leading-relaxed text-[#f4efe6]">
           Aim level {planFile.aimLevel}. Floor level {planFile.floorLevel}.{" "}
           {state.settings.name ? `${state.settings.name}, you` : "You"} already read Hangul. The rest is daily.
