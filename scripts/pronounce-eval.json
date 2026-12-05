@@ -1,0 +1,59 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "items": [
+    {
+      "id": "eo-o",
+      "target": "저는 학생이에요.",
+      "source": "vocab v001",
+      "wrongs": [
+        { "id": "vowel-eo-o", "text": "조는 학생이에요.", "kind": "ㅓ/ㅗ" },
+        { "id": "vowel-e-ye", "text": "저는 학생이예요.", "kind": "ㅔ/ㅖ" }
+      ]
+    },
+    {
+      "id": "eu-u",
+      "target": "오늘은 금요일이에요.",
+      "source": "vocab",
+      "wrongs": [{ "id": "vowel-eu-u", "text": "오눌은 금요일이에요.", "kind": "ㅡ/ㅜ" }]
+    },
+    {
+      "id": "batchim-drop",
+      "target": "물을 많이 마셔요.",
+      "source": "vocab",
+      "wrongs": [
+        { "id": "drop-rieul", "text": "무를 많이 마셔요.", "kind": "dropped batchim" },
+        { "id": "drop-nieun", "text": "물을 마니 마셔요.", "kind": "dropped batchim" }
+      ]
+    },
+    {
+      "id": "batchim-swap",
+      "target": "친구를 학교에서 만나요.",
+      "source": "vocab",
+      "wrongs": [{ "id": "batchim-ng", "text": "친구를 항교에서 만나요.", "kind": "wrong batchim" }]
+    },
+    {
+      "id": "tense",
+      "target": "커피 한 잔 주세요.",
+      "source": "vocab",
+      "wrongs": [{ "id": "kh-kk", "text": "꺼피 한 잔 주세요.", "kind": "aspirated/tense" }]
+    },
+    {
+      "id": "aspirated",
+      "target": "저는 학교에 가요.",
+      "source": "vocab",
+      "wrongs": [{ "id": "k-kh", "text": "저는 카교에 가요.", "kind": "plain/aspirated" }]
+    },
+    {
+      "id": "rieul-n",
+      "target": "밤에는 라면을 자주 안 먹어요.",
+      "source": "vocab",
+      "wrongs": [{ "id": "r-n", "text": "밤에는 나면을 자주 안 먹어요.", "kind": "ㄹ/ㄴ" }]
+    },
+    {
+      "id": "plain-tense",
+      "target": "보통 버스로 통학해요.",
+      "source": "vocab",
+      "wrongs": [{ "id": "p-pp", "text": "뽀통 버스로 통학해요.", "kind": "plain/tense" }]
+    }
+  ]
+}
