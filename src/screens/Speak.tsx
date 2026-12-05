@@ -236,7 +236,7 @@ export function SpeakPractice() {
     setPhase("checking");
     setMicError("");
     try {
-      const response = await fetch("/api/transcribe", {
+      const response = await fetch(`/api/transcribe?hint=${encodeURIComponent(item.ko)}`, {
         method: "POST",
         headers: { "content-type": blob.type || "application/octet-stream" },
         body: blob,
