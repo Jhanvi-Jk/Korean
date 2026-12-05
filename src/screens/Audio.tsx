@@ -94,15 +94,20 @@ export function AudioPlayer({ id }: { id: string }) {
         setCursor(next);
         updateRef.current((prev) => ({ ...prev, lessonStep: { ...prev.lessonStep, [id]: next } }));
       }
-      if (!signal.stop) {
+        if (!signal.stop) {
         setPlaying(false);
-        updateRef.current((prev) => ({
-          ...prev,
-          activities: [
-            ...prev.activities,
-            { id: uid(), at: new Date().toISOString(), day: localISO(), kind: "audio", ref: id, correct: true, score: 1 },
-          ],
-        }));
+        updateRef.current((prev) => {
+          const already = prev.activities.some((activity) => activity.kind === "audio" && activity.ref === id);
+          return {
+            ...prev,
+            activities: already
+              ? prev.activities
+              : [
+                  ...prev.activities,
+                  { id: uid(), at: new Date().toISOString(), day: localISO(), kind: "audio" as const, ref: id, correct: true, score: 1 },
+                ],
+          };
+        });
       }
     })();
     return () => {
@@ -186,6 +191,21 @@ export function AudioPlayer({ id }: { id: string }) {
               setCursor(next);
               cursorRef.current = next;
               setPhase("prompt");
+              update((prev) => {
+                const done = next >= steps.length;
+                const already = prev.activities.some((activity) => activity.kind === "audio" && activity.ref === id);
+                return {
+                  ...prev,
+                  lessonStep: { ...prev.lessonStep, [id]: next },
+                  activities:
+                    done && !already
+                      ? [
+                          ...prev.activities,
+                          { id: uid(), at: new Date().toISOString(), day: localISO(), kind: "audio" as const, ref: id, correct: true, score: 1 },
+                        ]
+                      : prev.activities,
+                };
+              });
             }}
             disabled={finished}
           >

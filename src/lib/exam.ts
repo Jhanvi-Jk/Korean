@@ -1,5 +1,8 @@
 export type ExamSkill = "listening" | "reading" | "writing";
 
+export const EXAM_PRACTICE_NOTE =
+  "Exam practice. This paper includes unfamiliar words, like the real TOPIK. It is not limited to lessons you have finished.";
+
 export interface ExamAudioLine {
   speaker: string;
   ko: string;

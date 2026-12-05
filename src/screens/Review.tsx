@@ -2,6 +2,7 @@ import { useState } from "react";
 import { localISO, uid } from "../lib/dates";
 import { openMistakes } from "../lib/progress";
 import { dueCount } from "../lib/queue";
+import { taughtSet } from "../lib/taught";
 import { useStore } from "../lib/store";
 import { QuestionBlock, StickyBar } from "../components/Bits";
 import { Button, EmptyState, PageIntro } from "../components/ui";
@@ -9,7 +10,8 @@ import type { Question } from "../types";
 
 export function ReviewHome() {
   const { state } = useStore();
-  const due = dueCount(state);
+  const taught = taughtSet(state);
+  const due = dueCount(state, undefined, new Set([...taught.vocabIds, ...taught.grammarIds]));
   const mistakes = openMistakes(state);
   return (
     <div>
@@ -21,7 +23,13 @@ export function ReviewHome() {
       <div className="space-y-2">
         <a href="#/study/mix" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
           <span className="block text-lg font-bold">Review due cards</span>
-          <span className="text-sm text-on-brand/90">{due === 0 ? "None due. The session can still introduce a few." : `${due} due now`}</span>
+          <span className="text-sm text-on-brand/90">
+            {due === 0
+              ? taught.phrases.length === 0
+                ? "Finish a lesson first. Reviews use only what that lesson taught."
+                : "None due."
+              : `${due} due now`}
+          </span>
         </a>
         <a href="#/mistakes" className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
           <span className="block text-lg font-bold">Mistake log</span>

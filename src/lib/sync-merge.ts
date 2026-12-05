@@ -1,7 +1,7 @@
 import type { ImportedExam, MockReport } from "./exam";
 import type { CardState } from "./srs";
 import type { MockMove } from "./mock-schedule";
-import type { Activity, Mistake, Persisted, QuizAttempt, SpeakAttempt, WritingDraft } from "./persist";
+import type { Activity, Mistake, Persisted, QuizAttempt, SpeakAttempt, TaughtPhrase, TaughtRecord, WritingDraft } from "./persist";
 
 /**
  * Merge two copies of progress.
@@ -30,6 +30,19 @@ export function mergeProgress(base: Persisted, incoming: Persisted): Persisted {
     quizzes: mergeQuizzes(base.quizzes ?? [], incoming.quizzes ?? []),
     mockMoves: mergeMoves(base.mockMoves ?? {}, incoming.mockMoves ?? {}),
     speaks: mergeSpeaks(base.speaks ?? [], incoming.speaks ?? []),
+    taught: mergeTaught(base.taught, incoming.taught),
+  };
+}
+
+function mergeTaught(base: TaughtRecord | undefined, incoming: TaughtRecord | undefined): TaughtRecord {
+  const phrases = new Map<string, TaughtPhrase>();
+  for (const phrase of [...(base?.phrases ?? []), ...(incoming?.phrases ?? [])]) {
+    if (phrase?.ko) phrases.set(phrase.ko, phrase);
+  }
+  return {
+    vocabIds: [...new Set([...(base?.vocabIds ?? []), ...(incoming?.vocabIds ?? [])])],
+    grammarIds: [...new Set([...(base?.grammarIds ?? []), ...(incoming?.grammarIds ?? [])])],
+    phrases: [...phrases.values()],
   };
 }
 

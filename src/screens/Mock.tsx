@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { mockById, mocks, promptById } from "../content";
+import { EXAM_PRACTICE_NOTE } from "../lib/exam";
 import type { MockSection, Question } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { loadVoices, pickVoices, speakText, waitMs } from "../lib/speech";
@@ -22,7 +23,7 @@ export function MockList() {
       <PageIntro
         kicker="모의"
         title="Timed sections"
-        body="Mini sets, not a stolen past paper. Scores here are practice signals. TOPIK I is 200 points. TOPIK II is 300. Level 3 starts at 120. Level 4 starts at 150."
+        body={`Mini sets, not a stolen past paper. Scores here are practice signals. TOPIK I is 200 points. TOPIK II is 300. Level 3 starts at 120. Level 4 starts at 150. ${EXAM_PRACTICE_NOTE}`}
       />
       <div className="space-y-2">
         {mocks.map((mock) => {
@@ -138,6 +139,7 @@ function ChoiceMock({ mock }: { mock: MockSection }) {
         <BackButton onClick={() => history.back()} />
         <h1 className="text-2xl font-bold">{mock.title}</h1>
         <p className="mt-2 text-sm leading-relaxed">{mock.blurb}</p>
+        <p className="mt-3 rounded-2xl bg-gold-soft px-3 py-2 text-sm text-gold">{EXAM_PRACTICE_NOTE}</p>
         <label className="mt-4 flex items-center gap-3 text-sm">
           <input type="checkbox" checked={strict} onChange={(event) => setStrict(event.target.checked)} />
           Exam rules: listening plays once, English hints hidden
@@ -262,6 +264,7 @@ function WritingMock({ mock }: { mock: MockSection }) {
         <BackButton onClick={() => history.back()} />
         <h1 className="text-2xl font-bold">{mock.title}</h1>
         <p className="mt-2 text-sm leading-relaxed">{mock.blurb}</p>
+        <p className="mt-3 rounded-2xl bg-gold-soft px-3 py-2 text-sm text-gold">{EXAM_PRACTICE_NOTE}</p>
         <Button className="mt-4 w-full" onClick={() => setStarted(true)}>
           Start 50 min
         </Button>

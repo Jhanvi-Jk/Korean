@@ -4,6 +4,7 @@ import { grammar, grammarById, vocab, vocabById } from "../content";
 import { localISO, parseISODate, uid } from "../lib/dates";
 import { dayContext } from "../lib/plan";
 import { sessionIds } from "../lib/queue";
+import { lineForVocab, linesForGrammar, taughtSet, textAllowed } from "../lib/taught";
 import { useRoute } from "../lib/route";
 import { newCard, previewLabel, reviewCard, type Grade } from "../lib/srs";
 import { useStore } from "../lib/store";
@@ -20,26 +21,40 @@ export function CardSession({ mode }: { mode: Mode }) {
   const { theme, levels, phase } = dayContext(parseISODate(dayKey));
   const newLimit = mode === "grammar" ? (phase?.grammarQuota ?? 2) : (phase?.vocabQuota ?? 12);
   const [queue] = useState(() => {
+    const taught = taughtSet(state);
     if (mode === "grammar") {
+      const allowIds = new Set(taught.grammarIds);
       return sessionIds({
-        items: grammar,
+        items: grammar.filter((item) => allowIds.has(item.id)),
         state,
         levels,
         newLimit,
         preferIds: theme?.grammarIds,
+        allowIds,
       });
     }
     if (mode === "mix") {
-      const vocabIds = sessionIds({ items: vocab, state, levels, newLimit: 8, topics: theme?.topics });
-      const grammarIds = sessionIds({ items: grammar, state, levels, newLimit: 2, preferIds: theme?.grammarIds });
+      const vocabAllow = new Set(taught.vocabIds);
+      const grammarAllow = new Set(taught.grammarIds);
+      const vocabIds = sessionIds({ items: vocab.filter((item) => vocabAllow.has(item.id)), state, levels, newLimit: 8, topics: theme?.topics, allowIds: vocabAllow });
+      const grammarIds = sessionIds({
+        items: grammar.filter((item) => grammarAllow.has(item.id)),
+        state,
+        levels,
+        newLimit: 2,
+        preferIds: theme?.grammarIds,
+        allowIds: grammarAllow,
+      });
       return [...vocabIds, ...grammarIds];
     }
+    const allowIds = new Set(taught.vocabIds);
     return sessionIds({
-      items: vocab,
+      items: vocab.filter((item) => allowIds.has(item.id)),
       state,
       levels,
       newLimit,
       topics: theme?.topics,
+      allowIds,
     });
   });
   const [index, setIndex] = useState(0);
@@ -72,8 +87,12 @@ export function CardSession({ mode }: { mode: Mode }) {
       <div>
         <BackButton onClick={() => history.back()} />
         <EmptyState
-          title="Nothing in this queue"
-          body="Due cards are clear, and there is no new card in today's level. Open the full list and browse, or come back tomorrow."
+          title={taughtSet(state).phrases.length === 0 ? "Finish a lesson first" : "Nothing in this queue"}
+          body={
+            taughtSet(state).phrases.length === 0
+              ? "Reviews only use words and patterns from lessons, readings, and listenings you have finished."
+              : "Due cards from those lessons are clear. Finish another lesson, or come back when a card is due."
+          }
           action={<a className="font-bold text-pine" href="#/learn">Back to learn</a>}
         />
       </div>
@@ -84,6 +103,9 @@ export function CardSession({ mode }: { mode: Mode }) {
   const pattern = grammarById.get(id) ?? null;
   const kind = card ? "vocab" : "grammar";
   const progress = state.cards[id];
+  const taughtNow = taughtSet(state);
+  const spokenCard = card ? lineForVocab(card.id, taughtNow) : null;
+  const spokenGrammar = pattern ? linesForGrammar(pattern.id, taughtNow) : [];
 
   function grade(gradeName: Grade) {
     const current = id;
@@ -151,26 +173,39 @@ export function CardSession({ mode }: { mode: Mode }) {
           <div className="mt-4 border-t border-line pt-4">
             <p className="text-xl font-bold">{frontKo ? card.en : card.ko}</p>
             {!frontKo && state.settings.showRoman ? <p className="text-sm text-muted">{card.rom}</p> : null}
-            <p className="ko mt-3 text-lg">{card.ex}</p>
-            {!state.settings.examMode ? <p className="mt-1 text-sm text-muted">{card.exEn}</p> : null}
+            {spokenCard ? (
+              <>
+                <p className="ko mt-3 text-lg">{spokenCard.ko}</p>
+                {!state.settings.examMode ? <p className="mt-1 text-sm text-muted">{spokenCard.en}</p> : null}
+              </>
+            ) : null}
           </div>
         ) : null}
         {revealed && pattern ? (
           <div className="mt-4 space-y-3 border-t border-line pt-4 text-sm leading-relaxed">
             <p>{pattern.meaning}</p>
-            <p className="ko">{pattern.formation}</p>
-            {pattern.examples.map((example) => (
+            {textAllowed(pattern.formation, taughtNow) ? <p className="ko">{pattern.formation}</p> : null}
+            {spokenGrammar.map((example) => (
               <p key={example.ko}>
                 <span className="ko text-base font-bold">{example.ko}</span>
                 {!state.settings.examMode ? <span className="mt-1 block text-muted">{example.en}</span> : null}
               </p>
             ))}
-            <p className="rounded-2xl bg-gold-soft px-3 py-2 text-gold">{pattern.mistake}</p>
+            {textAllowed(pattern.mistake, taughtNow) ? (
+              <p className="rounded-2xl bg-gold-soft px-3 py-2 text-gold">{pattern.mistake}</p>
+            ) : null}
           </div>
         ) : null}
       </article>
       <div className="mt-3 flex gap-2">
-        <Button variant="quiet" className="flex-1" onClick={() => void speak(card?.ko ?? pattern?.examples[0]?.ko ?? pattern?.pattern ?? "")}>
+        <Button
+          variant="quiet"
+          className="flex-1"
+          onClick={() => {
+            const spoken = spokenCard?.ko || spokenGrammar[0]?.ko || card?.ko || pattern?.pattern || "";
+            void speak(spoken);
+          }}
+        >
           Hear Korean
         </Button>
         {!revealed ? (

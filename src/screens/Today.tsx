@@ -88,7 +88,7 @@ export function Today() {
       {done ? (
         <a href={`#/quiz/plan/${today}`} className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
           <span className="block font-bold">Pop quiz for today</span>
-          <span className="text-sm">5–10 questions on what this day covered.</span>
+          <span className="text-sm">5–10 questions on lines you have already studied.</span>
         </a>
       ) : null}
       <MockAgenda />

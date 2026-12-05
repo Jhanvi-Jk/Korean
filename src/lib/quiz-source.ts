@@ -1,17 +1,17 @@
-import { grammarById, lessonById, listeningById, readingById, vocab, vocabById } from "../content";
+import { grammar, lessonById, listeningById, readingById, vocab, vocabById } from "../content";
 import { dayContext } from "./plan";
-import { sessionIds } from "./queue";
-import type { QuizSeed } from "./quiz";
 import type { Persisted } from "./persist";
-import { parseISODate } from "./dates";
-import { buildDay } from "./plan";
+import type { QuizSeed, QuizSkill } from "./quiz";
+import { sessionIds } from "./queue";
+import { lineForVocab, linesForGrammar, taughtSet, type TaughtPhrase, type TaughtView } from "./taught";
 
 export function seedsFor(source: string, ref: string, state: Persisted, storedIds: string[] = []): QuizSeed[] {
-  if (source === "audio") return audioSeeds(ref);
-  if (source === "read") return readingSeeds(ref);
-  if (source === "listen") return listeningSeeds(ref);
-  if (source === "study") return studySeeds(ref, storedIds, state);
-  if (source === "plan") return planSeeds(ref, state);
+  const taught = taughtSet(state);
+  if (source === "audio") return phraseSeeds(taught, ref, "listening");
+  if (source === "read") return phraseSeeds(taught, ref, "reading");
+  if (source === "listen") return phraseSeeds(taught, ref, "listening");
+  if (source === "study") return studySeeds(ref, storedIds, state, taught);
+  if (source === "plan") return planSeeds(ref, state, taught);
   return [];
 }
 
@@ -24,82 +24,110 @@ export function quizTitle(source: string, ref: string): string {
   return "Quiz";
 }
 
-function audioSeeds(id: string): QuizSeed[] {
-  const lesson = lessonById.get(id);
-  if (!lesson) return [];
-  return lesson.items.map((item) => ({ ko: item.ko, en: item.en, skill: "listening" as const }));
+function phraseSeeds(taught: TaughtView, ref: string, skill: QuizSkill): QuizSeed[] {
+  return uniqueSeeds(taught.phrases.filter((phrase) => phrase.ref === ref).map((phrase) => phraseSeed(phrase, skill)));
 }
 
-function readingSeeds(id: string): QuizSeed[] {
-  const passage = readingById.get(id);
-  if (!passage) return [];
-  const seeds: QuizSeed[] = [];
-  for (const paragraph of passage.paragraphs) {
-    if (paragraph.ko.includes(" ")) seeds.push({ ko: paragraph.ko, en: passage.title, skill: "reading" });
-    for (const [word, gloss] of Object.entries(paragraph.glosses)) {
-      seeds.push({ ko: word, en: gloss, skill: "vocab" });
-    }
-  }
-  return seeds;
+function phraseSeed(phrase: TaughtPhrase, skill: QuizSkill): QuizSeed {
+  return { ko: phrase.ko, en: phrase.en, skill: phrase.ko.includes(" ") ? skill : "vocab" };
 }
 
-function listeningSeeds(id: string): QuizSeed[] {
-  const set = listeningById.get(id);
-  if (!set) return [];
-  const seeds: QuizSeed[] = [];
-  for (const clip of set.clips) {
-    for (const line of clip.lines) seeds.push({ ko: line.ko, en: line.en, skill: "listening" });
-  }
-  return seeds;
+function vocabSeed(id: string, taught: TaughtView): QuizSeed | null {
+  const line = lineForVocab(id, taught);
+  if (!line) return null;
+  return { ko: line.ko, en: line.en, skill: "vocab", vocabId: id };
 }
 
-function studySeeds(mode: string, ids: string[], state: Persisted): QuizSeed[] {
+function grammarSeedList(id: string, taught: TaughtView): QuizSeed[] {
+  return linesForGrammar(id, taught).map((line) => ({
+    ko: line.ko,
+    en: line.en,
+    skill: "grammar" as const,
+    grammarId: id,
+  }));
+}
+
+function studySeeds(mode: string, ids: string[], state: Persisted, taught: TaughtView): QuizSeed[] {
   const day = dayContext(new Date());
+  const allowIds = new Set(mode === "grammar" ? taught.grammarIds : mode === "mix" ? [...taught.vocabIds, ...taught.grammarIds] : taught.vocabIds);
+  const stored = ids.filter((id) => allowIds.has(id));
   const queue =
-    ids.length > 0
-      ? ids
+    stored.length > 0
+      ? stored
       : mode === "grammar"
-        ? sessionIds({ items: [...grammarById.values()], state, levels: day.levels, newLimit: 6, preferIds: day.theme?.grammarIds })
-        : sessionIds({ items: vocab, state, levels: day.levels, newLimit: 8, topics: day.theme?.topics });
+        ? sessionIds({
+            items: grammar.filter((item) => allowIds.has(item.id)),
+            state,
+            levels: day.levels,
+            newLimit: 6,
+            preferIds: day.theme?.grammarIds,
+            allowIds,
+          })
+        : mode === "mix"
+          ? [
+              ...sessionIds({ items: vocab.filter((item) => taught.vocabIds.includes(item.id)), state, levels: day.levels, newLimit: 8, topics: day.theme?.topics, allowIds: new Set(taught.vocabIds) }),
+              ...sessionIds({
+                items: grammar.filter((item) => taught.grammarIds.includes(item.id)),
+                state,
+                levels: day.levels,
+                newLimit: 2,
+                preferIds: day.theme?.grammarIds,
+                allowIds: new Set(taught.grammarIds),
+              }),
+            ]
+          : sessionIds({
+              items: vocab.filter((item) => allowIds.has(item.id)),
+              state,
+              levels: day.levels,
+              newLimit: 8,
+              topics: day.theme?.topics,
+              allowIds,
+            });
   const seeds: QuizSeed[] = [];
   for (const id of queue) {
-    const word = vocabById.get(id);
-    if (word) seeds.push({ ko: word.ko, en: word.en, skill: "vocab", vocabId: word.id });
-    const pattern = grammarById.get(id);
-    if (pattern) {
-      seeds.push({ ko: pattern.pattern, en: pattern.meaning, skill: "grammar", grammarId: pattern.id });
-      const example = pattern.examples[0];
-      if (example) seeds.push({ ko: example.ko, en: example.en, skill: "grammar", grammarId: pattern.id });
+    if (vocabById.has(id)) {
+      const seed = vocabSeed(id, taught);
+      if (seed) seeds.push(seed);
     }
+    if (taught.grammarIds.includes(id)) seeds.push(...grammarSeedList(id, taught));
   }
-  return seeds;
+  return uniqueSeeds(seeds);
 }
 
-function planSeeds(date: string, state: Persisted): QuizSeed[] {
-  const when = parseISODate(date);
-  const plan = buildDay(when);
-  const context = dayContext(when);
+function planSeeds(date: string, state: Persisted, taught: TaughtView): QuizSeed[] {
   const seeds: QuizSeed[] = [];
-  for (const task of plan.tasks) {
-    if (task.auto === "audio" && task.ref) seeds.push(...audioSeeds(task.ref));
-    if (task.auto === "reading" && task.ref) seeds.push(...readingSeeds(task.ref));
-    if (task.auto === "listening" && task.ref) seeds.push(...listeningSeeds(task.ref));
-    if (task.auto === "vocab" || task.auto === "review") {
-      const ids = sessionIds({ items: vocab, state, levels: context.levels, newLimit: 6, topics: context.theme?.topics });
-      for (const id of ids) {
-        const word = vocabById.get(id);
-        if (word) seeds.push({ ko: word.ko, en: word.en, skill: "vocab", vocabId: word.id });
-      }
+  const today = state.activities.filter((activity) => activity.day === date);
+  for (const activity of today) {
+    if (!activity.ref) continue;
+    if (activity.kind === "audio") seeds.push(...phraseSeeds(taught, activity.ref, "listening"));
+    if (activity.kind === "reading") seeds.push(...phraseSeeds(taught, activity.ref, "reading"));
+    if (activity.kind === "listening") seeds.push(...phraseSeeds(taught, activity.ref, "listening"));
+    if (activity.kind === "vocab") {
+      const seed = vocabSeed(activity.ref, taught);
+      if (seed) seeds.push(seed);
     }
-    if (task.auto === "grammar") {
-      for (const id of context.theme?.grammarIds ?? []) {
-        const pattern = grammarById.get(id);
-        if (!pattern) continue;
-        seeds.push({ ko: pattern.pattern, en: pattern.meaning, skill: "grammar", grammarId: pattern.id });
-        const example = pattern.examples[0];
-        if (example) seeds.push({ ko: example.ko, en: example.en, skill: "grammar", grammarId: pattern.id });
-      }
-    }
+    if (activity.kind === "grammar") seeds.push(...grammarSeedList(activity.ref, taught));
   }
-  return seeds;
+  if (seeds.length < 5) {
+    seeds.push(...taught.phrases.map((phrase) => phraseSeed(phrase, phrase.source === "reading" ? "reading" : "listening")));
+    for (const id of taught.vocabIds) {
+      const seed = vocabSeed(id, taught);
+      if (seed) seeds.push(seed);
+    }
+    for (const id of taught.grammarIds) seeds.push(...grammarSeedList(id, taught));
+  }
+  return uniqueSeeds(seeds);
+}
+
+function uniqueSeeds(seeds: QuizSeed[]): QuizSeed[] {
+  const seen = new Set<string>();
+  const unique: QuizSeed[] = [];
+  for (const seed of seeds) {
+    if (!seed.ko || !seed.en) continue;
+    const key = `${seed.ko}|${seed.en}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(seed);
+  }
+  return unique;
 }

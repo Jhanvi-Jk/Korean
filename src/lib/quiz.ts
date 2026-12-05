@@ -24,8 +24,6 @@ export interface QuizItem {
 }
 
 const KINDS: QuizKind[] = ["meaning", "listening", "blank", "order"];
-const EXTRA_EN = ["a train station", "please wait a minute", "it is cold today", "see you tomorrow", "the classroom", "I like soup"];
-const EXTRA_KO = ["역에서 기다려요", "잠시만 기다리세요", "오늘 추워요", "내일 봐요", "교실에 있어요", "국을 좋아해요"];
 
 function tokens(ko: string): string[] {
   return ko.replace(/[?.!…]/g, "").split(/\s+/).filter((word) => word.length > 0);
@@ -68,7 +66,7 @@ function scramble(words: string[], salt: number): string {
 function makeItem(seed: QuizSeed, kind: QuizKind, index: number, pool: QuizSeed[]): QuizItem | null {
   const id = `${kind}-${index}-${seed.ko.slice(0, 12)}`;
   if (kind === "meaning" || kind === "listening") {
-    const picked = pickChoices(seed.en, [...pool.map((item) => item.en), ...EXTRA_EN], index + 1);
+    const picked = pickChoices(seed.en, pool.map((item) => item.en), index + 1);
     return {
       id,
       kind,
@@ -87,11 +85,7 @@ function makeItem(seed: QuizSeed, kind: QuizKind, index: number, pool: QuizSeed[
   if (kind === "blank") {
     if (words.length < 2) return null;
     const word = [...words].sort((a, b) => b.length - a.length)[0]!;
-    const picked = pickChoices(
-      word,
-      [...pool.flatMap((item) => tokens(item.ko)), ...EXTRA_KO.flatMap((line) => tokens(line))],
-      index + 2,
-    );
+    const picked = pickChoices(word, pool.flatMap((item) => tokens(item.ko)), index + 2);
     return {
       id,
       kind,
@@ -108,7 +102,7 @@ function makeItem(seed: QuizSeed, kind: QuizKind, index: number, pool: QuizSeed[
   if (words.length < 2) return null;
   const correct = words.join(" ");
   const wrongs = [scramble(words, index + 3), scramble(words, index + 9), scramble(words, index + 15)];
-  const picked = pickChoices(correct, [...wrongs, ...pool.map((item) => tokens(item.ko).join(" ")), ...EXTRA_KO], index + 4);
+  const picked = pickChoices(correct, [...wrongs, ...pool.map((item) => tokens(item.ko).join(" "))], index + 4);
   return {
     id,
     kind: "order",

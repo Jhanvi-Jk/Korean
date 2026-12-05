@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from "react";
 import { freshState, migrateState, type Persisted } from "./persist";
+import { stampTaught } from "./taught";
 
 const DB_NAME = "hangyeoreum";
 const STORE = "kv";
@@ -79,7 +80,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let alive = true;
     void loadState().then((loaded) => {
-      if (alive) setState(loaded);
+      if (alive) setState(stampTaught(loaded));
     });
     return () => {
       alive = false;
@@ -101,13 +102,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       update: (fn) =>
         setState((prev) => {
           if (!prev) return prev;
-          const next = fn(prev);
+          const next = stampTaught(fn(prev));
           if (next.settings !== prev.settings && next.settingsAt === prev.settingsAt) {
             return { ...next, settingsAt: new Date().toISOString() };
           }
           return next;
         }),
-      replace: (next) => setState(migrateState(next)),
+      replace: (next) => setState(stampTaught(migrateState(next))),
     };
   }, [state]);
 

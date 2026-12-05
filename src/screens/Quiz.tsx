@@ -3,6 +3,7 @@ import { useRoute } from "../lib/route";
 import { quizTitle, seedsFor } from "../lib/quiz-source";
 import { hangulSyllables } from "../lib/hangul";
 import { buildQuiz, quizScore } from "../lib/quiz";
+import { taughtSet } from "../lib/taught";
 import { uid, localISO } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
 import { loadVoices, pickVoices, speakText } from "../lib/speech";
@@ -94,10 +95,18 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
   }
 
   if (items.length < 5) {
+    const noneTaught = taughtSet(state).phrases.length === 0;
     return (
       <div>
         <BackButton onClick={() => history.back()} />
-        <EmptyState title="Not enough to quiz" body="This piece is too short for five questions. Finish a longer lesson and the quiz will be here." />
+        <EmptyState
+          title={noneTaught ? "Finish a lesson first" : "Not enough to quiz"}
+          body={
+            noneTaught
+              ? "Pop quizzes use only words and lines from lessons, readings, and listenings you have finished."
+              : "This piece is too short for five questions. Finish a longer lesson and the quiz will be here."
+          }
+        />
       </div>
     );
   }

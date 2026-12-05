@@ -3,6 +3,24 @@ import type { MockMove } from "./mock-schedule";
 import type { QuizSkill } from "./quiz";
 import type { CardState } from "./srs";
 
+export interface TaughtPhrase {
+  ko: string;
+  en: string;
+  source: "audio" | "reading" | "listening";
+  ref: string;
+}
+
+/** Vocab, grammar, and phrases from lessons she has finished. Synced with the account. */
+export interface TaughtRecord {
+  vocabIds: string[];
+  grammarIds: string[];
+  phrases: TaughtPhrase[];
+}
+
+export function emptyTaught(): TaughtRecord {
+  return { vocabIds: [], grammarIds: [], phrases: [] };
+}
+
 export interface Activity {
   id: string;
   at: string;
@@ -91,6 +109,7 @@ export interface Persisted {
   quizzes: QuizAttempt[];
   mockMoves: Record<string, MockMove>;
   speaks: SpeakAttempt[];
+  taught: TaughtRecord;
 }
 
 export const defaultSettings = (): Settings => ({
@@ -119,6 +138,7 @@ export function freshState(): Persisted {
     quizzes: [],
     mockMoves: {},
     speaks: [],
+    taught: emptyTaught(),
   };
 }
 
@@ -144,5 +164,11 @@ export function migrateState(raw: unknown): Persisted {
     quizzes: Array.isArray(record.quizzes) ? record.quizzes : [],
     mockMoves: record.mockMoves ?? {},
     speaks: Array.isArray(record.speaks) ? record.speaks : [],
+    taught: normalizeTaught(record.taught),
   };
+}
+
+function normalizeTaught(value: TaughtRecord | undefined): TaughtRecord {
+  if (!value || !Array.isArray(value.vocabIds) || !Array.isArray(value.grammarIds) || !Array.isArray(value.phrases)) return emptyTaught();
+  return value;
 }

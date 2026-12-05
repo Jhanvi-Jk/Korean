@@ -89,7 +89,6 @@ export function SpeakPractice() {
   const stopTimer = useRef(0);
   const meterStop = useRef<(() => void) | null>(null);
   const item = queue[index];
-  const starters = queue.length > 0 && queue.every((entry) => !entry.studied);
 
   useEffect(() => {
     return () => {
@@ -104,8 +103,8 @@ export function SpeakPractice() {
     return (
       <div>
         <BackButton onClick={() => history.back()} />
-        <h1 className="text-2xl font-bold">Nothing to say yet</h1>
-        <p className="mt-2 text-sm text-muted">Study a word or a lesson, then come back.</p>
+        <h1 className="text-2xl font-bold">Finish a lesson first</h1>
+        <p className="mt-2 text-sm text-muted">Speaking practice uses lines from a lesson, reading, or listening set you have finished. Nothing is taught yet.</p>
       </div>
     );
   }
@@ -382,7 +381,6 @@ export function SpeakPractice() {
       <BackButton onClick={() => history.back()} />
       <p className="text-xs font-bold text-muted">
         말하기 · {index + 1} / {queue.length} · {item.source}
-        {starters ? " · starter lines" : ""}
       </p>
       <h1 className="ko mt-3 text-4xl font-bold leading-snug">{item.ko}</h1>
       {state.settings.showRoman && item.rom ? <p className="mt-1 text-sm text-muted">{item.rom}</p> : null}

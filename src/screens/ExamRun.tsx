@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { sampleExams } from "../content";
 import type { ExamItem, ExamPaper, ExamResponse, ExamStrike } from "../lib/exam";
-import { scoreExam } from "../lib/exam";
+import { EXAM_PRACTICE_NOTE, scoreExam } from "../lib/exam";
 import { uid } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
 import { loadVoices, pickVoices, speakText, stopSpeech } from "../lib/speech";
@@ -228,6 +228,7 @@ export function ExamRun({ id }: { id: string }) {
       <div className="space-y-4">
         <h1 className="text-2xl font-bold">{exam.title}</h1>
         <p className="text-sm leading-relaxed">{exam.note}</p>
+        <p className="rounded-2xl bg-gold-soft p-3 text-sm leading-relaxed text-gold">{EXAM_PRACTICE_NOTE}</p>
         <ol className="list-decimal space-y-1 pl-5 text-sm">
           {exam.sections.map((part) => (
             <li key={part.skill}>

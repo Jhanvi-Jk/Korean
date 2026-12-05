@@ -4,6 +4,7 @@ import { addDays, localISO, parseISODate } from "./dates";
 import { buildDay } from "./plan";
 import type { Mistake, Persisted } from "./persist";
 import { dueCount } from "./queue";
+import { taughtSet } from "./taught";
 
 export function taskComplete(task: DayTask, state: Persisted, day: string): boolean {
   if (state.checks[task.id]) return true;
@@ -112,5 +113,7 @@ export function openMistakes(state: Persisted): Mistake[] {
 }
 
 export function reviewSnapshot(state: Persisted): { due: number; mistakes: number } {
-  return { due: dueCount(state), mistakes: openMistakes(state).length };
+  const taught = taughtSet(state);
+  const allow = new Set([...taught.vocabIds, ...taught.grammarIds]);
+  return { due: dueCount(state, new Date(), allow), mistakes: openMistakes(state).length };
 }

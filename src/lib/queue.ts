@@ -16,9 +16,12 @@ export function sessionIds(options: {
   now?: Date;
   preferIds?: string[];
   topics?: string[];
+  /** When set, only these ids can enter the session. Untaught cards stay out. */
+  allowIds?: ReadonlySet<string>;
 }): string[] {
   const now = options.now ?? new Date();
-  const due = options.items
+  const source = options.allowIds ? options.items.filter((item) => options.allowIds?.has(item.id)) : options.items;
+  const due = source
     .filter((item) => {
       const card = options.state.cards[item.id];
       return card ? isDue(card, now) : false;
@@ -26,7 +29,7 @@ export function sessionIds(options: {
     .map((item) => item.id);
   const prefer = new Set(options.preferIds ?? []);
   const dueQueue = [...due.filter((id) => prefer.has(id)), ...due.filter((id) => !prefer.has(id))].slice(0, 15);
-  const fresh = options.items.filter((item) => !options.state.cards[item.id]);
+  const fresh = source.filter((item) => !options.state.cards[item.id]);
   const topicSet = new Set(options.topics ?? []);
   const preferredFresh = fresh.filter(
     (item) => prefer.has(item.id) || (topicSet.has(item.topic ?? "") && options.levels.includes(item.level)),
@@ -38,6 +41,10 @@ export function sessionIds(options: {
   return [...new Set([...dueQueue, ...news])];
 }
 
-export function dueCount(state: Persisted, now = new Date()): number {
-  return Object.values(state.cards).filter((card: CardState) => isDue(card, now)).length;
+export function dueCount(state: Persisted, now?: Date, allowIds?: ReadonlySet<string>): number {
+  const when = now ?? new Date();
+  return Object.values(state.cards).filter((card: CardState) => {
+    if (allowIds && !allowIds.has(card.id)) return false;
+    return isDue(card, when);
+  }).length;
 }

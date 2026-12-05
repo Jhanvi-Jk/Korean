@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { parseExam, type ExamPaper } from "../lib/exam";
+import { EXAM_PRACTICE_NOTE, parseExam, type ExamPaper } from "../lib/exam";
 import { useStore } from "../lib/store";
 import { BackButton, Button, PageIntro } from "../components/ui";
 
@@ -163,7 +163,7 @@ export function ExamHome() {
       <PageIntro
         kicker="실전"
         title="Full mock"
-        body="TOPIK I is listening 40 minutes, then reading 60. TOPIK II is listening 60, writing 50, a break, then reading 70. The samples are original. A paper you import is listed under them."
+        body={`TOPIK I is listening 40 minutes, then reading 60. TOPIK II is listening 60, writing 50, a break, then reading 70. The samples are original. A paper you import is listed under them. ${EXAM_PRACTICE_NOTE}`}
       />
       <div className="space-y-2">
         {sampleList.map((exam) => (

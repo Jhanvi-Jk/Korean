@@ -17,8 +17,8 @@ export function More() {
         {[
           ["#/dashboard", "On-track dashboard", "Pace against the plan, and a July projection"],
           ["#/plan", "Study plan", "Every day from 4 Dec 2026 to 10 July 2027"],
-          ["#/exam", "Full mock", "Real section times, with a lock warning"],
-          ["#/mock", "Short timed sets", "Smaller practice before a full paper"],
+          ["#/exam", "Full mock", "Exam practice with unfamiliar words"],
+          ["#/mock", "Short timed sets", "Exam practice before a full paper"],
           ["#/import", "Import a paper", "JSON you made from a file you downloaded"],
           ["#/structure", "How the test is built", "Question counts and level cuts"],
           ["#/settings", "Settings", "Voice, export, install"],

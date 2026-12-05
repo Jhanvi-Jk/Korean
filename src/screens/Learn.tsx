@@ -1,13 +1,15 @@
 import { useMemo, useState } from "react";
 import { grammar, grammarById, lessons, listenings, readings, vocab } from "../content";
 import { dueCount } from "../lib/queue";
+import { taughtSet } from "../lib/taught";
 import { useStore } from "../lib/store";
 import { loadVoices, pickVoices, speakText } from "../lib/speech";
 import { BackButton, Card, Chip, PageIntro, levelTone } from "../components/ui";
 
 export function LearnHome() {
   const { state } = useStore();
-  const due = dueCount(state);
+  const taught = taughtSet(state);
+  const due = dueCount(state, undefined, new Set([...taught.vocabIds, ...taught.grammarIds]));
   const items = [
     { href: "#/vocab", title: "Words", detail: `${vocab.length} in the deck`, meta: `${due} due` },
     { href: "#/grammar", title: "Grammar", detail: `${grammar.length} patterns`, meta: "Level 1 to 4" },

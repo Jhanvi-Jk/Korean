@@ -1,4 +1,5 @@
 import { formatPretty, localISO, parseISODate } from "../lib/dates";
+import { EXAM_PRACTICE_NOTE } from "../lib/exam";
 import { dayAfter, placedMocks, type MockSlot } from "../lib/mock-schedule";
 import { useStore } from "../lib/store";
 import { Button } from "./ui";
@@ -26,7 +27,7 @@ export function MockAgenda({ focus }: { focus?: string }) {
       <h2 className="text-lg font-bold">{focus ? "Mocks this day" : "Mock schedule"}</h2>
       {!focus ? (
         <p className="text-sm text-muted">
-          Sunday at 9:00 is a full paper, the same morning as the real test. Thursday at 16:00 is one section, rotating. From June, Wednesday at 9:00 adds a second full paper. March lengthens Sunday from TOPIK I to TOPIK II.
+          Sunday at 9:00 is a full paper, the same morning as the real test. Thursday at 16:00 is one section, rotating. From June, Wednesday at 9:00 adds a second full paper. March lengthens Sunday from TOPIK I to TOPIK II. {EXAM_PRACTICE_NOTE}
         </p>
       ) : null}
       {missed.map((slot) => {
