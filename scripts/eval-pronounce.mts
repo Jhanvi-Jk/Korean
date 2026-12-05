@@ -6,7 +6,11 @@ const manifest = JSON.parse(readFileSync(new URL("./pronounce-eval.json", import
   voice: string;
   items: { id: string; target: string; wrongs: { id: string; text: string; kind: string }[] }[];
 };
-const base = process.env.EVAL_URL ?? "https://hangeoreum-topik.netlify.app/api/transcribe-eval";
+const base = process.env.EVAL_URL;
+if (!base) {
+  console.error("The /api/transcribe-eval route was removed so it cannot spend gateway credits. Set EVAL_URL only if you run that comparison somewhere else.");
+  process.exit(1);
+}
 const dir = "/tmp/pronounce-eval";
 const model = process.env.EVAL_MODEL ?? "gemini-3.8-flash";
 const approaches = (process.env.EVAL_APPROACHES ?? "a,b,c").split(",");
