@@ -35,7 +35,7 @@ export default defineConfig({
         skipWaiting: true,
         clientsClaim: true,
         navigateFallback: "index.html",
-        navigateFallbackDenylist: [/^\/\.netlify\//, /^\/sw\.js$/],
+        navigateFallbackDenylist: [/^\/\.netlify\//, /^\/sw\.js$/, /^\/api\//],
       },
     }),
   ],

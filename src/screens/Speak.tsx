@@ -39,6 +39,21 @@ interface Recognition {
 
 type RecognitionCtor = new () => Recognition;
 
+function recognitionError(code: string): string {
+  if (code === "not-allowed") return "The microphone is blocked. Allow it for this site, then try again.";
+  if (code === "no-speech") return "No speech was heard. Move closer and say the line again.";
+  if (code === "network") return "The browser's speech service didn't answer. Check the connection and try again.";
+  if (code === "audio-capture") return "No microphone was found.";
+  if (code === "language-not-supported") return "This browser can't listen in Korean.";
+  return "The browser couldn't check that take.";
+}
+
+function recordMime(): string {
+  if (typeof MediaRecorder === "undefined") return "";
+  const types = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"];
+  return types.find((type) => MediaRecorder.isTypeSupported(type)) ?? "";
+}
+
 function recognitionCtor(): RecognitionCtor | null {
   if (typeof window === "undefined") return null;
   const host = window as Window & { SpeechRecognition?: RecognitionCtor; webkitSpeechRecognition?: RecognitionCtor };
@@ -58,24 +73,28 @@ export function SpeakPractice() {
   const quizLines = query.get("quiz") === "1" ? readQuizLines() : [];
   const [queue] = useState(() => speakItems(state, quizLines));
   const [index, setIndex] = useState(0);
-  const [canCheck] = useState(() => recognitionCtor() != null);
-  const [phase, setPhase] = useState<"idle" | "recording" | "recorded">("idle");
+  const [canListen] = useState(() => recognitionCtor() != null);
+  const [phase, setPhase] = useState<"idle" | "meter" | "recording" | "recorded" | "checking" | "listening">("idle");
+  const micSession = useRef(0);
   const [seconds, setSeconds] = useState(0);
+  const [level, setLevel] = useState(0);
   const [micError, setMicError] = useState("");
-  const [heard, setHeard] = useState<string[]>([]);
   const [score, setScore] = useState<PronunciationScore | null>(null);
   const [clipUrl, setClipUrl] = useState("");
   const recorder = useRef<MediaRecorder | null>(null);
   const recognition = useRef<Recognition | null>(null);
   const stream = useRef<MediaStream | null>(null);
   const chunks = useRef<Blob[]>([]);
+  const clipBlob = useRef<Blob | null>(null);
   const stopTimer = useRef(0);
+  const meterStop = useRef<(() => void) | null>(null);
   const item = queue[index];
   const starters = queue.length > 0 && queue.every((entry) => !entry.studied);
 
   useEffect(() => {
     return () => {
       window.clearInterval(stopTimer.current);
+      meterStop.current?.();
       stream.current?.getTracks().forEach((track) => track.stop());
       if (clipUrl) URL.revokeObjectURL(clipUrl);
     };
@@ -96,97 +115,207 @@ export function SpeakPractice() {
     await speakText(item.ko, { lang: "ko-KR", rate: state.settings.speechRate, voice: voices.korean });
   }
 
-  function stopAll() {
+  function releaseMic() {
+    window.clearInterval(stopTimer.current);
+    meterStop.current?.();
+    meterStop.current = null;
+    stream.current?.getTracks().forEach((track) => track.stop());
+    stream.current = null;
+    setLevel(0);
+  }
+
+  function watchLevel(live: MediaStream) {
+    meterStop.current?.();
+    const audio = new AudioContext();
+    const source = audio.createMediaStreamSource(live);
+    const analyser = audio.createAnalyser();
+    analyser.fftSize = 1024;
+    source.connect(analyser);
+    const data = new Uint8Array(analyser.fftSize);
+    let frame = 0;
+    const tick = () => {
+      analyser.getByteTimeDomainData(data);
+      let sum = 0;
+      for (const sample of data) {
+        const value = (sample - 128) / 128;
+        sum += value * value;
+      }
+      setLevel(Math.min(1, Math.sqrt(sum / data.length) * 5));
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    meterStop.current = () => {
+      cancelAnimationFrame(frame);
+      void audio.close();
+    };
+  }
+
+  function stopRecording() {
     window.clearInterval(stopTimer.current);
     try {
       if (recorder.current && recorder.current.state !== "inactive") recorder.current.stop();
     } catch {
-      /* already stopped */
+      setPhase("idle");
+    }
+    releaseMic();
+  }
+
+  async function openMic(): Promise<MediaStream | null> {
+    releaseMic();
+    recognition.current?.abort();
+    recognition.current = null;
+    if (!navigator.mediaDevices?.getUserMedia) {
+      setMicError("This browser cannot use the microphone.");
+      return null;
     }
     try {
-      recognition.current?.stop();
+      const live = await navigator.mediaDevices.getUserMedia({ audio: true });
+      stream.current = live;
+      watchLevel(live);
+      return live;
     } catch {
-      /* already stopped */
+      setMicError("The microphone stayed off. Allow it for this site, then try again.");
+      return null;
     }
-    stream.current?.getTracks().forEach((track) => track.stop());
+  }
+
+  async function micCheck() {
+    setMicError("");
+    const session = micSession.current + 1;
+    micSession.current = session;
+    const live = await openMic();
+    if (!live || micSession.current !== session) return;
+    setPhase("meter");
+    window.setTimeout(() => {
+      if (micSession.current !== session) return;
+      releaseMic();
+      setPhase((current) => (current === "meter" ? "idle" : current));
+    }, 8000);
   }
 
   async function startRecording() {
     setMicError("");
     setScore(null);
-    setHeard([]);
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
       setMicError("This browser cannot record audio.");
       return;
     }
+    micSession.current += 1;
+    const live = stream.current ?? (await openMic());
+    if (!live) return;
+    chunks.current = [];
+    const mime = recordMime();
+    const media = mime ? new MediaRecorder(live, { mimeType: mime }) : new MediaRecorder(live);
+    recorder.current = media;
+    media.ondataavailable = (event) => {
+      if (event.data.size > 0) chunks.current.push(event.data);
+    };
+    media.onstop = () => {
+      const blob = new Blob(chunks.current, { type: media.mimeType || mime || "audio/webm" });
+      clipBlob.current = blob;
+      setClipUrl((previous) => {
+        if (previous) URL.revokeObjectURL(previous);
+        return URL.createObjectURL(blob);
+      });
+      setPhase("recorded");
+    };
+    media.start();
+    setPhase("recording");
+    setSeconds(0);
+    const started = Date.now();
+    stopTimer.current = window.setInterval(() => {
+      const elapsed = Math.min(10, Math.floor((Date.now() - started) / 1000));
+      setSeconds(elapsed);
+      if (elapsed >= 10) stopRecording();
+    }, 200);
+  }
+
+  async function checkServer() {
+    const blob = clipBlob.current;
+    if (!blob || !item) return;
+    setPhase("checking");
+    setMicError("");
     try {
-      const live = await navigator.mediaDevices.getUserMedia({ audio: true });
-      stream.current = live;
-      chunks.current = [];
-      const mime = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const media = mime ? new MediaRecorder(live, { mimeType: mime }) : new MediaRecorder(live);
-      recorder.current = media;
-      media.ondataavailable = (event) => {
-        if (event.data.size > 0) chunks.current.push(event.data);
-      };
-      media.onstop = () => {
-        const blob = new Blob(chunks.current, { type: media.mimeType || "audio/webm" });
-        setClipUrl((previous) => {
-          if (previous) URL.revokeObjectURL(previous);
-          return URL.createObjectURL(blob);
-        });
+      const response = await fetch("/api/transcribe", {
+        method: "POST",
+        headers: { "content-type": blob.type || "application/octet-stream" },
+        body: blob,
+      });
+      const body = (await response.json().catch(() => null)) as { transcript?: string; error?: string; gateway?: boolean } | null;
+      if (!response.ok || !body?.transcript) {
+        setMicError(
+          body?.gateway === false
+            ? "The server checker isn't on for this site yet. It needs the Netlify AI gateway. Compare by ear, or listen with Chrome or Edge."
+            : (body?.error ?? "The checker didn't answer. Compare by ear, or try the browser listener."),
+        );
         setPhase("recorded");
-      };
-      const Ctor = recognitionCtor();
-      if (Ctor) {
-        const engine = new Ctor();
-        recognition.current = engine;
-        engine.lang = "ko-KR";
-        engine.continuous = true;
-        engine.interimResults = true;
-        engine.maxAlternatives = 5;
-        const found: string[] = [];
-        engine.onresult = (event) => {
-          for (let i = event.resultIndex; i < event.results.length; i += 1) {
-            const result = event.results[i];
-            if (!result) continue;
-            for (let alt = 0; alt < result.length; alt += 1) {
-              const text = result[alt]?.transcript ?? "";
-              if (text) found.push(text);
-            }
-          }
-          setHeard([...found]);
-        };
-        engine.onerror = () => {
-          /* The recording still exists. She can rate it by ear. */
-        };
-        try {
-          engine.start();
-        } catch {
-          recognition.current = null;
-        }
+        return;
       }
-      media.start();
-      setPhase("recording");
-      setSeconds(0);
-      const started = Date.now();
-      stopTimer.current = window.setInterval(() => {
-        const elapsed = Math.min(10, Math.floor((Date.now() - started) / 1000));
-        setSeconds(elapsed);
-        if (elapsed >= 10) stopAll();
-      }, 200);
+      const result = bestPronunciation(item.ko, [body.transcript]);
+      setScore(result);
+      save(result.score, body.transcript, true, gradeFor(result.score));
+      playTone(state.settings.sound, result.score >= 70 ? "ok" : "miss");
+      setPhase("recorded");
     } catch {
-      setMicError("The microphone stayed off. Allow the mic for this site, then try again.");
-      setPhase("idle");
+      setMicError("The network didn't answer. The recording is still on this device.");
+      setPhase("recorded");
     }
   }
 
-  function finishAuto() {
-    if (!item) return;
-    const result = bestPronunciation(item.ko, heard);
-    setScore(result);
-    save(result.score, result.heardSyllables.join(""), true, gradeFor(result.score));
-    playTone(state.settings.sound, result.score >= 70 ? "ok" : "miss");
+  function listenInBrowser() {
+    releaseMic();
+    const Ctor = recognitionCtor();
+    if (!Ctor || !item) {
+      setMicError("This browser can't listen automatically. Chrome, Edge, or Android Chrome can. Compare by ear, then rate the take.");
+      return;
+    }
+    setMicError("");
+    setPhase("listening");
+    const engine = new Ctor();
+    recognition.current = engine;
+    engine.lang = "ko-KR";
+    engine.continuous = false;
+    engine.interimResults = false;
+    engine.maxAlternatives = 5;
+    const found: string[] = [];
+    engine.onresult = (event) => {
+      for (let i = event.resultIndex; i < event.results.length; i += 1) {
+        const result = event.results[i];
+        if (!result) continue;
+        for (let alt = 0; alt < result.length; alt += 1) {
+          const text = result[alt]?.transcript ?? "";
+          if (text) found.push(text);
+        }
+      }
+    };
+    engine.onerror = (event) => {
+      setMicError(recognitionError(event.error));
+      setPhase("recorded");
+    };
+    engine.onend = () => {
+      if (found.length === 0) {
+        setPhase("recorded");
+        return;
+      }
+      const result = bestPronunciation(item.ko, found);
+      setScore(result);
+      save(result.score, found[0] ?? "", true, gradeFor(result.score));
+      playTone(state.settings.sound, result.score >= 70 ? "ok" : "miss");
+      setPhase("recorded");
+    };
+    try {
+      engine.start();
+      window.setTimeout(() => {
+        try {
+          engine.stop();
+        } catch {
+          setPhase("recorded");
+        }
+      }, 8000);
+    } catch {
+      setMicError("The browser couldn't start listening.");
+      setPhase("recorded");
+    }
   }
 
   function save(value: number, transcript: string, auto: boolean, grade: Grade) {
@@ -229,7 +358,6 @@ export function SpeakPractice() {
     playTone(state.settings.sound, grade === "again" ? "miss" : "ok");
     setIndex((current) => Math.min(queue.length - 1, current + 1));
     setPhase("idle");
-    setHeard([]);
   }
 
   async function playMine() {
@@ -263,14 +391,31 @@ export function SpeakPractice() {
         />
         Romanization
       </label>
-      {!canCheck ? (
-        <p className="mt-3 rounded-2xl bg-gold-soft px-3 py-2 text-sm text-gold">
-          Automatic checking needs Chrome, Edge, or Android Chrome. You can still record and compare by ear.
+      <p className="mt-3 rounded-2xl bg-gold-soft px-3 py-2 text-sm text-gold">
+        The recording stays on this device. Checking sends it once to score the line and does not keep the audio. If that service is off, Chrome or Edge can listen instead.
+      </p>
+      {micError ? (
+        <p className="mt-3 text-sm text-danger" role="alert">
+          {micError}
         </p>
       ) : null}
-      {micError ? <p className="mt-3 text-sm text-danger">{micError}</p> : null}
-      <p className="mt-4 text-sm font-bold" aria-live="polite">
-        {phase === "recording" ? `Recording ${seconds}s / 10s. The clip stays on this device.` : phase === "recorded" ? "Recording saved on this phone." : "Ready to record, up to 10 seconds."}
+      <div className="mt-4 h-3 overflow-hidden rounded-full bg-line" aria-hidden="true">
+        <div className="h-full origin-left bg-pine" style={{ transform: `scaleX(${Math.max(level, 0.04)})` }} />
+      </div>
+      <p className="mt-2 text-sm font-bold" aria-live="polite">
+        {phase === "recording"
+          ? `Recording ${seconds}s / 10s.`
+          : phase === "checking"
+            ? "Checking the line…"
+            : phase === "meter"
+            ? level > 0.08
+              ? "The mic is hearing you."
+              : "Mic check. Say anything and watch the bar."
+            : phase === "listening"
+              ? "Listening with this browser. Say the line once."
+              : phase === "recorded"
+                ? "Recording saved on this phone."
+                : "Ready. Mic check shows the level, then record up to 10 seconds."}
       </p>
       {score ? (
         <section className="mt-4 rounded-3xl border border-line bg-paper-2 p-4">
@@ -306,9 +451,11 @@ export function SpeakPractice() {
           Hear model
         </Button>
         {phase === "recording" ? (
-          <Button onClick={stopAll}>Stop</Button>
+          <Button onClick={stopRecording}>Stop</Button>
         ) : (
-          <Button onClick={() => void startRecording()}>Record</Button>
+          <Button onClick={() => void startRecording()} disabled={phase === "checking"}>
+            Record
+          </Button>
         )}
         <Button variant="quiet" disabled={!clipUrl} onClick={() => void playMine()}>
           Play mine
@@ -317,12 +464,22 @@ export function SpeakPractice() {
           Model, then mine
         </Button>
       </div>
-      {phase === "recorded" && canCheck ? (
-        <Button className="mt-3 w-full" onClick={finishAuto}>
+      {phase !== "recording" && phase !== "checking" ? (
+        <Button variant="quiet" className="mt-3 w-full" onClick={() => void micCheck()}>
+          Mic check
+        </Button>
+      ) : null}
+      {phase === "recorded" ? (
+        <Button className="mt-3 w-full" onClick={() => void checkServer()}>
           Check pronunciation
         </Button>
       ) : null}
-      {phase === "recorded" && !canCheck ? (
+      {phase === "recorded" && canListen ? (
+        <Button variant="quiet" className="mt-2 w-full" onClick={listenInBrowser}>
+          Listen with this browser
+        </Button>
+      ) : null}
+      {phase === "recorded" ? (
         <div className="mt-3 grid grid-cols-3 gap-2">
           <Button variant="quiet" onClick={() => rate("again")}>
             Again
@@ -339,10 +496,9 @@ export function SpeakPractice() {
         type="button"
         className="mt-4 text-sm font-bold text-pine"
         onClick={() => {
-          stopAll();
+          stopRecording();
           setScore(null);
           setPhase("idle");
-          setHeard([]);
           setIndex((current) => (current + 1) % queue.length);
         }}
       >
