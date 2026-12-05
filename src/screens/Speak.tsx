@@ -241,8 +241,14 @@ export function SpeakPractice() {
         headers: { "content-type": blob.type || "application/octet-stream" },
         body: blob,
       });
-      const body = (await response.json().catch(() => null)) as { transcript?: string; error?: string; gateway?: boolean } | null;
-      if (!response.ok || !body?.transcript) {
+      const body = (await response.json().catch(() => null)) as {
+        transcript?: string;
+        error?: string;
+        gateway?: boolean;
+        syllables?: { syllable: string; heard_as: string }[];
+      } | null;
+      const heard = body?.syllables?.map((row) => row.heard_as || row.syllable).join("") || body?.transcript;
+      if (!response.ok || !heard) {
         setMicError(
           body?.gateway === false
             ? "The server checker isn't on for this site yet. It needs the Netlify AI gateway. Compare by ear, or listen with Chrome or Edge."
@@ -251,9 +257,9 @@ export function SpeakPractice() {
         setPhase("recorded");
         return;
       }
-      const result = bestPronunciation(item.ko, [body.transcript]);
+      const result = bestPronunciation(item.ko, [heard]);
       setScore(result);
-      save(result.score, body.transcript, true, gradeFor(result.score));
+      save(result.score, heard, true, gradeFor(result.score));
       playTone(state.settings.sound, result.score >= 70 ? "ok" : "miss");
       setPhase("recorded");
     } catch {
@@ -392,7 +398,7 @@ export function SpeakPractice() {
         Romanization
       </label>
       <p className="mt-3 rounded-2xl bg-gold-soft px-3 py-2 text-sm text-gold">
-        The recording stays on this device. Checking sends it once to score the line and does not keep the audio. If that service is off, Chrome or Edge can listen instead.
+        The recording stays on this device. Checking sends it once to score the line and does not keep the audio. This automatic check is a guide, not a perfect judge. If that service is off, Chrome or Edge can listen instead.
       </p>
       {micError ? (
         <p className="mt-3 text-sm text-danger" role="alert">

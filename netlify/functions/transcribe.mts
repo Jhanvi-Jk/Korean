@@ -4,7 +4,7 @@ import type { Config, Context } from "@netlify/functions";
 import { GoogleGenAI } from "@google/genai";
 
 const MAX_BYTES = 1_000_000;
-const MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest"];
+const MODEL = "gemini-3.8-flash";
 
 export default async (req: Request, context: Context) => {
   if (req.method !== "POST") {
@@ -47,49 +47,70 @@ export default async (req: Request, context: Context) => {
   }
 
   const mime = (req.headers.get("content-type") || "audio/webm").split(";")[0]?.trim() || "audio/webm";
-  const hint = new URL(req.url).searchParams.get("hint")?.slice(0, 80).trim() ?? "";
-  const prompt = hint
-    ? `The speaker intended something close to: ${hint}. Transcribe exactly what you hear in Hangul, including mistakes. Do not replace it with the intended sentence. Output only Hangul.`
-    : "Transcribe this Korean speech verbatim in Hangul. Do not translate. Do not correct pronunciation, spelling, or grammar. Output only the Hangul you hear.";
+  const target = new URL(req.url).searchParams.get("hint")?.slice(0, 80).trim() ?? "";
+  if (!target) return Response.json({ error: "The line to check was missing." }, { status: 400 });
 
   try {
     const client = new GoogleGenAI({});
-    let lastError = "The checker could not read that recording.";
-    for (const model of MODELS) {
-      try {
-        const result = await client.models.generateContent({
-          model,
-          contents: [
-            {
-              role: "user",
-              parts: [
-                { text: prompt },
-                { inlineData: { mimeType: mime, data: Buffer.from(audio).toString("base64") } },
-              ],
-            },
+    const result = await client.models.generateContent({
+      model: MODEL,
+      contents: [
+        {
+          role: "user",
+          parts: [
+            { text: assessPrompt(target) },
+            { inlineData: { mimeType: mime, data: Buffer.from(audio).toString("base64") } },
           ],
-          config: { temperature: 0 },
-        });
-        const transcript = hangulOnly(result.text ?? "");
-        if (!transcript) {
-          lastError = "No Hangul came back from the checker.";
-          continue;
-        }
-        return Response.json({ transcript, model, provider: "gemini" });
-      } catch (error) {
-        const message = error instanceof Error ? error.message : "";
-        if (/not found|invalid model|unsupported|404/i.test(message)) {
-          lastError = message;
-          continue;
-        }
-        return Response.json({ error: "The checker didn't answer. Try the line again." }, { status: 502 });
-      }
-    }
-    return Response.json({ error: lastError }, { status: 502 });
+        },
+      ],
+      config: { temperature: 0 },
+    });
+    const syllables = parseSyllables(result.text ?? "", target);
+    const transcript = syllables.map((row) => hangulOnly(row.heard_as) || row.syllable).join("");
+    return Response.json({ transcript, syllables, model: MODEL, provider: "gemini" });
   } catch {
     return Response.json({ error: "The checker didn't answer. Try the line again." }, { status: 502 });
   }
 };
+
+function assessPrompt(target: string): string {
+  return [
+    "You are scoring a non-native learner of Korean.",
+    `They tried to say: ${target}`,
+    "Judge the audio strictly by the sound you hear. Never assume they produced the intended word.",
+    "Return only JSON with one object per target syllable, in order:",
+    '{"syllables":[{"syllable":"저","heard_as":"조","match":"close","confidence":0.9}]}',
+    "match is exact when the syllable you hear is the target syllable, close when it is one jamo off, and wrong otherwise.",
+    "heard_as is the Hangul syllable you actually heard. confidence is 0 to 1.",
+  ].join(" ");
+}
+
+function parseSyllables(text: string, target: string): { syllable: string; heard_as: string; match: string; confidence: number }[] {
+  const expected = [...target].filter((char) => {
+    const code = char.codePointAt(0) ?? 0;
+    return code >= 0xac00 && code <= 0xd7a3;
+  });
+  const match = text.match(/\{[\s\S]*\}/);
+  let rows: { syllable?: string; heard_as?: string; match?: string; confidence?: number }[] = [];
+  if (match) {
+    try {
+      const parsed = JSON.parse(match[0]) as { syllables?: typeof rows };
+      if (Array.isArray(parsed.syllables)) rows = parsed.syllables;
+    } catch {
+      rows = [];
+    }
+  }
+  return expected.map((syllable, index) => {
+    const row = rows[index];
+    const mark = row?.match === "exact" || row?.match === "close" || row?.match === "wrong" ? row.match : "exact";
+    return {
+      syllable,
+      heard_as: typeof row?.heard_as === "string" && row.heard_as ? row.heard_as : syllable,
+      match: row ? mark : "exact",
+      confidence: typeof row?.confidence === "number" ? row.confidence : 0,
+    };
+  });
+}
 
 function hangulOnly(text: string): string {
   const parts = text.match(/[가-힣]+/g);
