@@ -1,4 +1,5 @@
-import { grammarById, lessons, listenings, readings, vocab, vocabById } from "../content";
+import { grammar, grammarById, lessons, listenings, readings, vocab, vocabById } from "../content";
+import { syllabusStatus, unitTaughtIds } from "./syllabus";
 import { buildRecallSequence } from "./lesson";
 import type { Persisted, TaughtPhrase, TaughtRecord } from "./persist";
 import type { QuizItem } from "./quiz";
@@ -155,10 +156,18 @@ function reachedIndexes(count: number, cursor: number, finished: boolean): numbe
   return [...seen];
 }
 
+/**
+ * What she has been taught. This is explicit, not guessed from text:
+ * - a word or pattern is taught once its unit's learn step gave it a card, or
+ *   the unit is done (all steps, or a unit test at 80% or more);
+ * - a line is taught once its lesson, reading, or listening is finished, or its unit is done.
+ */
 export function deriveTaught(state: Persisted): TaughtRecord {
+  const fromUnits = unitTaughtIds(syllabusStatus(state));
   const finishedAudio = new Set(
     state.activities.filter((activity) => activity.kind === "audio" && activity.ref).map((activity) => activity.ref!),
   );
+  for (const id of fromUnits.audioIds) finishedAudio.add(id);
   const phrases: TaughtPhrase[] = [];
   const seen = new Set<string>();
   const push = (phrase: TaughtPhrase) => {
@@ -179,9 +188,10 @@ export function deriveTaught(state: Persisted): TaughtRecord {
     }
   }
 
-  const finishedReadings = new Set(
-    state.activities.filter((activity) => activity.kind === "reading" && activity.ref).map((activity) => activity.ref!),
-  );
+  const finishedReadings = new Set([
+    ...state.activities.filter((activity) => activity.kind === "reading" && activity.ref).map((activity) => activity.ref!),
+    ...fromUnits.readingIds,
+  ]);
   for (const passage of readings) {
     if (!finishedReadings.has(passage.id)) continue;
     for (const paragraph of passage.paragraphs) {
@@ -192,9 +202,10 @@ export function deriveTaught(state: Persisted): TaughtRecord {
     }
   }
 
-  const finishedListening = new Set(
-    state.activities.filter((activity) => activity.kind === "listening" && activity.ref).map((activity) => activity.ref!),
-  );
+  const finishedListening = new Set([
+    ...state.activities.filter((activity) => activity.kind === "listening" && activity.ref).map((activity) => activity.ref!),
+    ...fromUnits.listeningIds,
+  ]);
   for (const set of listenings) {
     if (!finishedListening.has(set.id)) continue;
     for (const clip of set.clips) {
@@ -202,9 +213,14 @@ export function deriveTaught(state: Persisted): TaughtRecord {
     }
   }
 
-  const tokens = phrases.flatMap((phrase) => koreanTokens(phrase.ko));
-  const vocabIds = vocab.filter((word) => tokens.some((token) => wordInToken(token, word.ko))).map((word) => word.id);
-  const grammarIds = grammarIdsIn(phrases.map((phrase) => phrase.ko));
+  const vocabSet = new Set(fromUnits.vocabIds);
+  const grammarSet = new Set(fromUnits.grammarIds);
+  for (const id of Object.keys(state.cards)) {
+    if (vocabById.has(id)) vocabSet.add(id);
+    if (grammarById.has(id)) grammarSet.add(id);
+  }
+  const vocabIds = vocab.filter((word) => vocabSet.has(word.id)).map((word) => word.id);
+  const grammarIds = grammar.filter((item) => grammarSet.has(item.id)).map((item) => item.id);
   return { vocabIds, grammarIds, phrases };
 }
 

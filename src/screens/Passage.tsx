@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { LockedItem, useContentLock } from "../components/Gate";
 import { listeningById, listenings, readingById, readings } from "../content";
 import type { ListenClip, Question } from "../types";
 import { localISO, uid } from "../lib/dates";
@@ -71,12 +72,16 @@ function recordResult(
 }
 
 export function ReadingList() {
+  const lock = useContentLock();
   return (
     <div>
       <BackButton onClick={() => history.back()} />
       <PageIntro title="Reading" body="Tap a dotted word for a gloss. Answer after you have read, not before." />
       <div className="space-y-2">
-        {readings.map((item) => (
+        {readings.map((item) =>
+          !lock.isOpen("reading", item.id) ? (
+            <LockedItem key={item.id} title={item.title} unit={lock.unitFor("reading", item.id)} />
+          ) : (
           <a key={item.id} href={`#/read/${item.id}`} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
             <span className="flex items-center justify-between">
               <span className="font-bold">{item.title}</span>
@@ -84,7 +89,8 @@ export function ReadingList() {
             </span>
             <span className="ko mt-1 block text-sm text-muted">{item.titleKo}</span>
           </a>
-        ))}
+          ),
+        )}
       </div>
     </div>
   );
@@ -186,12 +192,16 @@ export function ReadingView({ id }: { id: string }) {
 }
 
 export function ListeningList() {
+  const lock = useContentLock();
   return (
     <div>
       <BackButton onClick={() => history.back()} />
       <PageIntro title="Listening" body="The phone speaks Korean if a ko-KR voice is installed. Otherwise read the script once, then answer." />
       <div className="space-y-2">
-        {listenings.map((item) => (
+        {listenings.map((item) =>
+          !lock.isOpen("listening", item.id) ? (
+            <LockedItem key={item.id} title={item.title} unit={lock.unitFor("listening", item.id)} />
+          ) : (
           <a key={item.id} href={`#/listen/${item.id}`} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
             <span className="flex items-center justify-between">
               <span className="font-bold">{item.title}</span>
@@ -199,7 +209,8 @@ export function ListeningList() {
             </span>
             <span className="ko mt-1 block text-sm text-muted">{item.titleKo}</span>
           </a>
-        ))}
+          ),
+        )}
       </div>
     </div>
   );

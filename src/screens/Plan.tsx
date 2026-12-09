@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { planFile } from "../content";
 import { addDays, formatMonth, formatPretty, localISO, parseISODate } from "../lib/dates";
-import { buildDay } from "../lib/plan";
+import { personalDay } from "../lib/today";
+import { syllabusStatus } from "../lib/syllabus";
 import { taskComplete } from "../lib/progress";
 import { useStore } from "../lib/store";
 import { MockAgenda } from "../components/MockAgenda";
@@ -14,15 +15,16 @@ export function PlanScreen() {
   const monthStart = new Date(cursor.getFullYear(), cursor.getMonth(), 1);
   const gridStart = addDays(monthStart, -monthStart.getDay());
   const cells = useMemo(() => Array.from({ length: 42 }, (_, index) => addDays(gridStart, index)), [gridStart]);
-  const plan = buildDay(parseISODate(selected));
+  const statuses = useMemo(() => syllabusStatus(state), [state]);
+  const plan = personalDay(selected, state, statuses);
 
   return (
     <div>
       <BackButton onClick={() => history.back()} />
       <PageIntro
         kicker="계획"
-        title="December to July"
-        body="Dec–Feb is TOPIK I, up to a stable level 2. Mar–May is intermediate grammar and the first essays. June to 10 July is timed work. The paper test is Sunday 11 July 2027."
+        title="Calendar"
+        body="Each day's tasks follow your current unit, so the calendar never sends you to something you have not reached. For units and progress, open the syllabus."
       />
       <div className="mb-3 flex items-center justify-between">
         <button type="button" className="min-h-11 px-2 font-bold" onClick={() => setCursor(new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1))}>
@@ -43,7 +45,7 @@ export function PlanScreen() {
           const key = localISO(date);
           const inMonth = date.getMonth() === cursor.getMonth();
           const inPlan = key >= planFile.planStart && key <= planFile.planEnd;
-          const built = inPlan || key === planFile.examDate ? buildDay(date) : null;
+          const built = inPlan || key === planFile.examDate ? personalDay(date, state, statuses) : null;
           const complete = built ? built.tasks.every((task) => taskComplete(task, state, key)) && built.tasks.length > 0 : false;
           const partial = built ? built.tasks.some((task) => taskComplete(task, state, key)) : false;
           const isToday = key === localISO();

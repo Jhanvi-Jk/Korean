@@ -1,4 +1,5 @@
 import { Shell } from "./components/Shell";
+import { ContentGate } from "./components/Gate";
 import { AccountProvider } from "./lib/account";
 import { useRoute } from "./lib/route";
 import { StoreProvider } from "./lib/store";
@@ -27,14 +28,14 @@ function Routes() {
   if (head === "vocab") return <VocabList />;
   if (head === "grammar" && tail) return <GrammarDetail id={tail} />;
   if (head === "grammar") return <GrammarList />;
-  if (head === "study") return <CardSession mode={tail === "grammar" ? "grammar" : tail === "mix" ? "mix" : "vocab"} />;
-  if (head === "audio" && tail) return <AudioPlayer id={tail} />;
+  if (head === "study") return <CardSession key={window.location.hash} mode={tail === "grammar" ? "grammar" : tail === "mix" ? "mix" : tail === "unit" ? "unit" : "vocab"} />;
+  if (head === "audio" && tail) return <ContentGate kind="audio" id={tail}><AudioPlayer id={tail} /></ContentGate>;
   if (head === "audio") return <AudioList />;
-  if (head === "read" && tail) return <ReadingView id={tail} />;
+  if (head === "read" && tail) return <ContentGate kind="reading" id={tail}><ReadingView id={tail} /></ContentGate>;
   if (head === "read") return <ReadingList />;
-  if (head === "listen" && tail) return <ListeningView id={tail} />;
+  if (head === "listen" && tail) return <ContentGate kind="listening" id={tail}><ListeningView id={tail} /></ContentGate>;
   if (head === "listen") return <ListeningList />;
-  if (head === "write" && tail) return <WriteEditor id={tail} />;
+  if (head === "write" && tail) return <ContentGate kind={tail.startsWith("w") ? "writing" : "drill"} id={tail}><WriteEditor id={tail} /></ContentGate>;
   if (head === "write") return <WriteHome />;
   if (head === "review") return <ReviewHome />;
   if (head === "mistakes") return <MistakeRun />;

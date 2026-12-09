@@ -8,6 +8,8 @@ import { useStore } from "../lib/store";
 import { countCells } from "../lib/text";
 import { ChartFigure, QuestionBlock, StickyBar } from "../components/Bits";
 import { BackButton, Button, PageIntro } from "../components/ui";
+import { LockedItem, PaperGate } from "../components/Gate";
+import { paperUnlocked, syllabusStatus } from "../lib/syllabus";
 
 function formatClock(seconds: number): string {
   const m = Math.floor(seconds / 60);
@@ -17,6 +19,7 @@ function formatClock(seconds: number): string {
 
 export function MockList() {
   const { state } = useStore();
+  const statuses = syllabusStatus(state);
   return (
     <div>
       <BackButton onClick={() => history.back()} />
@@ -26,7 +29,21 @@ export function MockList() {
         body={`Mini sets, not a stolen past paper. Scores here are practice signals. TOPIK I is 200 points. TOPIK II is 300. Level 3 starts at 120. Level 4 starts at 150. ${EXAM_PRACTICE_NOTE}`}
       />
       <div className="space-y-2">
+        <a href="#/quiz/practice/all" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
+          <span className="text-xs font-bold opacity-80">Always open</span>
+          <span className="mt-1 block font-bold">Mini mock · taught units only</span>
+          <span className="mt-1 block text-sm opacity-90">About 20 questions on words, grammar, and passages you have learned.</span>
+        </a>
         {mocks.map((mock) => {
+          if (!paperUnlocked(statuses, mock.paper)) {
+            return (
+              <LockedItem
+                key={mock.id}
+                title={mock.title}
+                detail={`TOPIK ${mock.paper} ${mock.skill}. Opens when every ${mock.paper === "I" ? "level 1–2" : "level 1–4"} unit is done.`}
+              />
+            );
+          }
           const best = state.activities.filter((activity) => activity.kind === "mock" && activity.ref === mock.id && activity.score != null);
           const top = best.reduce((max, activity) => Math.max(max, activity.score ?? 0), 0);
           return (
@@ -45,8 +62,7 @@ export function MockList() {
 export function MockRun({ id }: { id: string }) {
   const mock = mockById.get(id);
   if (!mock) return <p>That set is missing.</p>;
-  if (mock.skill === "writing") return <WritingMock mock={mock} />;
-  return <ChoiceMock mock={mock} />;
+  return <PaperGate paper={mock.paper}>{mock.skill === "writing" ? <WritingMock mock={mock} /> : <ChoiceMock mock={mock} />}</PaperGate>;
 }
 
 function ChoiceMock({ mock }: { mock: MockSection }) {

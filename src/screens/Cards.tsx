@@ -4,7 +4,9 @@ import { grammar, grammarById, vocab, vocabById } from "../content";
 import { localISO, parseISODate, uid } from "../lib/dates";
 import { dayContext } from "../lib/plan";
 import { sessionIds } from "../lib/queue";
-import { lineForVocab, linesForGrammar, taughtSet, textAllowed } from "../lib/taught";
+import { cleanPhrase, lineForVocab, linesForGrammar, taughtSet, textAllowed } from "../lib/taught";
+import { unitById } from "../lib/syllabus";
+import { isDue } from "../lib/srs";
 import { useRoute } from "../lib/route";
 import { newCard, previewLabel, reviewCard, type Grade } from "../lib/srs";
 import { useStore } from "../lib/store";
@@ -12,7 +14,7 @@ import { loadVoices, pickVoices, speakText } from "../lib/speech";
 import { BackButton, Button, Chip, EmptyState, levelTone } from "../components/ui";
 import { StickyBar } from "../components/Bits";
 
-type Mode = "vocab" | "grammar" | "mix";
+type Mode = "vocab" | "grammar" | "mix" | "unit";
 
 export function CardSession({ mode }: { mode: Mode }) {
   const { state, update } = useStore();
@@ -20,8 +22,19 @@ export function CardSession({ mode }: { mode: Mode }) {
   const dayKey = query.get("day") || localISO();
   const { theme, levels, phase } = dayContext(parseISODate(dayKey));
   const newLimit = mode === "grammar" ? (phase?.grammarQuota ?? 2) : (phase?.vocabQuota ?? 12);
+  const unit = mode === "unit" ? (unitById.get(query.get("unit") ?? "") ?? null) : null;
+  const part = query.get("part") === "grammar" ? "grammar" : "words";
   const [queue] = useState(() => {
     const taught = taughtSet(state);
+    if (mode === "unit") {
+      if (!unit) return [];
+      // Teaching step: this unit's due cards, then its new ones. Nothing from other units.
+      const ids = part === "grammar" ? unit.grammarIds : unit.vocabIds;
+      const now = new Date();
+      const due = ids.filter((item) => state.cards[item] && isDue(state.cards[item]!, now));
+      const fresh = ids.filter((item) => !state.cards[item]).slice(0, part === "grammar" ? ids.length : 12);
+      return [...fresh, ...due];
+    }
     if (mode === "grammar") {
       const allowIds = new Set(taught.grammarIds);
       return sessionIds({
@@ -60,10 +73,40 @@ export function CardSession({ mode }: { mode: Mode }) {
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
   useEffect(() => {
-    if (queue.length > 0 && index >= queue.length) rememberQueue(mode, dayKey, queue);
+    if (mode !== "unit" && queue.length > 0 && index >= queue.length) rememberQueue(mode, dayKey, queue);
   }, [index, queue, mode, dayKey]);
   const id = queue[index];
   const direction = state.settings.cardDirection;
+
+  if (mode === "unit" && (queue.length === 0 || index >= queue.length)) {
+    const ids = unit ? (part === "grammar" ? unit.grammarIds : unit.vocabIds) : [];
+    const left = ids.filter((item) => !state.cards[item]).length;
+    return (
+      <div>
+        <BackButton onClick={() => history.back()} />
+        <EmptyState
+          title={left > 0 ? `${ids.length - left} of ${ids.length} learned` : part === "grammar" ? "Grammar learned" : "Words learned"}
+          body={
+            left > 0
+              ? `${left} more to go in this unit. Take a short break or keep going.`
+              : "Every item in this step now has a card. They come back for review on their own schedule."
+          }
+          action={
+            <span className="flex flex-col gap-2">
+              {left > 0 ? (
+                <a className="font-bold text-pine" href={`#/study/unit?unit=${unit?.id}&part=${part}&n=${Date.now()}`}>
+                  Learn the next {Math.min(left, 12)}
+                </a>
+              ) : null}
+              <a className="font-bold text-pine" href={`#/unit/${unit?.id ?? ""}`}>
+                Back to the unit
+              </a>
+            </span>
+          }
+        />
+      </div>
+    );
+  }
 
   if (queue.length > 0 && index >= queue.length) {
     return (
@@ -104,8 +147,17 @@ export function CardSession({ mode }: { mode: Mode }) {
   const kind = card ? "vocab" : "grammar";
   const progress = state.cards[id];
   const taughtNow = taughtSet(state);
-  const spokenCard = card ? lineForVocab(card.id, taughtNow) : null;
-  const spokenGrammar = pattern ? linesForGrammar(pattern.id, taughtNow) : [];
+  const teaching = mode === "unit";
+  const isNew = !progress;
+  const spokenCard = card
+    ? (lineForVocab(card.id, taughtNow) ?? (teaching ? { ko: cleanPhrase(card.ex), en: card.exEn } : null))
+    : null;
+  const spokenGrammar = pattern
+    ? teaching
+      ? pattern.examples.map((example) => ({ ko: cleanPhrase(example.ko), en: example.en }))
+      : linesForGrammar(pattern.id, taughtNow)
+    : [];
+  const showRevealed = revealed || (teaching && isNew);
 
   function grade(gradeName: Grade) {
     const current = id;
@@ -144,7 +196,9 @@ export function CardSession({ mode }: { mode: Mode }) {
     <div className="pb-28">
       <BackButton onClick={() => history.back()} />
       <p className="text-xs font-bold text-muted">
-        {index + 1} / {queue.length} · {kind === "vocab" ? "Word" : "Grammar"} · SM-2
+        {index + 1} / {queue.length} · {kind === "vocab" ? "Word" : "Grammar"}
+        {teaching && unit ? ` · Unit ${unit.number}` : ""}
+        {teaching && isNew ? " · New" : " · SM-2"}
       </p>
       <article className="mt-3 rounded-3xl border border-line bg-paper-2 p-5">
         {card ? (
@@ -169,7 +223,7 @@ export function CardSession({ mode }: { mode: Mode }) {
             <p className="mt-2 text-sm text-muted">{pattern.name}</p>
           </>
         ) : null}
-        {revealed && card ? (
+        {showRevealed && card ? (
           <div className="mt-4 border-t border-line pt-4">
             <p className="text-xl font-bold">{frontKo ? card.en : card.ko}</p>
             {!frontKo && state.settings.showRoman ? <p className="text-sm text-muted">{card.rom}</p> : null}
@@ -181,17 +235,17 @@ export function CardSession({ mode }: { mode: Mode }) {
             ) : null}
           </div>
         ) : null}
-        {revealed && pattern ? (
+        {showRevealed && pattern ? (
           <div className="mt-4 space-y-3 border-t border-line pt-4 text-sm leading-relaxed">
             <p>{pattern.meaning}</p>
-            {textAllowed(pattern.formation, taughtNow) ? <p className="ko">{pattern.formation}</p> : null}
+            {teaching || textAllowed(pattern.formation, taughtNow) ? <p className="ko">{pattern.formation}</p> : null}
             {spokenGrammar.map((example) => (
               <p key={example.ko}>
                 <span className="ko text-base font-bold">{example.ko}</span>
                 {!state.settings.examMode ? <span className="mt-1 block text-muted">{example.en}</span> : null}
               </p>
             ))}
-            {textAllowed(pattern.mistake, taughtNow) ? (
+            {teaching || textAllowed(pattern.mistake, taughtNow) ? (
               <p className="rounded-2xl bg-gold-soft px-3 py-2 text-gold">{pattern.mistake}</p>
             ) : null}
           </div>
@@ -208,13 +262,13 @@ export function CardSession({ mode }: { mode: Mode }) {
         >
           Hear Korean
         </Button>
-        {!revealed ? (
+        {!showRevealed ? (
           <Button className="flex-1" onClick={() => setRevealed(true)}>
             Show answer
           </Button>
         ) : null}
       </div>
-      {revealed ? (
+      {showRevealed ? (
         <StickyBar>
           <div className="grid grid-cols-4 gap-2">
             {grades.map((name) => (

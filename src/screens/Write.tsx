@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { LockedItem, useContentLock } from "../components/Gate";
 import { drillById, drills, grammarById, promptById, prompts, toolkit } from "../content";
 import type { Drill, WritingPrompt } from "../types";
 import { localISO, uid } from "../lib/dates";
@@ -9,6 +10,7 @@ import { ChartFigure, StickyBar } from "../components/Bits";
 import { BackButton, Button, Chip, PageIntro, levelTone, cx } from "../components/ui";
 
 export function WriteHome() {
+  const lock = useContentLock();
   return (
     <div>
       <PageIntro
@@ -18,23 +20,31 @@ export function WriteHome() {
       />
       <section className="space-y-2">
         <h2 className="text-sm font-bold text-muted">Sentences</h2>
-        {drills.map((drill) => (
+        {drills.map((drill) =>
+          !lock.isOpen("drill", drill.id) ? (
+            <LockedItem key={drill.id} title={drill.en} unit={lock.unitFor("drill", drill.id)} />
+          ) : (
           <a key={drill.id} href={`#/write/${drill.id}`} className="block rounded-2xl border border-line bg-paper-2 px-3 py-3">
             <span className="flex items-center justify-between">
               <span className="font-bold">{drill.en}</span>
               <Chip className={levelTone(drill.level)}>L{drill.level}</Chip>
             </span>
           </a>
-        ))}
+          ),
+        )}
       </section>
       <section className="mt-5 space-y-2">
         <h2 className="text-sm font-bold text-muted">Exam tasks 51–54</h2>
-        {prompts.map((prompt) => (
+        {prompts.map((prompt) =>
+          !lock.isOpen("writing", prompt.id) ? (
+            <LockedItem key={prompt.id} title={prompt.title} unit={lock.unitFor("writing", prompt.id)} />
+          ) : (
           <a key={prompt.id} href={`#/write/${prompt.id}`} className="block rounded-2xl border border-line bg-paper-2 px-3 py-3">
             <span className="text-xs font-bold text-persimmon-deep">Q{prompt.task}</span>
             <span className="mt-1 block font-bold">{prompt.title}</span>
           </a>
-        ))}
+          ),
+        )}
       </section>
     </div>
   );

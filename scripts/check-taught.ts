@@ -8,6 +8,10 @@ import { sessionIds } from "../src/lib/queue.ts";
 import { speakItems } from "../src/lib/speak-queue.ts";
 import { mergeProgress } from "../src/lib/sync-merge.ts";
 import { quizKorean, stampTaught, taughtSet, tokenAllowed } from "../src/lib/taught.ts";
+import { newCard } from "../src/lib/srs.ts";
+import { paperUnlocked, syllabusStatus, unitById, units, unitTaughtIds } from "../src/lib/syllabus.ts";
+import { personalDay } from "../src/lib/today.ts";
+import { unitSeeds } from "../src/lib/quiz-source.ts";
 
 const banned = ["역에서", "잠시만", "추워요", "교실에", "국을", "집에", "도서관", "고기를", "바빠요"];
 
@@ -36,14 +40,22 @@ assert.equal(seedsFor("audio", "a01", freshState()).length, 0);
 assert.equal(seedsFor("plan", "2026-12-05", freshState()).length, 0);
 
 const state = finishLessons(["a01", "a02"]);
-const taught = taughtSet(state);
+let taught = taughtSet(state);
 assert.ok(taught.phrases.length >= 16, `phrases ${taught.phrases.length}`);
-assert.ok(taught.vocabIds.includes("v001"), "저는 학생이에요 teaches 저");
-assert.ok(!taught.vocabIds.includes("v002"), "나는 집에 가요 was never taught");
-assert.equal(tokenAllowed("도서관", taught), false);
-assert.equal(tokenAllowed("집에", taught), false);
+// Words are taught by the unit's learn step, not guessed from lesson text.
+assert.equal(taught.vocabIds.length, 0, "finishing an audio lesson alone teaches no flashcard words");
+for (const id of unitById.get("u01")!.vocabIds) state.cards[id] = newCard(id, "vocab");
+for (const id of unitById.get("u01")!.grammarIds) state.cards[id] = newCard(id, "grammar");
+const learned = taughtSet(state);
+assert.ok(learned.vocabIds.includes("v001"), "unit 1 words step teaches 저");
+for (const id of learned.vocabIds) assert.ok(unitById.get("u01")!.vocabIds.includes(id), `${id} is not a unit 1 word`);
+assert.equal(tokenAllowed("도서관", taught), false, "도서관 allowed");
+assert.equal(tokenAllowed("집에", taught), false, "집에 allowed");
 
+taught = taughtSet(state);
+assert.equal(tokenAllowed("도서관", taught), false, "도서관 allowed");
 const sources: [string, string][] = [
+  ["practice", "all"],
   ["audio", "a01"],
   ["audio", "a02"],
   ["study", "vocab"],
@@ -93,7 +105,6 @@ const reviewIds = sessionIds({
 });
 assert.ok(reviewIds.length > 0);
 for (const id of reviewIds) assert.ok(taught.vocabIds.includes(id), id);
-assert.equal(reviewIds.includes("v002"), false);
 
 const phone = stampTaught(finishLessons(["a01"]));
 const laptop = stampTaught(finishLessons(["a02"]));
@@ -115,6 +126,52 @@ const tiny = buildQuiz(
 assert.ok(tiny.some((item) => item.choices.length < 4), "a small taught pool uses fewer options");
 for (const item of tiny) {
   for (const leak of banned) assert.equal([item.promptKo, item.audioKo, ...item.choices].join(" ").includes(leak), false);
+}
+
+// ---- Syllabus gating ----
+{
+  const fresh = freshState();
+  const statuses = syllabusStatus(fresh);
+  assert.equal(statuses[0]!.state, "current");
+  assert.ok(statuses.slice(1).every((status) => status.state === "locked"));
+  assert.equal(paperUnlocked(statuses, "I"), false);
+  assert.equal(taughtSet(fresh).vocabIds.length, 0);
+
+  // Every word, pattern, lesson, reading, and listening belongs to exactly one unit.
+  const owners = new Map<string, number>();
+  for (const unit of units) for (const id of [...unit.vocabIds, ...unit.grammarIds]) owners.set(id, (owners.get(id) ?? 0) + 1);
+  assert.equal(owners.size, vocab.length + 52);
+  assert.ok([...owners.values()].every((count) => count === 1));
+
+  // The daily plan never links to a locked unit's lesson.
+  const locked = new Set(statuses.filter((status) => status.state === "locked").map((status) => status.unit));
+  const lockedHrefs = new Set(
+    [...locked].flatMap((unit) => [
+      unit.audioId && `#/audio/${unit.audioId}`,
+      unit.readingId && `#/read/${unit.readingId}`,
+      unit.listeningId && `#/listen/${unit.listeningId}`,
+      ...unit.drillIds.map((id) => `#/write/${id}`),
+      ...unit.writingIds.map((id) => `#/write/${id}`),
+    ]).filter(Boolean),
+  );
+  for (const day of ["2026-12-04", "2026-12-20", "2027-02-10", "2027-04-02", "2027-06-13"]) {
+    for (const task of personalDay(day, fresh).tasks) {
+      assert.equal(lockedHrefs.has(task.href), false, `${day} links to locked ${task.href}`);
+      assert.ok(!task.href.startsWith("#/mock/") && !task.href.startsWith("#/exam/"), `${day} offers a locked paper ${task.href}`);
+    }
+  }
+
+  // A failed unit test teaches nothing. A pass at 80% teaches the whole unit.
+  const attempt = (correct: number) => ({ id: `t${correct}`, at: "2026-12-06T10:00:00Z", source: "unit", ref: "u03", title: "", correct, total: 20, items: [] });
+  const failed = { ...freshState(), quizzes: [attempt(15)] };
+  assert.equal(unitTaughtIds(syllabusStatus(failed)).vocabIds.length, 0);
+  assert.equal(taughtSet(failed).vocabIds.length, 0);
+  const passed = { ...freshState(), quizzes: [attempt(16)] };
+  const passedStatus = syllabusStatus(passed);
+  assert.equal(passedStatus.find((status) => status.unit.id === "u03")!.state, "done");
+  assert.equal(passedStatus[0]!.state, "current", "testing out of unit 3 leaves unit 1 current");
+  assert.deepEqual(new Set(taughtSet(passed).vocabIds), new Set(unitById.get("u03")!.vocabIds));
+  assert.ok(buildQuiz(unitSeeds("u03"), 16, 16).length >= 12, "a unit test has enough questions");
 }
 
 console.log(

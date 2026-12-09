@@ -237,7 +237,7 @@ export interface DayTask {
   minutes: number;
   href: string;
   quota: number;
-  auto: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "review" | "mistakes" | "manual";
+  auto: "vocab" | "grammar" | "reading" | "listening" | "audio" | "writing" | "mock" | "review" | "mistakes" | "manual" | "practice" | "unit-test";
   ref?: string;
 }
 

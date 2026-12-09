@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { LockedItem, useContentLock } from "../components/Gate";
 import { lessonById, lessons } from "../content";
 import { localISO, uid } from "../lib/dates";
 import { buildRecallSequence, recallPauseMs, type RecallStep } from "../lib/lesson";
@@ -8,6 +9,7 @@ import { BackButton, Button, Chip, PageIntro, levelTone } from "../components/ui
 import { StickyBar } from "../components/Bits";
 
 export function AudioList() {
+  const lock = useContentLock();
   return (
     <div>
       <BackButton onClick={() => history.back()} />
@@ -17,7 +19,10 @@ export function AudioList() {
         body="Each lesson prompts in English, waits, then gives the Korean. Hands-free plays the whole sequence. If this phone has no Korean voice, read the line out loud yourself."
       />
       <div className="space-y-2">
-        {lessons.map((lesson, index) => (
+        {lessons.map((lesson, index) =>
+          !lock.isOpen("audio", lesson.id) ? (
+            <LockedItem key={lesson.id} title={lesson.title} unit={lock.unitFor("audio", lesson.id)} />
+          ) : (
           <a key={lesson.id} href={`#/audio/${lesson.id}`} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
             <span className="flex items-center justify-between">
               <span className="font-bold">
@@ -27,7 +32,8 @@ export function AudioList() {
             </span>
             <span className="ko mt-1 block text-sm text-muted">{lesson.titleKo}</span>
           </a>
-        ))}
+          ),
+        )}
       </div>
     </div>
   );

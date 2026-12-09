@@ -5,6 +5,7 @@ import { EXAM_PRACTICE_NOTE, scoreExam } from "../lib/exam";
 import { uid } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
 import { loadVoices, pickVoices, speakText, stopSpeech } from "../lib/speech";
+import { PaperGate } from "../components/Gate";
 import { useStore } from "../lib/store";
 import { Scene } from "../components/Scene";
 import { Button } from "../components/ui";
@@ -19,6 +20,17 @@ function clock(seconds: number): string {
 }
 
 export function ExamRun({ id }: { id: string }) {
+  const { state } = useStore();
+  const exam = findExam(id, state.importedExams);
+  if (!exam) return <ExamPaperRun id={id} />;
+  return (
+    <PaperGate paper={exam.paper}>
+      <ExamPaperRun id={id} />
+    </PaperGate>
+  );
+}
+
+function ExamPaperRun({ id }: { id: string }) {
   const { state, update } = useStore();
   const exam = findExam(id, state.importedExams);
   const [started, setStarted] = useState(false);

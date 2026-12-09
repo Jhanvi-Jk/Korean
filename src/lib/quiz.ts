@@ -117,7 +117,7 @@ function makeItem(seed: QuizSeed, kind: QuizKind, index: number, pool: QuizSeed[
   };
 }
 
-export function buildQuiz(seeds: QuizSeed[], want = 8): QuizItem[] {
+export function buildQuiz(seeds: QuizSeed[], want = 8, max = 10): QuizItem[] {
   const unique: QuizSeed[] = [];
   const seen = new Set<string>();
   for (const seed of seeds) {
@@ -126,7 +126,7 @@ export function buildQuiz(seeds: QuizSeed[], want = 8): QuizItem[] {
     seen.add(key);
     unique.push(seed);
   }
-  const target = Math.min(10, Math.max(5, want));
+  const target = Math.min(max, Math.max(5, want));
   const items: QuizItem[] = [];
   let pass = 0;
   while (items.length < target && pass < 4 && unique.length > 0) {
@@ -138,7 +138,7 @@ export function buildQuiz(seeds: QuizSeed[], want = 8): QuizItem[] {
     }
     pass += 1;
   }
-  return items.slice(0, 10);
+  return items.slice(0, max);
 }
 
 export function quizScore(items: QuizItem[], choices: Array<number | null>): { correct: number; total: number; misses: QuizItem[] } {

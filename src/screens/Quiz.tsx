@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useRoute } from "../lib/route";
-import { quizTitle, seedsFor } from "../lib/quiz-source";
+import { practicePassageItems, quizTitle, seedsFor, unitPassageItems } from "../lib/quiz-source";
+import { PASS_MARK, syllabusStatus } from "../lib/syllabus";
 import { hangulSyllables } from "../lib/hangul";
 import { buildQuiz, quizScore } from "../lib/quiz";
 import { taughtSet } from "../lib/taught";
@@ -15,7 +16,15 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
   const { state, update } = useStore();
   const { query } = useRoute();
   const stored = readQueue(source, refId, query.get("day") || localISO());
-  const [items] = useState(() => buildQuiz(seedsFor(source, refId, state, stored)));
+  const unitTest = source === "unit";
+  const [items] = useState(() =>
+    unitTest
+      ? [...buildQuiz(seedsFor(source, refId, state), 16, 16), ...unitPassageItems(refId)]
+      : source === "practice"
+        ? [...buildQuiz(seedsFor(source, refId, state), 16, 16), ...practicePassageItems(state)]
+        : buildQuiz(seedsFor(source, refId, state, stored)),
+  );
+  const [unitWasDone] = useState(() => syllabusStatus(state).find((status) => status.unit.id === refId)?.complete ?? false);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [choices, setChoices] = useState<Array<number | null>>([]);
@@ -34,9 +43,13 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
     update((prev) => {
       const cards = { ...prev.cards };
       const mistakes = prev.mistakes.map((mistake) => ({ ...mistake }));
+      const passed = score.total > 0 && score.correct / score.total >= PASS_MARK;
+      // A failed test-out must not teach: no new cards and no mistake-log items from a unit she has not learned.
+      const keepMisses = !unitTest || passed || unitWasDone;
       for (const miss of score.misses) {
-        if (miss.vocabId) cards[miss.vocabId] = reviewCard(cards[miss.vocabId] ?? newCard(miss.vocabId, "vocab"), "again");
-        if (miss.grammarId) cards[miss.grammarId] = reviewCard(cards[miss.grammarId] ?? newCard(miss.grammarId, "grammar"), "again");
+        if (miss.vocabId && (cards[miss.vocabId] || keepMisses)) cards[miss.vocabId] = reviewCard(cards[miss.vocabId] ?? newCard(miss.vocabId, "vocab"), "again");
+        if (miss.grammarId && (cards[miss.grammarId] || keepMisses)) cards[miss.grammarId] = reviewCard(cards[miss.grammarId] ?? newCard(miss.grammarId, "grammar"), "again");
+        if (!keepMisses) continue;
         mistakes.push({
           id: `quiz:${attemptId}:${miss.id}`,
           at,
@@ -120,8 +133,18 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
         <h1 className="mt-2 text-3xl font-bold tabular">
           {score.correct} / {score.total}
         </h1>
+        {unitTest ? (
+          <p className={`mt-2 rounded-2xl px-3 py-2 text-sm font-bold ${score.correct / score.total >= PASS_MARK ? "bg-pine-soft text-pine" : "bg-seal text-persimmon-deep"}`}>
+            {Math.round((100 * score.correct) / score.total)}%.{" "}
+            {score.correct / score.total >= PASS_MARK
+              ? "Passed. This unit now counts as done, and its words and grammar can appear in reviews and practice."
+              : `The pass mark is ${Math.round(PASS_MARK * 100)}%. Work through the unit's steps, or try the test again later.`}
+          </p>
+        ) : null}
         <p className="mt-2 text-sm leading-relaxed text-muted">
-          Misses went into the mistake log. Tagged words and grammar were marked Again, so they come back in about ten minutes.
+          {unitTest && !(score.correct / score.total >= PASS_MARK) && !unitWasDone
+            ? "Nothing from this test went into your reviews, because you have not learned this unit yet."
+            : "Misses went into the mistake log. Tagged words and grammar were marked Again, so they come back in about ten minutes."}
         </p>
         <a
           href="#/speak?quiz=1"
@@ -136,8 +159,8 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
         >
           Say 2 or 3 of these
         </a>
-        <a href="#/" className="mt-3 inline-block font-bold text-pine">
-          Back to today
+        <a href={unitTest ? `#/unit/${refId}` : "#/"} className="mt-3 inline-block font-bold text-pine">
+          {unitTest ? "Back to the unit" : "Back to today"}
         </a>
       </div>
     );
@@ -148,7 +171,7 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
     <div className="pb-28">
       <BackButton onClick={() => history.back()} />
       <p className="text-xs font-bold text-muted">
-        Pop quiz · {title} · {index + 1} / {items.length} · {item.kind}
+        {unitTest ? "Unit test" : source === "practice" ? "Mini mock" : "Pop quiz"} · {title} · {index + 1} / {items.length} · {item.kind}
       </p>
       <h1 className="mt-3 text-2xl font-bold">{item.prompt}</h1>
       {item.promptKo ? <p className="ko mt-2 text-xl">{item.promptKo}</p> : null}

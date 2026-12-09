@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { EXAM_PRACTICE_NOTE, parseExam, type ExamPaper } from "../lib/exam";
 import { useStore } from "../lib/store";
+import { LockedItem } from "../components/Gate";
+import { paperUnlocked, syllabusStatus } from "../lib/syllabus";
 import { BackButton, Button, PageIntro } from "../components/ui";
 
 const example: ExamPaper = {
@@ -157,6 +159,7 @@ export function ImportExam() {
 export function ExamHome() {
   const { state } = useStore();
   const imported = state.importedExams;
+  const statuses = syllabusStatus(state);
   return (
     <div className="space-y-4">
       <BackButton onClick={() => history.back()} />
@@ -166,12 +169,20 @@ export function ExamHome() {
         body={`TOPIK I is listening 40 minutes, then reading 60. TOPIK II is listening 60, writing 50, a break, then reading 70. The samples are original. A paper you import is listed under them. ${EXAM_PRACTICE_NOTE}`}
       />
       <div className="space-y-2">
-        {sampleList.map((exam) => (
+        <a href="#/quiz/practice/all" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
+          <span className="font-bold">Mini mock · taught units only</span>
+          <span className="mt-1 block text-sm opacity-90">Always open. Tests only what you have learned.</span>
+        </a>
+        {sampleList.map((exam) =>
+          !paperUnlocked(statuses, exam.paper) ? (
+            <LockedItem key={exam.id} title={exam.title} detail={`Opens when every ${exam.paper === "I" ? "level 1–2" : "level 1–4"} unit is done.`} />
+          ) : (
           <a key={exam.id} href={`#/exam/${exam.id}`} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
             <span className="font-bold">{exam.title}</span>
             <span className="mt-1 block text-sm text-muted">{exam.detail}</span>
           </a>
-        ))}
+          ),
+        )}
         {imported.map((exam) => (
           <a key={exam.id} href={`#/exam/${exam.id}`} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
             <span className="font-bold">{exam.title}</span>
@@ -190,6 +201,6 @@ export function ExamHome() {
 }
 
 const sampleList = [
-  { id: "sample-topik-i", title: "Sample TOPIK I", detail: "Listening 30 questions, 40 min. Reading 40 questions, 60 min." },
-  { id: "sample-topik-ii", title: "Sample TOPIK II", detail: "Listening 50 / 60 min, writing 4 / 50 min, break, reading 50 / 70 min." },
+  { id: "sample-topik-i", paper: "I" as const, title: "Sample TOPIK I", detail: "Listening 30 questions, 40 min. Reading 40 questions, 60 min." },
+  { id: "sample-topik-ii", paper: "II" as const, title: "Sample TOPIK II", detail: "Listening 50 / 60 min, writing 4 / 50 min, break, reading 50 / 70 min." },
 ];

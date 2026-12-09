@@ -1,6 +1,6 @@
 import { planFile } from "../content";
 import { daysBetween, formatPretty, localISO, parseISODate } from "../lib/dates";
-import { buildDay } from "../lib/plan";
+import { personalDay } from "../lib/today";
 import { dayDone, skillBars, taskComplete } from "../lib/progress";
 import { useStore } from "../lib/store";
 import { MockAgenda } from "../components/MockAgenda";
@@ -11,7 +11,7 @@ import { Bar, Card, Chip, cx } from "../components/ui";
 export function Today() {
   const { state, update } = useStore();
   const today = localISO();
-  const plan = buildDay(parseISODate(today));
+  const plan = personalDay(today, state);
   const left = daysBetween(parseISODate(today), parseISODate(state.settings.examDate));
   const bars = skillBars(state);
   const done = dayDone(state, today);

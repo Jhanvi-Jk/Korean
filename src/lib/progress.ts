@@ -1,7 +1,7 @@
 import { grammar, planFile, vocab } from "../content";
 import type { DayTask, Skill } from "../types";
 import { addDays, localISO, parseISODate } from "./dates";
-import { buildDay } from "./plan";
+import { personalDay } from "./today";
 import type { Mistake, Persisted } from "./persist";
 import { dueCount } from "./queue";
 import { taughtSet } from "./taught";
@@ -16,6 +16,8 @@ export function taskComplete(task: DayTask, state: Persisted, day: string): bool
   if (task.auto === "listening") return acts.some((activity) => activity.kind === "listening" && activity.ref === task.ref);
   if (task.auto === "audio") return acts.some((activity) => activity.kind === "audio" && activity.ref === task.ref);
   if (task.auto === "writing") return acts.some((activity) => activity.kind === "writing" && activity.ref === task.ref && activity.correct !== false);
+  if (task.auto === "practice") return acts.some((activity) => activity.kind === "quiz" && activity.detail === "practice");
+  if (task.auto === "unit-test") return state.quizzes.some((quiz) => quiz.source === "unit" && quiz.ref === task.ref && quiz.at.slice(0, 10) <= day);
   if (task.auto === "mock") return acts.some((activity) => activity.kind === "mock" && activity.ref === task.ref);
   if (task.auto === "review") {
     return acts.filter((activity) => activity.kind === "vocab" || activity.kind === "grammar").length >= task.quota;
@@ -25,7 +27,7 @@ export function taskComplete(task: DayTask, state: Persisted, day: string): bool
 }
 
 export function dayDone(state: Persisted, day: string): boolean {
-  const plan = buildDay(parseISODate(day));
+  const plan = personalDay(day, state);
   return plan.tasks.length > 0 && plan.tasks.every((task) => taskComplete(task, state, day));
 }
 
