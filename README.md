@@ -24,11 +24,28 @@ npm run preview
 
 `npm run build` checks the content files, typechecks, and writes the static site to **`dist/`**. Preview serves that folder, including the service worker.
 
+## Syllabus and gating
+
+The course is 20 units in TOPIK order: units 1–6 are level 1, 7–12 are level 2 (TOPIK I), 13–16 are level 3, and 17–20 are level 4 (TOPIK II). Each unit has words, grammar, and the lessons, readings, listenings, and drills that go with them. **Course** (`#/syllabus`) shows what is done, the unit you are on now, how much is left, and a target date for each unit.
+
+- A word or pattern counts as taught after the unit's learn step gives it a card.
+- A unit is done when all its steps are done, or when its unit test scores 80% or more. A failed test teaches nothing.
+- Flashcards, quizzes, speaking practice, and mini mocks use only taught material.
+- Lessons from units you have not reached are locked. Full papers open only when every unit at their levels is done. Until then, each mock slot is a mini mock on taught units only.
+- The daily plan follows the current unit.
+
+Units are built by `node scripts/data-syllabus.mjs`, which writes `src/content/syllabus.json`. Edit the unit list in that script, then run it again.
+
+## Speaking check
+
+In Chrome and Edge, **Say it** records and listens at the same time. The take is scored when you stop. The score accepts sound changes (감사합니다 heard as 감사함니다), numbers written as digits, and romanized text. When nothing usable comes back, no score is saved, and the app shows what it heard. In other browsers, record the line and press **Check pronunciation**. The server returns a transcript. It does not fill in syllables it did not hear.
+
 ## What is in the app
 
 | Section | What you can do |
 | --- | --- |
-| Today | The day's tasks, streak, and a study signal for each skill |
+| Today | Your current unit and its next step, the day's tasks, streak, and skill signals |
+| Course | 20 units by TOPIK level, with progress bars, milestones, and a unit test for each |
 | Words | 557 TOPIK-leaning words, levels 1–4, SM-2 review |
 | Grammar | 52 patterns with formation, examples, and the usual mistake |
 | Audio | 10 Pimsleur-style lessons: English prompt, pause, Korean answer, hands-free |

@@ -14,6 +14,7 @@ import { ReportHistory, ReportView } from "./screens/Report";
 import { More, Settings, Structure } from "./screens/More";
 import { ListeningList, ListeningView, ReadingList, ReadingView } from "./screens/Passage";
 import { PlanScreen } from "./screens/Plan";
+import { SyllabusScreen, UnitScreen } from "./screens/Syllabus";
 import { QuizScreen } from "./screens/Quiz";
 import { SpeakPractice } from "./screens/Speak";
 import { MistakeRun, ReviewHome } from "./screens/Review";
@@ -50,13 +51,15 @@ function Routes() {
   if (head === "quiz" && parts[1] && parts[2]) return <QuizScreen source={parts[1]} refId={parts[2]} />;
   if (head === "speak") return <SpeakPractice />;
   if (head === "plan") return <PlanScreen />;
+  if (head === "syllabus") return <SyllabusScreen />;
+  if (head === "unit" && tail) return <UnitScreen id={tail} />;
   if (head === "settings") return <Settings />;
   if (head === "structure") return <Structure />;
   if (head === "more") return <More />;
   return (
     <div>
       <h1 className="text-2xl font-bold">That page is not in the app.</h1>
-      <a href="#/" className="mt-3 inline-block font-bold text-pine">
+      <a href="#/" className="mt-3 inline-block font-bold text-brand">
         Back to today
       </a>
     </div>

@@ -25,8 +25,8 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 
 export function Button({ variant = "primary", className, type = "button", ...props }: ButtonProps) {
   const look = {
-    primary: "bg-persimmon text-white",
-    quiet: "bg-paper-2 text-ink border border-line",
+    primary: "bg-brand text-on-brand shadow-sm hover:brightness-110",
+    quiet: "bg-paper-2 text-ink border border-line hover:bg-paper",
     ghost: "bg-transparent text-ink",
     danger: "bg-white text-danger border border-danger/30",
   }[variant];
@@ -45,15 +45,15 @@ export function Button({ variant = "primary", className, type = "button", ...pro
 
 export function Card({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <section className={cx("rounded-3xl border border-line bg-paper-2 p-4", className)}>{children}</section>
+    <section className={cx("rounded-3xl border border-line bg-paper-2 p-4 shadow-[0_1px_2px_rgba(16,24,40,0.04)]", className)}>{children}</section>
   );
 }
 
 export function Bar({ value }: { value: number }) {
   const width = Math.max(0, Math.min(100, value));
   return (
-    <div className="h-2 overflow-hidden rounded-full bg-[#efe8dc]">
-      <div className="h-full rounded-full bg-pine" style={{ width: `${width}%` }} />
+    <div className="h-2 overflow-hidden rounded-full bg-line" role="progressbar" aria-valuenow={Math.round(width)} aria-valuemin={0} aria-valuemax={100}>
+      <div className="h-full rounded-full bg-brand transition-[width] duration-500" style={{ width: `${width}%` }} />
     </div>
   );
 }
@@ -61,7 +61,7 @@ export function Bar({ value }: { value: number }) {
 export function PageIntro({ kicker, title, body }: { kicker?: string; title: string; body?: string }) {
   return (
     <header className="mb-4">
-      {kicker ? <p className="text-xs font-bold tracking-wide text-persimmon-deep uppercase">{kicker}</p> : null}
+      {kicker ? <p className="text-xs font-bold tracking-wide text-brand uppercase">{kicker}</p> : null}
       <h1 className="mt-1 text-2xl font-bold leading-tight">{title}</h1>
       {body ? <p className="mt-2 text-sm leading-relaxed text-muted">{body}</p> : null}
     </header>
@@ -70,7 +70,7 @@ export function PageIntro({ kicker, title, body }: { kicker?: string; title: str
 
 export function BackButton({ onClick, label = "Back" }: { onClick: () => void; label?: string }) {
   return (
-    <button type="button" onClick={onClick} className="mb-3 min-h-11 text-sm font-bold text-pine">
+    <button type="button" onClick={onClick} className="mb-3 min-h-11 text-sm font-bold text-brand">
       ← {label}
     </button>
   );

@@ -1,7 +1,7 @@
 export type ExamSkill = "listening" | "reading" | "writing";
 
 export const EXAM_PRACTICE_NOTE =
-  "Exam practice. This paper includes unfamiliar words, like the real TOPIK. It is not limited to lessons you have finished.";
+  "A full paper opens only after every unit at its levels is done, so it tests what you have learned. Imported papers follow the same rule.";
 
 export interface ExamAudioLine {
   speaker: string;

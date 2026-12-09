@@ -16,11 +16,15 @@ export function LearnHome() {
     { href: "#/audio", title: "Audio lessons", detail: "English, pause, Korean", meta: `${lessons.length} lessons` },
     { href: "#/read", title: "Reading", detail: "Notices, blanks, order, essays", meta: `${readings.length} texts` },
     { href: "#/listen", title: "Listening", detail: "Pictures, places, talks", meta: `${listenings.length} sets` },
-    { href: "#/speak", title: "Speak", detail: "Record and check the Hangul", meta: "Mic stays here" },
+    { href: "#/speak", title: "Speak", detail: "Say a line and get it checked", meta: "Chrome listens" },
+    { href: "#/write", title: "Write", detail: "Sentence drills and Q51–Q54", meta: "Per unit" },
   ];
   return (
     <div>
-      <PageIntro kicker="학습" title="Learn" body="Start the thing today's plan named, or pick a shelf." />
+      <PageIntro kicker="학습" title="Learn" body="Every shelf here follows the syllabus. Items from units you have not reached are locked." />
+      <a href="#/syllabus" className="mb-3 block rounded-2xl border border-brand bg-sky-soft px-4 py-3 text-sm font-bold text-brand">
+        Not sure where to start? Open your course →
+      </a>
       <div className="grid gap-2 sm:grid-cols-2">
         {items.map((item) => (
           <a key={item.href} href={item.href} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
@@ -54,7 +58,7 @@ export function VocabList() {
     <div>
       <BackButton onClick={() => history.back()} />
       <PageIntro title="Words" body="Search Hangul, romanization, or English. Today's session still follows the plan." />
-      <a href="#/study/vocab" className="mb-3 block rounded-2xl bg-persimmon px-4 py-3 text-center font-bold text-white">
+      <a href="#/study/vocab" className="mb-3 block rounded-2xl bg-brand px-4 py-3 text-center font-bold text-on-brand">
         Study today's queue
       </a>
       <input
@@ -96,7 +100,7 @@ export function VocabList() {
           <p className="mt-2 font-bold">{current.en}</p>
           <p className="ko mt-2">{current.ex}</p>
           <p className="text-sm text-muted">{current.exEn}</p>
-          <button type="button" className="mt-3 font-bold text-pine" onClick={() => setOpen(null)}>
+          <button type="button" className="mt-3 font-bold text-brand" onClick={() => setOpen(null)}>
             Close
           </button>
         </Card>
@@ -110,7 +114,7 @@ export function GrammarList() {
     <div>
       <BackButton onClick={() => history.back()} />
       <PageIntro title="Grammar" body="Read the pattern, then drill it as a card. Formation rules are the part TOPIK blanks test." />
-      <a href="#/study/grammar" className="mb-3 block rounded-2xl bg-persimmon px-4 py-3 text-center font-bold text-white">
+      <a href="#/study/grammar" className="mb-3 block rounded-2xl bg-brand px-4 py-3 text-center font-bold text-on-brand">
         Practice today's patterns
       </a>
       <div className="space-y-2">

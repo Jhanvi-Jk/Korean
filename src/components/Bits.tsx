@@ -14,7 +14,7 @@ export function ChartFigure({ chart }: { chart: ChartSpec }) {
           <div key={group.label} className="grid grid-cols-[4.5rem_1fr_auto] items-center gap-2 text-sm">
             <span className="truncate">{group.label}</span>
             <div className="h-3 overflow-hidden rounded-full bg-white">
-              <div className="h-full rounded-full bg-persimmon" style={{ width: `${(group.value / max) * 100}%` }} />
+              <div className="h-full rounded-full bg-brand" style={{ width: `${(group.value / max) * 100}%` }} />
             </div>
             <span className="tabular font-bold">
               {group.value}
@@ -94,7 +94,7 @@ export function QuestionBlock({
                 "min-h-14 rounded-2xl border px-3 py-2 text-left text-sm",
                 correct && "border-pine bg-pine-soft",
                 wrong && "border-danger bg-[#fde8ee]",
-                !correct && !wrong && picked && "border-persimmon bg-seal",
+                !correct && !wrong && picked && "border-brand bg-sky-soft",
                 !picked && !correct && "border-line bg-paper-2",
               )}
             >

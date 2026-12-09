@@ -96,7 +96,7 @@ export function AccountPanel() {
           {mode === "signup" ? "I have an account" : "Create account"}
         </Button>
       </div>
-      <button type="button" className="text-sm font-bold text-pine" onClick={() => setMode("recover")}>
+      <button type="button" className="text-sm font-bold text-brand" onClick={() => setMode("recover")}>
         I have a recovery code
       </button>
       {account.notice ? <Notice text={account.notice} /> : null}

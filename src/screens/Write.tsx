@@ -156,7 +156,7 @@ function DrillPad({ drill }: { drill: Drill }) {
               ))}
             </p>
           ) : (
-            <button type="button" className="mt-2 font-bold text-pine" onClick={() => setReveal(true)}>
+            <button type="button" className="mt-2 font-bold text-brand" onClick={() => setReveal(true)}>
               Show the answer
             </button>
           )}

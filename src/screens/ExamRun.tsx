@@ -410,7 +410,7 @@ function QuestionView({
               key={image}
               type="button"
               onClick={() => onChoice(imageIndex)}
-              className={`rounded-2xl border p-2 ${answer?.choice === imageIndex ? "border-persimmon bg-seal" : "border-line bg-paper-2"}`}
+              className={`rounded-2xl border p-2 ${answer?.choice === imageIndex ? "border-brand bg-sky-soft" : "border-line bg-paper-2"}`}
             >
               {image.startsWith("http") || image.startsWith("data:") ? (
                 <img src={image} alt="" className="h-20 w-full object-contain" />
@@ -428,7 +428,7 @@ function QuestionView({
               key={`${choice}-${choiceIndex}`}
               type="button"
               onClick={() => onChoice(choiceIndex)}
-              className={`block w-full rounded-2xl border px-3 py-3 text-left text-sm ${answer?.choice === choiceIndex ? "border-persimmon bg-seal" : "border-line bg-paper-2"}`}
+              className={`block w-full rounded-2xl border px-3 py-3 text-left text-sm ${answer?.choice === choiceIndex ? "border-brand bg-sky-soft" : "border-line bg-paper-2"}`}
             >
               {choiceIndex + 1}. {choice}
             </button>

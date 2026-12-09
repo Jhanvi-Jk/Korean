@@ -524,7 +524,7 @@ export function SpeakPractice() {
       ) : null}
       <button
         type="button"
-        className="mt-4 text-sm font-bold text-pine"
+        className="mt-4 text-sm font-bold text-brand"
         onClick={() => {
           stopRecording();
           setScore(null);

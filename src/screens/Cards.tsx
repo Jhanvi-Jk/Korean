@@ -94,11 +94,11 @@ export function CardSession({ mode }: { mode: Mode }) {
           action={
             <span className="flex flex-col gap-2">
               {left > 0 ? (
-                <a className="font-bold text-pine" href={`#/study/unit?unit=${unit?.id}&part=${part}&n=${Date.now()}`}>
+                <a className="font-bold text-brand" href={`#/study/unit?unit=${unit?.id}&part=${part}&left=${left}`}>
                   Learn the next {Math.min(left, 12)}
                 </a>
               ) : null}
-              <a className="font-bold text-pine" href={`#/unit/${unit?.id ?? ""}`}>
+              <a className="font-bold text-brand" href={`#/unit/${unit?.id ?? ""}`}>
                 Back to the unit
               </a>
             </span>
@@ -116,7 +116,7 @@ export function CardSession({ mode }: { mode: Mode }) {
           title="Session done"
           body="Those cards are scheduled. Again comes back in about ten minutes. Good waits until tomorrow or longer."
           action={
-            <a className="font-bold text-pine" href={`#/quiz/study/${mode}?day=${dayKey}`}>
+            <a className="font-bold text-brand" href={`#/quiz/study/${mode}?day=${dayKey}`}>
               Pop quiz on these cards
             </a>
           }
@@ -136,7 +136,7 @@ export function CardSession({ mode }: { mode: Mode }) {
               ? "Reviews only use words and patterns from lessons, readings, and listenings you have finished."
               : "Due cards from those lessons are clear. Finish another lesson, or come back when a card is due."
           }
-          action={<a className="font-bold text-pine" href="#/learn">Back to learn</a>}
+          action={<a className="font-bold text-brand" href="#/learn">Back to learn</a>}
         />
       </div>
     );

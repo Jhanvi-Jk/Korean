@@ -9,14 +9,14 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["favicon.svg", "apple-touch-icon.png", "pwa-192.png", "pwa-512.png"],
+      includeAssets: ["favicon.svg", "apple-touch-icon.png", "pwa-192.png", "pwa-512.png", "pwa-maskable-512.png"],
       manifest: {
         name: "한걸음 — TOPIK study",
         short_name: "한걸음",
         description:
           "Phone study for the paper TOPIK: vocabulary, listening, reading, and writing from December 2026 to July 2027.",
-        theme_color: "#f4efe6",
-        background_color: "#f4efe6",
+        theme_color: "#f6f7f9",
+        background_color: "#f6f7f9",
         display: "standalone",
         orientation: "portrait",
         scope: "/",
@@ -26,7 +26,7 @@ export default defineConfig({
         icons: [
           { src: "pwa-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
           { src: "pwa-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
-          { src: "pwa-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+          { src: "pwa-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
         ],
       },
       workbox: {

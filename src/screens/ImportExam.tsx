@@ -190,10 +190,10 @@ export function ExamHome() {
           </a>
         ))}
       </div>
-      <a href="#/import" className="block text-sm font-bold text-pine">
+      <a href="#/import" className="block text-sm font-bold text-brand">
         Import a paper JSON
       </a>
-      <a href="#/reports" className="block text-sm font-bold text-pine">
+      <a href="#/reports" className="block text-sm font-bold text-brand">
         Report history
       </a>
     </div>

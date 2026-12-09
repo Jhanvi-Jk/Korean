@@ -1,61 +1,57 @@
 @import "tailwindcss";
-@import "@fontsource/gaegu/korean-400.css";
-@import "@fontsource/gaegu/korean-700.css";
-@import "@fontsource/gaegu/latin-400.css";
-@import "@fontsource/gaegu/latin-700.css";
-@import "@fontsource/fraunces/latin-600.css";
 @import "@fontsource/noto-sans-kr/korean-400.css";
 @import "@fontsource/noto-sans-kr/korean-700.css";
 @import "@fontsource/noto-sans-kr/latin-400.css";
 @import "@fontsource/noto-sans-kr/latin-700.css";
 
 :root {
-  --paper: #f6ead6;
-  --paper-2: #fff8ee;
-  --ink: #2c2118;
-  --muted: #6d5848;
-  --line: #e4c9a8;
-  --persimmon: #c23b22;
-  --persimmon-deep: #8c2414;
-  --pine: #0f6e78;
-  --pine-soft: #d5eef0;
-  --gold: #8a5a12;
-  --gold-soft: #f8e7c0;
-  --seal: #f6d3c0;
-  --sky: #1e4d6b;
-  --sky-soft: #d7e7f2;
-  --danger: #9f1239;
-  --brand: #0f4c52;
-  --on-brand: #fff8ee;
-  --desk: #e7d3b4;
+  /* 한걸음 palette: calm neutrals, one blue for action, coral used sparingly. */
+  --paper: #f6f7f9;
+  --paper-2: #ffffff;
+  --ink: #161a23;
+  --muted: #5b6472;
+  --line: #e3e6ec;
+  --persimmon: #e8553d;
+  --persimmon-deep: #b0331f;
+  --pine: #12805a;
+  --pine-soft: #e2f4ec;
+  --gold: #8a5a00;
+  --gold-soft: #fff3d6;
+  --seal: #fdebe6;
+  --sky: #2c44c9;
+  --sky-soft: #eaeefe;
+  --danger: #c2253d;
+  --brand: #3149d6;
+  --on-brand: #ffffff;
+  --desk: #f6f7f9;
   color-scheme: light;
 }
 
 [data-theme="dark"] {
-  --paper: #241c16;
-  --paper-2: #31261e;
-  --ink: #f6ead8;
-  --muted: #cbb8a2;
-  --line: #4a3b30;
-  --persimmon: #ff8a6a;
-  --persimmon-deep: #ffc2b0;
-  --pine: #8fd8dc;
-  --pine-soft: #1c3d40;
-  --gold: #e7c27a;
-  --gold-soft: #3d3220;
-  --seal: #4a2e28;
-  --sky: #9fd0ea;
-  --sky-soft: #1c3344;
-  --danger: #ff8aa0;
-  --brand: #145c64;
-  --on-brand: #fff8ee;
-  --desk: #1a1410;
+  --paper: #0f1218;
+  --paper-2: #181c25;
+  --ink: #edf0f5;
+  --muted: #a3abba;
+  --line: #2a303c;
+  --persimmon: #ff8a70;
+  --persimmon-deep: #ffb3a3;
+  --pine: #5fd3a3;
+  --pine-soft: #143528;
+  --gold: #f2c46b;
+  --gold-soft: #3a2f16;
+  --seal: #3b221d;
+  --sky: #a9b8ff;
+  --sky-soft: #1d2547;
+  --danger: #ff8fa1;
+  --brand: #5b73f2;
+  --on-brand: #ffffff;
+  --desk: #0f1218;
   color-scheme: dark;
 }
 
 @theme {
   --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
-  --font-display: "Fraunces", "Gaegu", "Noto Sans KR", serif;
+  --font-display: "Noto Sans KR", "Apple SD Gothic Neo", "Segoe UI", sans-serif;
   --color-paper: var(--paper);
   --color-paper-2: var(--paper-2);
   --color-ink: var(--ink);
@@ -84,11 +80,7 @@ body,
 body {
   margin: 0;
   color: var(--ink);
-  background-color: var(--desk);
-  background-image:
-    radial-gradient(circle at 20% 10%, color-mix(in srgb, var(--persimmon) 12%, transparent), transparent 28%),
-    radial-gradient(circle at 80% 0%, color-mix(in srgb, var(--pine) 16%, transparent), transparent 26%),
-    repeating-linear-gradient(0deg, transparent, transparent 27px, color-mix(in srgb, var(--line) 70%, transparent) 28px);
+  background-color: var(--paper);
   font-family: var(--font-sans);
   font-weight: 400;
   text-rendering: optimizeLegibility;
@@ -99,18 +91,27 @@ button,
 input,
 textarea {
   font-family: inherit;
+}
+
+/* 16px stops iOS from zooming into a field. Buttons size with their utilities. */
+input,
+textarea,
+select {
   font-size: 16px;
 }
 
 h1,
+h2,
 .h-display {
   font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  letter-spacing: -0.015em;
 }
 
 .ko-display {
-  font-family: "Gaegu", "Noto Sans KR", sans-serif;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 * {
@@ -118,7 +119,7 @@ h1,
 }
 
 :focus-visible {
-  outline: 2px solid var(--persimmon);
+  outline: 2px solid var(--brand);
   outline-offset: 2px;
 }
 

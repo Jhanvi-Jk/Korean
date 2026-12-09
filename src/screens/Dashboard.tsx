@@ -69,7 +69,7 @@ export function Dashboard() {
       </section>
       <QuizTrend quizzes={state.quizzes} />
       <SpeakingStat count={state.speaks.length} average={speakingAverage(state.speaks)} />
-      <a href="#/reports" className="block text-sm font-bold text-pine">
+      <a href="#/reports" className="block text-sm font-bold text-brand">
         Mock report history
       </a>
     </div>
@@ -102,7 +102,7 @@ function SpeakingStat({ count, average }: { count: number; average: number | nul
           <span className="text-base font-normal text-muted"> average · {count} saved</span>
         </p>
       )}
-      <a href="#/speak" className="mt-2 inline-block text-sm font-bold text-pine">
+      <a href="#/speak" className="mt-2 inline-block text-sm font-bold text-brand">
         Practice speaking
       </a>
     </section>

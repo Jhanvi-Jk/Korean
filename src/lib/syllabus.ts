@@ -114,7 +114,7 @@ function unitSteps(unit: Unit, state: Persisted, refs: Record<string, Set<string
   }
   if (unit.drillIds.length) {
     const first = unit.drillIds.find((id) => !refs.writing!.has(id)) ?? unit.drillIds[0]!;
-    steps.push(step("drills", `${unit.id}:drills`, "Build sentences", `${unit.drillIds.length} sentence drills`,
+    steps.push(step("drills", `${unit.id}:drills`, "Build sentences", `${unit.drillIds.length} sentence drill${unit.drillIds.length === 1 ? "" : "s"}`,
       `#/write/${first}`, unit.drillIds.filter((id) => refs.writing!.has(id)).length, unit.drillIds.length));
   }
   const tasks = unit.writingIds.filter((id) => promptById.has(id));

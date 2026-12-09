@@ -159,7 +159,7 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
         >
           Say 2 or 3 of these
         </a>
-        <a href={unitTest ? `#/unit/${refId}` : "#/"} className="mt-3 inline-block font-bold text-pine">
+        <a href={unitTest ? `#/unit/${refId}` : "#/"} className="mt-3 inline-block font-bold text-brand">
           {unitTest ? "Back to the unit" : "Back to today"}
         </a>
       </div>
@@ -196,7 +196,7 @@ export function QuizScreen({ source, refId }: { source: string; refId: string })
           const show = checked && (choiceIndex === item.answer || selected);
           const tone = !checked
             ? selected
-              ? "border-persimmon bg-seal"
+              ? "border-brand bg-sky-soft"
               : "border-line bg-paper-2"
             : choiceIndex === item.answer
               ? "border-pine bg-pine-soft"
