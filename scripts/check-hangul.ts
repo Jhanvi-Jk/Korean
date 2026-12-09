@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { bestPronunciation, hangulSyllables, jamoDistance, scorePronunciation } from "../src/lib/hangul.ts";
+import { bestPronunciation, hangulSyllables, jamoDistance, judgeTake, pronounced, scorePronunciation } from "../src/lib/hangul.ts";
 
 assert.deepEqual(hangulSyllables("  저는, 학생이에요! "), ["저", "는", "학", "생", "이", "에", "요"]);
 const perfect = scorePronunciation("저는 학생이에요.", "저는 학생이에요");
@@ -30,5 +30,25 @@ assert.deepEqual(missed.tips, []);
 
 const best = bestPronunciation("안녕하세요", ["안녕", "안녕하세요", "안녕하세여"]);
 assert.equal(best.score, 100);
+
+// A correct take must never score zero, whatever form the listener writes it in.
+for (const [target, heard] of [
+  ["안녕하세요", "안녕하세요."],
+  ["안녕하세요", "annyeonghaseyo"],
+  ["안녕하세요", "Annyeong haseyo"],
+  ["감사합니다", "감사함니다"],
+  ["먹어요", "머거요"],
+  ["세 시예요", "3시예요"],
+  ["저는 학생이에요.", "저는 학생이에요"],
+] as const) {
+  const take = judgeTake(target, [heard]);
+  assert.equal(take.reason, "ok", `${target} / ${heard}`);
+  assert.ok((take.score?.score ?? 0) >= 90, `${target} / ${heard} scored ${take.score?.score}`);
+}
+assert.equal(pronounced(hangulSyllables("한국말")).join(""), "한궁말");
+assert.equal(judgeTake("안녕하세요", []).score, null);
+assert.equal(judgeTake("안녕하세요", ["   "]).reason, "empty");
+assert.equal(judgeTake("안녕하세요", ["what time is it"]).score, null);
+assert.ok((judgeTake("학교", ["학고"]).score?.score ?? 100) < 100);
 
 console.log("hangul score ok");

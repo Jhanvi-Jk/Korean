@@ -15,7 +15,7 @@ export function taskComplete(task: DayTask, state: Persisted, day: string): bool
   if (task.auto === "reading") return acts.some((activity) => activity.kind === "reading" && activity.ref === task.ref);
   if (task.auto === "listening") return acts.some((activity) => activity.kind === "listening" && activity.ref === task.ref);
   if (task.auto === "audio") return acts.some((activity) => activity.kind === "audio" && activity.ref === task.ref);
-  if (task.auto === "writing") return acts.some((activity) => activity.kind === "writing" && activity.ref === task.ref);
+  if (task.auto === "writing") return acts.some((activity) => activity.kind === "writing" && activity.ref === task.ref && activity.correct !== false);
   if (task.auto === "mock") return acts.some((activity) => activity.kind === "mock" && activity.ref === task.ref);
   if (task.auto === "review") {
     return acts.filter((activity) => activity.kind === "vocab" || activity.kind === "grammar").length >= task.quota;

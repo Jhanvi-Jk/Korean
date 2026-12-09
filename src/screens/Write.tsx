@@ -4,6 +4,7 @@ import type { Drill, WritingPrompt } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { useStore } from "../lib/store";
 import { countCells, lengthTone, normalizeKo } from "../lib/text";
+import { scorePronunciation, type PronunciationScore } from "../lib/hangul";
 import { ChartFigure, StickyBar } from "../components/Bits";
 import { BackButton, Button, Chip, PageIntro, levelTone, cx } from "../components/ui";
 
@@ -52,20 +53,32 @@ function DrillPad({ drill }: { drill: Drill }) {
   const [picked, setPicked] = useState<string[]>([]);
   const [typed, setTyped] = useState("");
   const [result, setResult] = useState<"idle" | "yes" | "no">("idle");
+  const [closest, setClosest] = useState<PronunciationScore | null>(null);
+  const [reveal, setReveal] = useState(false);
   const pattern = grammarById.get(drill.grammarId);
   const attempt = drill.kind === "bank" ? picked.join(" ") : typed;
   function check() {
     const ok = drill.accept.some((answer) => normalizeKo(answer) === normalizeKo(attempt));
     setResult(ok ? "yes" : "no");
-    if (ok) {
-      update((prev) => ({
-        ...prev,
-        activities: [
-          ...prev.activities,
-          { id: uid(), at: new Date().toISOString(), day: localISO(), kind: "writing", ref: drill.id, correct: true, score: 1 },
-        ],
-      }));
-    }
+    const near = drill.accept
+      .map((answer) => scorePronunciation(answer, attempt))
+      .sort((a, b) => b.score - a.score)[0];
+    setClosest(ok ? null : (near ?? null));
+    update((prev) => ({
+      ...prev,
+      activities: [
+        ...prev.activities,
+        {
+          id: uid(),
+          at: new Date().toISOString(),
+          day: localISO(),
+          kind: "writing",
+          ref: drill.id,
+          correct: ok,
+          score: ok ? 1 : (near?.score ?? 0) / 100,
+        },
+      ],
+    }));
   }
   return (
     <div className="pb-28">
@@ -113,7 +126,32 @@ function DrillPad({ drill }: { drill: Drill }) {
         />
       )}
       {result === "yes" ? <p className="mt-3 font-bold text-pine">That works. {drill.accept[0]}</p> : null}
-      {result === "no" ? <p className="mt-3 text-sm text-danger">Not yet. Check the particle and the ending, then try again.</p> : null}
+      {result === "no" ? (
+        <div className="mt-3 rounded-2xl border border-line bg-paper-2 p-3 text-sm" role="alert">
+          <p className="text-danger">
+            Not yet.
+            {closest && closest.syllables.length
+              ? ` ${closest.syllables.filter((syllable) => syllable.mark === "correct").length} of ${closest.syllables.length} syllables match. Check the particle and the ending.`
+              : " Check the particle and the ending."}
+          </p>
+          {reveal && closest ? (
+            <p className="ko mt-2 flex flex-wrap gap-0.5 text-lg">
+              {closest.syllables.map((syllable, index) => (
+                <span
+                  key={`${syllable.text}-${index}`}
+                  className={syllable.mark === "correct" ? "text-pine" : "rounded bg-seal px-0.5 text-persimmon-deep"}
+                >
+                  {syllable.text}
+                </span>
+              ))}
+            </p>
+          ) : (
+            <button type="button" className="mt-2 font-bold text-pine" onClick={() => setReveal(true)}>
+              Show the answer
+            </button>
+          )}
+        </div>
+      ) : null}
       <StickyBar>
         <Button className="w-full" onClick={check} disabled={!attempt.trim()}>
           Check

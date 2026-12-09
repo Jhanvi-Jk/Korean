@@ -3,7 +3,7 @@ export function countCells(text: string): number {
 }
 
 export function normalizeKo(text: string): string {
-  return text.replace(/[\s.?!~。！？,，"'“”]/g, "").trim();
+  return text.normalize("NFC").replace(/[\s.?!~。！？,，"'“”]/g, "").trim();
 }
 
 export interface GlossPart {

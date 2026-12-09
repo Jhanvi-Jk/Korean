@@ -65,9 +65,11 @@ export default async (req: Request, context: Context) => {
       ],
       config: { temperature: 0 },
     });
-    const syllables = parseSyllables(result.text ?? "", target);
-    const transcript = syllables.map((row) => hangulOnly(row.heard_as) || row.syllable).join("");
-    return Response.json({ transcript, syllables, model: MODEL, provider: "gemini" });
+    const transcript = parseTranscript(result.text ?? "");
+    if (transcript === null) {
+      return Response.json({ error: "The checker sent back an answer the app could not read. Try the line again." }, { status: 502 });
+    }
+    return Response.json({ transcript, model: MODEL, provider: "gemini" });
   } catch {
     return Response.json({ error: "The checker didn't answer. Try the line again." }, { status: 502 });
   }
@@ -75,46 +77,27 @@ export default async (req: Request, context: Context) => {
 
 function assessPrompt(target: string): string {
   return [
-    "You are scoring a non-native learner of Korean.",
+    "You are a Korean speech recognizer checking a non-native learner.",
     `They tried to say: ${target}`,
-    "Judge the audio strictly by the sound you hear. Never assume they produced the intended word.",
-    "Return only JSON with one object per target syllable, in order:",
-    '{"syllables":[{"syllable":"저","heard_as":"조","match":"close","confidence":0.9}]}',
-    "match is exact when the syllable you hear is the target syllable, close when it is one jamo off, and wrong otherwise.",
-    "heard_as is the Hangul syllable you actually heard. confidence is 0 to 1.",
+    "Write down what they actually said, in standard Korean spelling (Hangul), the way a dictation would spell it.",
+    "Do not write sound changes: write 감사합니다, not 감사함니다.",
+    "Never correct their mistakes toward the target line. If a syllable sounded different, write the syllable you heard.",
+    "Write numbers as Hangul, not digits. If you heard no Korean speech, return an empty string.",
+    'Return only JSON: {"transcript":"..."}',
   ].join(" ");
 }
 
-function parseSyllables(text: string, target: string): { syllable: string; heard_as: string; match: string; confidence: number }[] {
-  const expected = [...target].filter((char) => {
-    const code = char.codePointAt(0) ?? 0;
-    return code >= 0xac00 && code <= 0xd7a3;
-  });
+/** Returns null when the model reply is not the JSON asked for. Never guesses. */
+function parseTranscript(text: string): string | null {
   const match = text.match(/\{[\s\S]*\}/);
-  let rows: { syllable?: string; heard_as?: string; match?: string; confidence?: number }[] = [];
-  if (match) {
-    try {
-      const parsed = JSON.parse(match[0]) as { syllables?: typeof rows };
-      if (Array.isArray(parsed.syllables)) rows = parsed.syllables;
-    } catch {
-      rows = [];
-    }
+  if (!match) return null;
+  try {
+    const parsed = JSON.parse(match[0]) as { transcript?: unknown };
+    if (typeof parsed.transcript !== "string") return null;
+    return parsed.transcript.slice(0, 200).trim();
+  } catch {
+    return null;
   }
-  return expected.map((syllable, index) => {
-    const row = rows[index];
-    const mark = row?.match === "exact" || row?.match === "close" || row?.match === "wrong" ? row.match : "exact";
-    return {
-      syllable,
-      heard_as: typeof row?.heard_as === "string" && row.heard_as ? row.heard_as : syllable,
-      match: row ? mark : "exact",
-      confidence: typeof row?.confidence === "number" ? row.confidence : 0,
-    };
-  });
-}
-
-function hangulOnly(text: string): string {
-  const parts = text.match(/[가-힣]+/g);
-  return parts ? parts.join("") : "";
 }
 
 async function overLimit(ip: string): Promise<boolean> {

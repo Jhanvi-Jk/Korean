@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useRoute } from "../lib/route";
-import { bestPronunciation, type PronunciationScore } from "../lib/hangul";
+import { judgeTake, type PronunciationScore, type TakeResult } from "../lib/hangul";
 import { speakItems } from "../lib/speak-queue";
 import { uid, localISO } from "../lib/dates";
 import { newCard, reviewCard, type Grade } from "../lib/srs";
@@ -74,12 +74,15 @@ export function SpeakPractice() {
   const [queue] = useState(() => speakItems(state, quizLines));
   const [index, setIndex] = useState(0);
   const [canListen] = useState(() => recognitionCtor() != null);
-  const [phase, setPhase] = useState<"idle" | "meter" | "recording" | "recorded" | "checking" | "listening">("idle");
+  const [phase, setPhase] = useState<"idle" | "meter" | "recording" | "recorded" | "checking">("idle");
   const micSession = useRef(0);
   const [seconds, setSeconds] = useState(0);
   const [level, setLevel] = useState(0);
   const [micError, setMicError] = useState("");
   const [score, setScore] = useState<PronunciationScore | null>(null);
+  const [heardText, setHeardText] = useState("");
+  const [liveText, setLiveText] = useState("");
+  const [listening, setListening] = useState(false);
   const [clipUrl, setClipUrl] = useState("");
   const recorder = useRef<MediaRecorder | null>(null);
   const recognition = useRef<Recognition | null>(null);
@@ -156,6 +159,11 @@ export function SpeakPractice() {
     } catch {
       setPhase("idle");
     }
+    try {
+      recognition.current?.stop();
+    } catch {
+      // The listener already ended.
+    }
     releaseMic();
   }
 
@@ -192,13 +200,89 @@ export function SpeakPractice() {
     }, 8000);
   }
 
+  function showTake(result: TakeResult, auto: boolean) {
+    setHeardText(result.heard);
+    if (!result.score) {
+      setScore(null);
+      setMicError(
+        result.reason === "empty"
+          ? "Nothing came back from the listener. Check that the mic bar moves, then say the line again a little louder."
+          : `The listener heard "${result.heard}", which is not this line. Say it again, or rate the take yourself below.`,
+      );
+      return;
+    }
+    setMicError("");
+    setScore(result.score);
+    save(result.score.score, result.heard, auto, gradeFor(result.score.score));
+    playTone(state.settings.sound, result.score.score >= 70 ? "ok" : "miss");
+  }
+
+  function startListener(target: string) {
+    const Ctor = recognitionCtor();
+    if (!Ctor) return false;
+    const engine = new Ctor();
+    recognition.current = engine;
+    engine.lang = "ko-KR";
+    engine.continuous = true;
+    engine.interimResults = true;
+    engine.maxAlternatives = 5;
+    const finals: string[] = [];
+    let interim = "";
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      recognition.current = null;
+      const joined = finals.length ? [finals.join(" ")] : [];
+      const takes = [...joined, ...finals, interim].filter(Boolean);
+      showTake(judgeTake(target, takes), true);
+    };
+    engine.onresult = (event) => {
+      interim = "";
+      for (let i = event.resultIndex; i < event.results.length; i += 1) {
+        const result = event.results[i];
+        if (!result) continue;
+        if (result.isFinal) {
+          for (let alt = 0; alt < result.length; alt += 1) {
+            const text = result[alt]?.transcript ?? "";
+            if (text && alt === 0) finals.unshift(text);
+            else if (text) finals.push(text);
+          }
+        } else {
+          interim += result[0]?.transcript ?? "";
+        }
+      }
+      setLiveText([...finals.slice(0, 1), interim].filter(Boolean).join(" "));
+      // Stop early once the line is clearly said.
+      const quick = judgeTake(target, [...finals, interim].filter(Boolean));
+      if (finals.length && quick.score && quick.score.score >= 90) stopRecording();
+    };
+    engine.onerror = (event) => {
+      if (event.error === "no-speech" || event.error === "aborted") return;
+      done = true;
+      recognition.current = null;
+      setMicError(`${recognitionError(event.error)} The recording is saved. Use Check pronunciation, or rate it yourself.`);
+    };
+    engine.onend = finish;
+    try {
+      engine.start();
+      return true;
+    } catch {
+      recognition.current = null;
+      return false;
+    }
+  }
+
   async function startRecording() {
     setMicError("");
     setScore(null);
+    setHeardText("");
+    setLiveText("");
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
       setMicError("This browser cannot record audio.");
       return;
     }
+    if (!item) return;
     micSession.current += 1;
     const live = stream.current ?? (await openMic());
     if (!live) return;
@@ -219,6 +303,7 @@ export function SpeakPractice() {
       setPhase("recorded");
     };
     media.start();
+    setListening(startListener(item.ko));
     setPhase("recording");
     setSeconds(0);
     const started = Date.now();
@@ -244,81 +329,20 @@ export function SpeakPractice() {
         transcript?: string;
         error?: string;
         gateway?: boolean;
-        syllables?: { syllable: string; heard_as: string }[];
       } | null;
-      const heard = body?.syllables?.map((row) => row.heard_as || row.syllable).join("") || body?.transcript;
-      if (!response.ok || !heard) {
+      if (!response.ok || typeof body?.transcript !== "string") {
         setMicError(
           body?.gateway === false
-            ? "The server checker isn't on for this site yet. It needs the Netlify AI gateway. Compare by ear, or listen with Chrome or Edge."
-            : (body?.error ?? "The checker didn't answer. Compare by ear, or try the browser listener."),
+            ? "The server checker is not on for this site yet. In Chrome or Edge the app listens while you record, so you do not need it."
+            : (body?.error ?? "The checker did not answer. Compare by ear and rate the take yourself."),
         );
         setPhase("recorded");
         return;
       }
-      const result = bestPronunciation(item.ko, [heard]);
-      setScore(result);
-      save(result.score, heard, true, gradeFor(result.score));
-      playTone(state.settings.sound, result.score >= 70 ? "ok" : "miss");
+      showTake(judgeTake(item.ko, [body.transcript]), true);
       setPhase("recorded");
     } catch {
-      setMicError("The network didn't answer. The recording is still on this device.");
-      setPhase("recorded");
-    }
-  }
-
-  function listenInBrowser() {
-    releaseMic();
-    const Ctor = recognitionCtor();
-    if (!Ctor || !item) {
-      setMicError("This browser can't listen automatically. Chrome, Edge, or Android Chrome can. Compare by ear, then rate the take.");
-      return;
-    }
-    setMicError("");
-    setPhase("listening");
-    const engine = new Ctor();
-    recognition.current = engine;
-    engine.lang = "ko-KR";
-    engine.continuous = false;
-    engine.interimResults = false;
-    engine.maxAlternatives = 5;
-    const found: string[] = [];
-    engine.onresult = (event) => {
-      for (let i = event.resultIndex; i < event.results.length; i += 1) {
-        const result = event.results[i];
-        if (!result) continue;
-        for (let alt = 0; alt < result.length; alt += 1) {
-          const text = result[alt]?.transcript ?? "";
-          if (text) found.push(text);
-        }
-      }
-    };
-    engine.onerror = (event) => {
-      setMicError(recognitionError(event.error));
-      setPhase("recorded");
-    };
-    engine.onend = () => {
-      if (found.length === 0) {
-        setPhase("recorded");
-        return;
-      }
-      const result = bestPronunciation(item.ko, found);
-      setScore(result);
-      save(result.score, found[0] ?? "", true, gradeFor(result.score));
-      playTone(state.settings.sound, result.score >= 70 ? "ok" : "miss");
-      setPhase("recorded");
-    };
-    try {
-      engine.start();
-      window.setTimeout(() => {
-        try {
-          engine.stop();
-        } catch {
-          setPhase("recorded");
-        }
-      }, 8000);
-    } catch {
-      setMicError("The browser couldn't start listening.");
+      setMicError("The network did not answer. The recording is still on this device.");
       setPhase("recorded");
     }
   }
@@ -395,8 +419,10 @@ export function SpeakPractice() {
         />
         Romanization
       </label>
-      <p className="mt-3 rounded-2xl bg-gold-soft px-3 py-2 text-sm text-gold">
-        The recording stays on this device. Checking sends it once to score the line and does not keep the audio. This automatic check is a guide, not a perfect judge. If that service is off, Chrome or Edge can listen instead.
+      <p className="mt-3 rounded-2xl bg-sky-soft px-3 py-2 text-sm text-sky">
+        {canListen
+          ? "Press Say it and speak the line. This browser listens while it records and scores the take when you stop. The recording stays on this device."
+          : "This browser cannot listen by itself. Record the line, then press Check pronunciation, or rate the take yourself."}
       </p>
       {micError ? (
         <p className="mt-3 text-sm text-danger" role="alert">
@@ -408,19 +434,24 @@ export function SpeakPractice() {
       </div>
       <p className="mt-2 text-sm font-bold" aria-live="polite">
         {phase === "recording"
-          ? `Recording ${seconds}s / 10s.`
+          ? listening
+            ? `Listening ${seconds}s / 10s. Press Stop when you finish.`
+            : `Recording ${seconds}s / 10s.`
           : phase === "checking"
             ? "Checking the line…"
             : phase === "meter"
             ? level > 0.08
               ? "The mic is hearing you."
               : "Mic check. Say anything and watch the bar."
-            : phase === "listening"
-              ? "Listening with this browser. Say the line once."
-              : phase === "recorded"
+            : phase === "recorded"
                 ? "Recording saved on this phone."
                 : "Ready. Mic check shows the level, then record up to 10 seconds."}
       </p>
+      {phase === "recording" && liveText ? (
+        <p className="ko mt-2 rounded-2xl border border-line bg-paper-2 px-3 py-2 text-lg" aria-live="polite">
+          {liveText}
+        </p>
+      ) : null}
       {score ? (
         <section className="mt-4 rounded-3xl border border-line bg-paper-2 p-4">
           <p className="text-3xl font-bold tabular">{score.score}</p>
@@ -442,7 +473,7 @@ export function SpeakPractice() {
             ))}
           </p>
           <p className="mt-2 text-xs text-muted">Green is exact, gold is one jamo off, red was missed.</p>
-          {score.heardSyllables.length > 0 ? <p className="ko mt-2 text-sm">Heard: {score.heardSyllables.join("")}</p> : <p className="mt-2 text-sm text-muted">No Hangul came back from the checker.</p>}
+          {heardText ? <p className="ko mt-2 text-sm">Heard: {heardText}</p> : null}
           {score.tips.map((tip) => (
             <p key={tip} className="mt-2 text-sm">
               {tip}
@@ -458,7 +489,7 @@ export function SpeakPractice() {
           <Button onClick={stopRecording}>Stop</Button>
         ) : (
           <Button onClick={() => void startRecording()} disabled={phase === "checking"}>
-            Record
+            {canListen ? "Say it" : "Record"}
           </Button>
         )}
         <Button variant="quiet" disabled={!clipUrl} onClick={() => void playMine()}>
@@ -473,14 +504,9 @@ export function SpeakPractice() {
           Mic check
         </Button>
       ) : null}
-      {phase === "recorded" ? (
-        <Button className="mt-3 w-full" onClick={() => void checkServer()}>
+      {phase === "recorded" && (!canListen || !score) ? (
+        <Button variant={canListen ? "quiet" : undefined} className="mt-3 w-full" onClick={() => void checkServer()}>
           Check pronunciation
-        </Button>
-      ) : null}
-      {phase === "recorded" && canListen ? (
-        <Button variant="quiet" className="mt-2 w-full" onClick={listenInBrowser}>
-          Listen with this browser
         </Button>
       ) : null}
       {phase === "recorded" ? (
@@ -502,6 +528,9 @@ export function SpeakPractice() {
         onClick={() => {
           stopRecording();
           setScore(null);
+          setHeardText("");
+          setLiveText("");
+          setMicError("");
           setPhase("idle");
           setIndex((current) => (current + 1) % queue.length);
         }}
