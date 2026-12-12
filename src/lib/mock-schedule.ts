@@ -48,12 +48,10 @@ function fullPaper(key: string, id: string, extra: boolean): MockSlot {
     paper,
     minutes: early ? 100 : 180,
     start: "09:00",
-    title: extra ? "Extra full mock" : early ? "Full TOPIK I" : "Full TOPIK II",
+    title: extra ? "Extra Sunday mock" : "Sunday mock",
     detail: extra
-      ? "From June, a second full paper sits on Wednesday at 9:00, on top of Sunday."
-      : early
-        ? "Sunday 9:00, like the real test. Listening 40 minutes, then reading 60. March switches this to the longer TOPIK II paper."
-        : "Sunday 9:00. Listening 60, writing 50, a break, then reading 70.",
+      ? "From June, a second Sunday-style mock sits on Wednesday at 9:00. It stays a mini until a full TOPIK I is unlocked."
+      : "Sunday 9:00, like the real test. Until 40 words, 8 patterns, and 24 sentences, this is a mini mock from lessons you have finished.",
     href: early ? "#/exam/sample-topik-i" : "#/exam/sample-topik-ii",
     matchRef: early ? "sample-topik-i" : "sample-topik-ii",
   };
@@ -81,8 +79,8 @@ function sectionPaper(key: string, index: number): MockSlot {
     paper,
     minutes: skill === "writing" ? 20 : 12,
     start: "16:00",
-    title: `${paper === "I" ? "TOPIK I" : "TOPIK II"} ${skill}`,
-    detail: "Thursday at 16:00. One section, and the skill rotates each week.",
+    title: "Thursday mock",
+    detail: "Thursday at 16:00. One short section from what you have studied. The skill label rotates each week.",
     href: `#/mock/${matchRef}`,
     matchRef,
   };

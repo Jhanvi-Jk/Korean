@@ -129,7 +129,7 @@ export function buildQuiz(seeds: QuizSeed[], want = 8): QuizItem[] {
   const target = Math.min(10, Math.max(5, want));
   const items: QuizItem[] = [];
   let pass = 0;
-  while (items.length < target && pass < 4 && unique.length > 0) {
+  while (items.length < target && pass < 8 && unique.length > 0) {
     for (let i = 0; i < unique.length && items.length < target; i += 1) {
       const seed = unique[i]!;
       const kind = KINDS[(i + pass) % KINDS.length]!;

@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { sampleExams } from "../content";
 import type { ExamItem, ExamPaper, ExamResponse, ExamStrike } from "../lib/exam";
 import { EXAM_PRACTICE_NOTE, scoreExam } from "../lib/exam";
+import { examIsTaught } from "../lib/mini-mock";
+import { taughtSet } from "../lib/taught";
 import { uid } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
 import { loadVoices, pickVoices, speakText, stopSpeech } from "../lib/speech";
@@ -222,6 +224,22 @@ export function ExamRun({ id }: { id: string }) {
   }
 
   if (!exam) return <p>That exam is not on this device.</p>;
+  const paperReady = examIsTaught(exam, taughtSet(state));
+
+  if (!paperReady) {
+    return (
+      <div className="space-y-4">
+        <h1 className="text-2xl font-bold">{exam.title}</h1>
+        <p className="rounded-2xl bg-gold-soft p-3 text-sm leading-relaxed text-gold">{EXAM_PRACTICE_NOTE}</p>
+        <p className="text-sm leading-relaxed">
+          This sample still has lines you have not studied, so it stays closed. The Sunday and Thursday slots use a mini mock instead.
+        </p>
+        <a href="#/mock/mini" className="block font-bold text-pine">
+          Open today’s mini mock
+        </a>
+      </div>
+    );
+  }
 
   if (!started) {
     return (
@@ -428,7 +446,7 @@ function QuestionView({
           value={answer?.text ?? ""}
           onChange={(event) => onText(event.target.value)}
           className="ko mt-3 min-h-40 w-full rounded-2xl border border-line bg-paper-2 p-3"
-          placeholder="답을 쓰세요. 채점은 시험이 끝난 뒤에 나옵니다."
+          placeholder="Write your answer. Scoring appears after the test."
         />
       ) : null}
     </article>

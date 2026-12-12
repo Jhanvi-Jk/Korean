@@ -1,0 +1,72 @@
+[
+  {
+    "id": "h-ja",
+    "level": 1,
+    "title": "Consonant sounds",
+    "titleKo": "자음",
+    "minutes": 8,
+    "intro": "Hear the letter, then the syllable that starts with it. These are sounds, not new words.",
+    "items": [
+      { "id": "h-ja-1", "en": "ㄱ is g or k, as in 가.", "ko": "ㄱ 가", "rom": "giyeok, ga" },
+      { "id": "h-ja-2", "en": "ㄴ is n, as in 나.", "ko": "ㄴ 나", "rom": "nieun, na" },
+      { "id": "h-ja-3", "en": "ㄷ is d or t, as in 다.", "ko": "ㄷ 다", "rom": "digeut, da" },
+      { "id": "h-ja-4", "en": "ㄹ is r or l, as in 라.", "ko": "ㄹ 라", "rom": "rieul, ra" },
+      { "id": "h-ja-5", "en": "ㅁ is m, as in 마.", "ko": "ㅁ 마", "rom": "mieum, ma" },
+      { "id": "h-ja-6", "en": "ㅂ is b or p, as in 바.", "ko": "ㅂ 바", "rom": "bieup, ba" },
+      { "id": "h-ja-7", "en": "ㅅ is s, as in 사.", "ko": "ㅅ 사", "rom": "siot, sa" },
+      { "id": "h-ja-8", "en": "ㅇ is silent at the start, as in 아.", "ko": "ㅇ 아", "rom": "ieung, a" }
+    ]
+  },
+  {
+    "id": "h-ja2",
+    "level": 1,
+    "title": "Aspirated consonants",
+    "titleKo": "거센 자음",
+    "minutes": 6,
+    "intro": "These add a puff of air, or a tight sound. Still just the letter and one syllable.",
+    "items": [
+      { "id": "h-ja2-1", "en": "ㅈ is j, as in 자.", "ko": "ㅈ 자", "rom": "jieut, ja" },
+      { "id": "h-ja2-2", "en": "ㅊ is ch, as in 차.", "ko": "ㅊ 차", "rom": "chieut, cha" },
+      { "id": "h-ja2-3", "en": "ㅋ is a strong k, as in 카.", "ko": "ㅋ 카", "rom": "kieuk, ka" },
+      { "id": "h-ja2-4", "en": "ㅌ is a strong t, as in 타.", "ko": "ㅌ 타", "rom": "tieut, ta" },
+      { "id": "h-ja2-5", "en": "ㅍ is a strong p, as in 파.", "ko": "ㅍ 파", "rom": "pieup, pa" },
+      { "id": "h-ja2-6", "en": "ㅎ is h, as in 하.", "ko": "ㅎ 하", "rom": "hieut, ha" }
+    ]
+  },
+  {
+    "id": "h-mo",
+    "level": 1,
+    "title": "Vowel sounds",
+    "titleKo": "모음",
+    "minutes": 8,
+    "intro": "The same consonant, a different vowel. Say the syllable you see.",
+    "items": [
+      { "id": "h-mo-1", "en": "ㅏ as in 가.", "ko": "ㅏ 가", "rom": "a, ga" },
+      { "id": "h-mo-2", "en": "ㅓ as in 거.", "ko": "ㅓ 거", "rom": "eo, geo" },
+      { "id": "h-mo-3", "en": "ㅗ as in 고.", "ko": "ㅗ 고", "rom": "o, go" },
+      { "id": "h-mo-4", "en": "ㅜ as in 구.", "ko": "ㅜ 구", "rom": "u, gu" },
+      { "id": "h-mo-5", "en": "ㅡ as in 그.", "ko": "ㅡ 그", "rom": "eu, geu" },
+      { "id": "h-mo-6", "en": "ㅣ as in 기.", "ko": "ㅣ 기", "rom": "i, gi" },
+      { "id": "h-mo-7", "en": "ㅐ as in 개.", "ko": "ㅐ 개", "rom": "ae, gae" },
+      { "id": "h-mo-8", "en": "ㅔ as in 게.", "ko": "ㅔ 게", "rom": "e, ge" }
+    ]
+  },
+  {
+    "id": "h-bat",
+    "level": 1,
+    "title": "Syllable blocks",
+    "titleKo": "받침",
+    "minutes": 8,
+    "intro": "A final consonant closes the block. Read the whole syllable.",
+    "items": [
+      { "id": "h-bat-1", "en": "한 has a final ㄴ.", "ko": "한", "rom": "han" },
+      { "id": "h-bat-2", "en": "글 has a final ㄹ.", "ko": "글", "rom": "geul" },
+      { "id": "h-bat-3", "en": "강 has a final ㅇ.", "ko": "강", "rom": "gang" },
+      { "id": "h-bat-4", "en": "문 has a final ㄴ.", "ko": "문", "rom": "mun" },
+      { "id": "h-bat-5", "en": "물 has a final ㄹ.", "ko": "물", "rom": "mul" },
+      { "id": "h-bat-6", "en": "산 has a final ㄴ.", "ko": "산", "rom": "san" },
+      { "id": "h-bat-7", "en": "불 has a final ㄹ.", "ko": "불", "rom": "bul" },
+      { "id": "h-bat-8", "en": "밥 has a final ㅂ.", "ko": "밥", "rom": "bap" }
+    ]
+  }
+]

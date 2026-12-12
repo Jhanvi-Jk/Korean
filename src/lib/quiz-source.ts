@@ -109,7 +109,9 @@ function planSeeds(date: string, state: Persisted, taught: TaughtView): QuizSeed
     if (activity.kind === "grammar") seeds.push(...grammarSeedList(activity.ref, taught));
   }
   if (seeds.length < 5) {
-    seeds.push(...taught.phrases.map((phrase) => phraseSeed(phrase, phrase.source === "reading" ? "reading" : "listening")));
+    const lines = taught.phrases.filter((phrase) => phrase.source !== "hangul");
+    const spoken = lines.length > 0 ? lines : taught.phrases;
+    seeds.push(...spoken.map((phrase) => phraseSeed(phrase, phrase.source === "reading" ? "reading" : phrase.source === "hangul" ? "vocab" : "listening")));
     for (const id of taught.vocabIds) {
       const seed = vocabSeed(id, taught);
       if (seed) seeds.push(seed);

@@ -1,7 +1,7 @@
 export type ExamSkill = "listening" | "reading" | "writing";
 
 export const EXAM_PRACTICE_NOTE =
-  "Exam practice. This paper includes unfamiliar words, like the real TOPIK. It is not limited to lessons you have finished.";
+  "Questions stay inside what you have studied. A full TOPIK I mock opens after 40 words, 8 grammar points, and 24 sentences.";
 
 export interface ExamAudioLine {
   speaker: string;

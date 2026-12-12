@@ -8,6 +8,7 @@ const load = (name) => JSON.parse(readFileSync(join(root, name), "utf8"));
 const vocab = load("vocab.json");
 const grammar = load("grammar.json");
 const lessons = load("lessons.json");
+const hangulLessons = load("hangul.json");
 const readings = load("readings.json");
 const listenings = load("listenings.json");
 const drills = load("drills.json");
@@ -50,6 +51,12 @@ function unique(list, label) {
 unique(vocab, "vocab");
 unique(grammar, "grammar");
 unique(lessons, "lesson");
+unique(hangulLessons, "hangul");
+for (const lesson of hangulLessons) {
+  for (const item of lesson.items) {
+    if (!hangul.test(item.ko) && !/[\u3131-\u318E]/.test(item.ko)) errors.push(`${item.id} needs a letter or syllable`);
+  }
+}
 unique(readings, "reading");
 unique(listenings, "listening");
 unique(drills, "drill");

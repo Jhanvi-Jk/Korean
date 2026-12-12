@@ -7,6 +7,7 @@ const server = await createServer({
 });
 try {
   await server.ssrLoadModule("/scripts/check-taught.ts");
+  await server.ssrLoadModule("/scripts/check-mini.ts");
 } finally {
   await server.close();
 }

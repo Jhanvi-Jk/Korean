@@ -4,6 +4,7 @@ import type { ListenClip, Question } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { loadVoices, pickVoices, speakText, stopSpeech, waitMs } from "../lib/speech";
 import { useStore } from "../lib/store";
+import { presentQuestion, taughtSet } from "../lib/taught";
 import { GlossText, QuestionBlock, StickyBar, ChartFigure } from "../components/Bits";
 import { BackButton, Button, Chip, PageIntro, levelTone } from "../components/ui";
 
@@ -98,8 +99,14 @@ export function ReadingView({ id }: { id: string }) {
   const [chosen, setChosen] = useState<Record<string, number>>({});
   const [done, setDone] = useState(false);
   if (!passage) return <p>That text is not in the app.</p>;
-  const question = passage.questions[step];
-  const score = passage.questions.filter((item) => chosen[item.id] === item.answer).length / passage.questions.length;
+  const taught = taughtSet(state);
+  const passageText = passage.paragraphs.map((paragraph) => paragraph.ko).join("\n");
+  const questions = passage.questions.flatMap((item) => {
+    const next = presentQuestion(item, taught, passageText);
+    return next ? [next] : [];
+  });
+  const question = questions[step];
+  const score = questions.filter((item) => chosen[item.id] === item.answer).length / Math.max(questions.length, 1);
 
   return (
     <div className="pb-28">
@@ -139,7 +146,7 @@ export function ReadingView({ id }: { id: string }) {
       {done ? (
         <div className="mt-4 space-y-4">
           <p className="font-bold">{Math.round(score * 100)}% on this text. Misses go to the log.</p>
-          {passage.questions.map((item) => (
+          {questions.map((item) => (
             <QuestionBlock
               key={item.id}
               question={item}
@@ -157,14 +164,14 @@ export function ReadingView({ id }: { id: string }) {
             className="w-full"
             disabled={!question || chosen[question.id] == null}
             onClick={() => {
-              if (step + 1 >= passage.questions.length) {
+              if (step + 1 >= questions.length) {
                 const finalScore =
-                  passage.questions.filter((item) => chosen[item.id] === item.answer).length / passage.questions.length;
+                  questions.filter((item) => chosen[item.id] === item.answer).length / Math.max(questions.length, 1);
                 recordResult(update, {
                   kind: "reading",
                   ref: passage.id,
                   score: finalScore,
-                  questions: passage.questions,
+                  questions,
                   chosen,
                   level: passage.level,
                   source: passage.id,
@@ -173,7 +180,7 @@ export function ReadingView({ id }: { id: string }) {
               } else setStep((value) => value + 1);
             }}
           >
-            {step + 1 >= passage.questions.length ? "Score" : "Next question"}
+            {questions.length === 0 ? "Read the text" : step + 1 >= questions.length ? "Score" : "Next question"}
           </Button>
         ) : (
           <a href={`#/quiz/read/${passage.id}`} className="block rounded-2xl bg-brand py-3 text-center font-bold text-on-brand">
@@ -234,9 +241,21 @@ export function ListeningView({ id }: { id: string }) {
   const [heard, setHeard] = useState<boolean | null>(null);
   const [done, setDone] = useState(false);
   if (!set) return <p>That listening set is missing.</p>;
+  const taught = taughtSet(state);
   const clip = set.clips[clipIndex];
-  const question = clip?.questions[qIndex];
-  const allQuestions = set.clips.flatMap((item) => item.questions);
+  const clipText = clip?.lines.map((line) => line.ko).join("\n") ?? "";
+  const clipQuestions = (clip?.questions ?? []).flatMap((item) => {
+    const next = presentQuestion(item, taught, clipText);
+    return next ? [next] : [];
+  });
+  const question = clipQuestions[qIndex];
+  const allQuestions = set.clips.flatMap((item) => {
+    const text = item.lines.map((line) => line.ko).join("\n");
+    return item.questions.flatMap((entry) => {
+      const next = presentQuestion(entry, taught, text);
+      return next ? [next] : [];
+    });
+  });
 
   return (
     <div className="pb-28">
@@ -301,7 +320,7 @@ export function ListeningView({ id }: { id: string }) {
             disabled={!question || chosen[question.id] == null}
             onClick={() => {
               if (!clip || !question) return;
-              const moreQ = qIndex + 1 < clip.questions.length;
+              const moreQ = qIndex + 1 < clipQuestions.length;
               const moreClip = clipIndex + 1 < set.clips.length;
               if (moreQ) {
                 setQIndex((value) => value + 1);

@@ -1,13 +1,16 @@
 import { useEffect, useState } from "react";
-import { mockById, mocks, promptById } from "../content";
+import { promptById } from "../content";
 import { EXAM_PRACTICE_NOTE } from "../lib/exam";
+import { buildMiniSection, coverageOf, TOPIK_I_PATTERNS, TOPIK_I_SENTENCES, TOPIK_I_WORDS } from "../lib/mini-mock";
+import { taughtSet } from "../lib/taught";
 import type { MockSection, Question } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { loadVoices, pickVoices, speakText, waitMs } from "../lib/speech";
 import { useStore } from "../lib/store";
 import { countCells } from "../lib/text";
 import { ChartFigure, QuestionBlock, StickyBar } from "../components/Bits";
-import { BackButton, Button, PageIntro } from "../components/ui";
+import { MockAgenda } from "../components/MockAgenda";
+import { BackButton, Bar, Button, EmptyState, PageIntro } from "../components/ui";
 
 function formatClock(seconds: number): string {
   const m = Math.floor(seconds / 60);
@@ -17,34 +20,69 @@ function formatClock(seconds: number): string {
 
 export function MockList() {
   const { state } = useStore();
+  const coverage = coverageOf(taughtSet(state));
+  const mini = buildMiniSection(state, "mini");
+  const best = state.activities.filter((activity) => activity.kind === "mock" && activity.score != null);
+  const top = best.reduce((max, activity) => Math.max(max, activity.score ?? 0), 0);
   return (
     <div>
       <BackButton onClick={() => history.back()} />
-      <PageIntro
-        kicker="모의"
-        title="Timed sections"
-        body={`Mini sets, not a stolen past paper. Scores here are practice signals. TOPIK I is 200 points. TOPIK II is 300. Level 3 starts at 120. Level 4 starts at 150. ${EXAM_PRACTICE_NOTE}`}
-      />
-      <div className="space-y-2">
-        {mocks.map((mock) => {
-          const best = state.activities.filter((activity) => activity.kind === "mock" && activity.ref === mock.id && activity.score != null);
-          const top = best.reduce((max, activity) => Math.max(max, activity.score ?? 0), 0);
-          return (
-            <a key={mock.id} href={`#/mock/${mock.id}`} className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
-              <span className="text-xs font-bold text-persimmon-deep">TOPIK {mock.paper} · {mock.skill}</span>
-              <span className="mt-1 block font-bold">{mock.title}</span>
-              <span className="mt-1 block text-sm text-muted">{mock.minutes} min{best.length ? ` · best ${Math.round(top * 100)}%` : ""}</span>
+      <PageIntro kicker="모의" title="Timed sections" body={EXAM_PRACTICE_NOTE} />
+      <div className="mb-4 rounded-3xl border border-line bg-paper-2 p-4">
+        <p className="text-sm font-bold">Toward a full TOPIK I mock</p>
+        <p className="mt-1 text-sm text-muted">
+          {coverage.words} / {TOPIK_I_WORDS} words · {coverage.patterns} / {TOPIK_I_PATTERNS} patterns · {coverage.sentences} / {TOPIK_I_SENTENCES} sentences
+          {coverage.hangul ? " · Hangul done" : " · Hangul still open"}
+        </p>
+        <div className="mt-3">
+          <Bar value={coverage.toward} />
+        </div>
+      </div>
+      {mini ? (
+        <a href="#/mock/mini" className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
+          <span className="text-xs font-bold text-persimmon-deep">TOPIK I · {mini.skill}</span>
+          <span className="mt-1 block font-bold">{mini.title}</span>
+          <span className="mt-1 block text-sm text-muted">
+            {mini.minutes} min{best.length ? ` · best ${Math.round(top * 100)}%` : ""}
+          </span>
+        </a>
+      ) : (
+        <EmptyState
+          title="Finish a Hangul lesson first"
+          body="A mock needs letters and syllables you have actually practiced. The first check is those sounds, not a full test."
+          action={
+            <a className="font-bold text-pine" href="#/audio/h-ja">
+              Hangul check
             </a>
-          );
-        })}
+          }
+        />
+      )}
+      <div className="mt-4">
+        <MockAgenda />
       </div>
     </div>
   );
 }
 
 export function MockRun({ id }: { id: string }) {
-  const mock = mockById.get(id);
-  if (!mock) return <p>That set is missing.</p>;
+  const { state } = useStore();
+  const mock = buildMiniSection(state, id);
+  if (!mock) {
+    return (
+      <div>
+        <BackButton onClick={() => history.back()} />
+        <EmptyState
+          title="Finish a Hangul lesson first"
+          body="There is not enough studied material for even a mini mock. Start with the consonant sounds, then come back."
+          action={
+            <a className="font-bold text-pine" href="#/audio/h-ja">
+              Hangul check
+            </a>
+          }
+        />
+      </div>
+    );
+  }
   if (mock.skill === "writing") return <WritingMock mock={mock} />;
   return <ChoiceMock mock={mock} />;
 }

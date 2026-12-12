@@ -168,8 +168,8 @@ function makeTask(
     return {
       id,
       token,
-      title: "Timed set",
-      detail: item.title,
+      title: "Mini mock",
+      detail: "A short timed check from lessons you have finished",
       minutes: item.minutes,
       href: `#/mock/${item.id}`,
       quota: 1,

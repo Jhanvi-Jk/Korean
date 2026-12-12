@@ -77,7 +77,7 @@ export function QuestionBlock({
   return (
     <div>
       <p className="text-xs font-bold text-muted">{question.format}</p>
-      {!examMode ? <p className="mt-2 text-base font-bold leading-snug">{question.stem}</p> : null}
+      {!examMode || !question.stemKo ? <p className="mt-2 text-base font-bold leading-snug">{question.stem}</p> : null}
       {question.stemKo ? <p className="ko mt-1 text-base leading-snug">{question.stemKo}</p> : null}
       <div className={cx("mt-3 grid gap-2", question.scenes ? "grid-cols-2" : "grid-cols-1")}>
         {question.choices.map((choice, index) => {

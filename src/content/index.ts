@@ -1,3 +1,4 @@
+import hangulJson from "./hangul.json" with { type: "json" };
 import drillsJson from "./drills.json" with { type: "json" };
 import grammarJson from "./grammar.json" with { type: "json" };
 import lessonsJson from "./lessons.json" with { type: "json" };
@@ -24,7 +25,7 @@ import type {
 
 export const vocab = vocabJson as VocabItem[];
 export const grammar = grammarJson as GrammarItem[];
-export const lessons = lessonsJson as AudioLesson[];
+export const lessons = [...(hangulJson as AudioLesson[]), ...(lessonsJson as AudioLesson[])];
 export const readings = readingsJson as ReadingPassage[];
 export const listenings = listeningsJson as ListeningSet[];
 export const drills = drillsJson as Drill[];

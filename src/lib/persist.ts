@@ -6,7 +6,7 @@ import type { CardState } from "./srs";
 export interface TaughtPhrase {
   ko: string;
   en: string;
-  source: "audio" | "reading" | "listening";
+  source: "hangul" | "audio" | "reading" | "listening";
   ref: string;
 }
 

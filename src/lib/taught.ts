@@ -2,6 +2,7 @@ import { grammarById, lessons, listenings, readings, vocab, vocabById } from "..
 import { buildRecallSequence } from "./lesson";
 import type { Persisted, TaughtPhrase, TaughtRecord } from "./persist";
 import type { QuizItem } from "./quiz";
+import type { Question } from "../types";
 
 export type { TaughtPhrase, TaughtRecord };
 
@@ -60,8 +61,8 @@ const ATTACHMENTS = [...ENDINGS, ...PARTICLES].sort((a, b) => b.length - a.lengt
 export function koreanTokens(text: string): string[] {
   return text
     .replace(/\{\{|\}\}/g, " ")
-    .split(/[^0-9A-Za-z가-힣]+/)
-    .filter((token) => /[가-힣]/.test(token));
+    .split(/[^0-9A-Za-z\u3131-\u318E가-힣]+/)
+    .filter((token) => /[\u3131-\u318E가-힣]/.test(token));
 }
 
 export function cleanPhrase(ko: string): string {
@@ -175,7 +176,19 @@ export function deriveTaught(state: Persisted): TaughtRecord {
     for (const index of reachedIndexes(lesson.items.length, cursor, finished)) {
       const line = lesson.items[index];
       if (!line) continue;
-      push({ ko: line.ko, en: line.en, source: "audio", ref: lesson.id });
+      push({
+        ko: line.ko,
+        en: line.en,
+        source: lesson.id.startsWith("h-") ? "hangul" : "audio",
+        ref: lesson.id,
+      });
+    }
+  }
+
+  if (!phrases.some((phrase) => phrase.source === "hangul") && accountKnewHangul(state)) {
+    for (const lesson of lessons) {
+      if (!lesson.id.startsWith("h-")) continue;
+      for (const line of lesson.items) push({ ko: line.ko, en: line.en, source: "hangul", ref: lesson.id });
     }
   }
 
@@ -202,9 +215,10 @@ export function deriveTaught(state: Persisted): TaughtRecord {
     }
   }
 
-  const tokens = phrases.flatMap((phrase) => koreanTokens(phrase.ko));
+  const lessonPhrases = phrases.filter((phrase) => phrase.source !== "hangul");
+  const tokens = lessonPhrases.flatMap((phrase) => koreanTokens(phrase.ko));
   const vocabIds = vocab.filter((word) => tokens.some((token) => wordInToken(token, word.ko))).map((word) => word.id);
-  const grammarIds = grammarIdsIn(phrases.map((phrase) => phrase.ko));
+  const grammarIds = grammarIdsIn(lessonPhrases.map((phrase) => phrase.ko));
   return { vocabIds, grammarIds, phrases };
 }
 
@@ -263,9 +277,23 @@ export function tokenAllowed(token: string, view: TaughtView): boolean {
   return false;
 }
 
-export function textAllowed(text: string, view: TaughtView): boolean {
-  const tokens = koreanTokens(text);
-  return tokens.every((token) => tokenAllowed(token, view));
+export function textAllowed(text: string, view: TaughtView, also = ""): boolean {
+  const extra = new Set(koreanTokens(also));
+  return koreanTokens(text).every((token) => extra.has(token) || tokenAllowed(token, view));
+}
+
+/** Saved accounts from before Hangul lessons were stored were already treated as able to read Hangul. */
+export function accountKnewHangul(state: Persisted): boolean {
+  return (
+    state.settings.name.trim().length > 0 ||
+    Boolean(state.settingsAt) ||
+    state.activities.length > 0 ||
+    Object.keys(state.lessonStep).length > 0 ||
+    Object.keys(state.cards).length > 0 ||
+    state.quizzes.length > 0 ||
+    state.speaks.length > 0 ||
+    state.reports.length > 0
+  );
 }
 
 export function phraseForWord(word: string, view: TaughtView): TaughtPhrase | null {
@@ -298,6 +326,15 @@ export function linesForGrammar(id: string, view: TaughtView): { ko: string; en:
     if (grammarIdsIn([phrase.ko]).includes(id)) push(phrase.ko, phrase.en);
   }
   return lines.slice(0, 2);
+}
+
+export function presentQuestion(question: Question, view: TaughtView, also = ""): Question | null {
+  if (question.choices.some((choice) => !textAllowed(choice, view, also))) return null;
+  return {
+    ...question,
+    stemKo: question.stemKo && textAllowed(question.stemKo, view, also) ? question.stemKo : undefined,
+    why: textAllowed(question.why, view, also) ? question.why : question.stem,
+  };
 }
 
 export function quizKorean(item: QuizItem): string[] {

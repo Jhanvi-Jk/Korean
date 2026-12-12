@@ -8,7 +8,7 @@ export interface SpeakItem {
   ko: string;
   rom: string;
   en: string;
-  source: "vocab" | "grammar" | "audio" | "reading" | "listening" | "quiz";
+  source: "vocab" | "grammar" | "hangul" | "audio" | "reading" | "listening" | "quiz";
   cardId?: string;
   cardKind?: "vocab" | "grammar";
   studied: boolean;

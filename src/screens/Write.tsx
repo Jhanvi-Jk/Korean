@@ -4,10 +4,27 @@ import type { Drill, WritingPrompt } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { useStore } from "../lib/store";
 import { countCells, lengthTone, normalizeKo } from "../lib/text";
+import { taughtSet, textAllowed } from "../lib/taught";
 import { ChartFigure, StickyBar } from "../components/Bits";
-import { BackButton, Button, Chip, PageIntro, levelTone, cx } from "../components/ui";
+import { BackButton, Button, Chip, EmptyState, PageIntro, levelTone, cx } from "../components/ui";
+
+function drillReady(drill: Drill, state: ReturnType<typeof useStore>["state"]): boolean {
+  const taught = taughtSet(state);
+  const blob = [drill.hint, ...(drill.bank ?? []), ...(drill.accept ?? []), ...(drill.answer ?? [])].join("\n");
+  return taught.grammarIds.includes(drill.grammarId) && textAllowed(blob, taught);
+}
+
+function promptReady(prompt: WritingPrompt, state: ReturnType<typeof useStore>["state"]): boolean {
+  const taught = taughtSet(state);
+  const chips = prompt.task === "53" ? toolkit.graph : prompt.task === "54" ? toolkit.essay : toolkit.sentence;
+  const blob = [prompt.stem ?? "", prompt.model, ...(prompt.bullets ?? []), ...prompt.patterns, ...chips].join("\n");
+  return textAllowed(blob, taught);
+}
 
 export function WriteHome() {
+  const { state } = useStore();
+  const readyDrills = drills.filter((drill) => drillReady(drill, state));
+  const readyPrompts = prompts.filter((prompt) => promptReady(prompt, state));
   return (
     <div>
       <PageIntro
@@ -17,7 +34,8 @@ export function WriteHome() {
       />
       <section className="space-y-2">
         <h2 className="text-sm font-bold text-muted">Sentences</h2>
-        {drills.map((drill) => (
+        {readyDrills.length === 0 ? <p className="text-sm text-muted">Sentence drills show up after the pattern has been in a lesson.</p> : null}
+        {readyDrills.map((drill) => (
           <a key={drill.id} href={`#/write/${drill.id}`} className="block rounded-2xl border border-line bg-paper-2 px-3 py-3">
             <span className="flex items-center justify-between">
               <span className="font-bold">{drill.en}</span>
@@ -28,7 +46,8 @@ export function WriteHome() {
       </section>
       <section className="mt-5 space-y-2">
         <h2 className="text-sm font-bold text-muted">Exam tasks 51–54</h2>
-        {prompts.map((prompt) => (
+        {readyPrompts.length === 0 ? <p className="text-sm text-muted">Exam writing opens after those sentences have been studied.</p> : null}
+        {readyPrompts.map((prompt) => (
           <a key={prompt.id} href={`#/write/${prompt.id}`} className="block rounded-2xl border border-line bg-paper-2 px-3 py-3">
             <span className="text-xs font-bold text-persimmon-deep">Q{prompt.task}</span>
             <span className="mt-1 block font-bold">{prompt.title}</span>
@@ -48,10 +67,18 @@ export function WriteEditor({ id }: { id: string }) {
 }
 
 function DrillPad({ drill }: { drill: Drill }) {
-  const { update } = useStore();
+  const { state, update } = useStore();
   const [picked, setPicked] = useState<string[]>([]);
   const [typed, setTyped] = useState("");
   const [result, setResult] = useState<"idle" | "yes" | "no">("idle");
+  if (!drillReady(drill, state)) {
+    return (
+      <div>
+        <BackButton onClick={() => history.back()} />
+        <EmptyState title="Not studied yet" body="This drill uses a pattern or words that are not in a lesson you have finished." />
+      </div>
+    );
+  }
   const pattern = grammarById.get(drill.grammarId);
   const attempt = drill.kind === "bank" ? picked.join(" ") : typed;
   function check() {
@@ -109,7 +136,7 @@ function DrillPad({ drill }: { drill: Drill }) {
           value={typed}
           onChange={(event) => setTyped(event.target.value)}
           className="ko mt-4 min-h-28 w-full rounded-2xl border border-line bg-paper-2 p-3"
-          placeholder="한국어로 쓰세요"
+          placeholder="Write in Korean."
         />
       )}
       {result === "yes" ? <p className="mt-3 font-bold text-pine">That works. {drill.accept[0]}</p> : null}
@@ -156,6 +183,14 @@ function PromptPad({ prompt }: { prompt: WritingPrompt }) {
   }, [text, ticks, prompt.id]);
 
   const patterns = useMemo(() => [...chips, ...prompt.patterns], [chips, prompt.patterns]);
+  if (!promptReady(prompt, state)) {
+    return (
+      <div>
+        <BackButton onClick={() => history.back()} />
+        <EmptyState title="Not studied yet" body="This task’s Korean uses words and patterns you have not finished in a lesson." />
+      </div>
+    );
+  }
 
   return (
     <div className="pb-36">
@@ -188,7 +223,7 @@ function PromptPad({ prompt }: { prompt: WritingPrompt }) {
         value={text}
         onChange={(event) => setText(event.target.value)}
         className="ko mt-3 min-h-56 w-full rounded-2xl border border-line bg-paper-2 p-3 leading-relaxed"
-        placeholder="여기에 쓰세요"
+        placeholder="Write in Korean."
       />
       <p className={cx("mt-2 text-sm font-bold", tone === "ok" ? "text-pine" : "text-gold")}>
         {count} characters · target {prompt.targetMin}–{prompt.targetMax}

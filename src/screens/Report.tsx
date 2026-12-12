@@ -1,6 +1,7 @@
 import { grammarById, vocabById } from "../content";
 import type { MockReport } from "../lib/exam";
 import { useStore } from "../lib/store";
+import { taughtSet, textAllowed } from "../lib/taught";
 import { BackButton, PageIntro } from "../components/ui";
 
 export function ReportHistory() {
@@ -33,7 +34,11 @@ export function ReportView({ id }: { id: string }) {
   const { state } = useStore();
   const report = state.reports.find((entry) => entry.id === id);
   if (!report) return <p>That report is not on this device.</p>;
-  const weak = weakTags(report);
+  const taught = taughtSet(state);
+  const weak = weakTags(report).filter((row) => taught.vocabIds.includes(row.id) || taught.grammarIds.includes(row.id));
+  const misses = report.questions.filter(
+    (question) => !question.correct && question.answer >= 0 && textAllowed(question.stem, taught),
+  );
   return (
     <div className="space-y-4">
       <BackButton onClick={() => history.back()} />
@@ -83,8 +88,7 @@ export function ReportView({ id }: { id: string }) {
       <section className="rounded-3xl border border-line bg-paper-2 p-4">
         <h2 className="font-bold">Time per missed question</h2>
         <ul className="mt-2 space-y-2 text-sm">
-          {report.questions
-            .filter((question) => !question.correct && question.answer >= 0)
+          {misses
             .slice(0, 12)
             .map((question) => (
               <li key={question.id}>
@@ -92,8 +96,8 @@ export function ReportView({ id }: { id: string }) {
               </li>
             ))}
         </ul>
-        {report.questions.every((question) => question.correct || question.answer < 0) ? (
-          <p className="mt-2 text-sm text-muted">No missed objective items.</p>
+        {misses.length === 0 ? (
+          <p className="mt-2 text-sm text-muted">No missed items inside what you have studied.</p>
         ) : null}
       </section>
       <section className="rounded-3xl border border-line bg-paper-2 p-4">

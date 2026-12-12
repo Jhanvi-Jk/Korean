@@ -2,7 +2,7 @@ import { useState } from "react";
 import { localISO, uid } from "../lib/dates";
 import { openMistakes } from "../lib/progress";
 import { dueCount } from "../lib/queue";
-import { taughtSet } from "../lib/taught";
+import { taughtSet, textAllowed } from "../lib/taught";
 import { useStore } from "../lib/store";
 import { QuestionBlock, StickyBar } from "../components/Bits";
 import { Button, EmptyState, PageIntro } from "../components/ui";
@@ -12,7 +12,7 @@ export function ReviewHome() {
   const { state } = useStore();
   const taught = taughtSet(state);
   const due = dueCount(state, undefined, new Set([...taught.vocabIds, ...taught.grammarIds]));
-  const mistakes = openMistakes(state);
+  const mistakes = openMistakes(state).filter((item) => mistakeAllowed(item, taughtSet(state)));
   return (
     <div>
       <PageIntro
@@ -40,9 +40,13 @@ export function ReviewHome() {
   );
 }
 
+function mistakeAllowed(item: { prompt: string; stemKo?: string; why: string; choices: string[] }, taught: ReturnType<typeof taughtSet>): boolean {
+  return textAllowed([item.prompt, item.stemKo ?? "", item.why, ...item.choices].join("\n"), taught);
+}
+
 export function MistakeRun() {
   const { state, update } = useStore();
-  const items = openMistakes(state);
+  const items = openMistakes(state).filter((item) => mistakeAllowed(item, taughtSet(state)));
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [revealed, setRevealed] = useState(false);
