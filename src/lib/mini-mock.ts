@@ -282,6 +282,39 @@ export function buildMiniSection(state: Persisted, id = "mini"): MockSection | n
   };
 }
 
+export function buildTaughtExam(state: Persisted): ExamPaper | null {
+  const view = taughtSet(state);
+  if (coverageOf(view).stage !== "topik-i") return null;
+  const section = buildMiniSection(state, "taught-topik-i");
+  if (!section) return null;
+  const items = (section.clips ?? []).flatMap((clip, index) =>
+    clip.questions.map((question) => ({
+      id: question.id,
+      number: index + 1,
+      type: question.type,
+      stem: question.stem,
+      stemKo: question.stemKo,
+      choices: question.choices,
+      answer: question.answer,
+      why: question.why,
+      points: 1,
+      audio: { lines: clip.lines.map((line) => ({ speaker: line.speaker, ko: line.ko, en: line.en, pitch: line.pitch })) },
+    })),
+  );
+  const listening = items.filter((_, index) => index % 2 === 0);
+  const reading = items.filter((_, index) => index % 2 === 1);
+  return {
+    id: "taught-topik-i",
+    title: "Full TOPIK I mock",
+    paper: "I",
+    note: "Built only from words, patterns, and sentences you have already studied.",
+    sections: [
+      { skill: "listening", minutes: 20, title: "Listening", items: listening },
+      { skill: "reading", minutes: 20, title: "Reading", items: reading.length ? reading : listening },
+    ],
+  };
+}
+
 export function examIsTaught(exam: ExamPaper, view: TaughtView): boolean {
   const chunks: string[] = [];
   for (const section of exam.sections) {

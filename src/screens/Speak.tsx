@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRoute } from "../lib/route";
 import { bestPronunciation, type PronunciationScore } from "../lib/hangul";
+import { lessonLines } from "../lib/curriculum";
 import { speakItems } from "../lib/speak-queue";
 import { uid, localISO } from "../lib/dates";
 import { newCard, reviewCard, type Grade } from "../lib/srs";
@@ -71,7 +72,8 @@ export function SpeakPractice() {
   const { state, update } = useStore();
   const { query } = useRoute();
   const quizLines = query.get("quiz") === "1" ? readQuizLines() : [];
-  const [queue] = useState(() => speakItems(state, quizLines));
+  const lessonId = query.get("lesson") ?? "";
+  const [queue] = useState(() => speakItems(state, quizLines, lessonId ? lessonSpeakLines(lessonId) : []));
   const [index, setIndex] = useState(0);
   const [canListen] = useState(() => recognitionCtor() != null);
   const [phase, setPhase] = useState<"idle" | "meter" | "recording" | "recorded" | "checking" | "listening">("idle");
@@ -510,6 +512,10 @@ export function SpeakPractice() {
       </button>
     </div>
   );
+}
+
+function lessonSpeakLines(id: string): string[] {
+  return lessonLines(id).map((line) => line.ko);
 }
 
 function readQuizLines(): string[] {

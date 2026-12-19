@@ -33,7 +33,9 @@ function finishLessons(ids: string[]): Persisted {
 
 assert.equal(speakItems(freshState()).length, 0, "a new learner has no starter lines");
 assert.equal(seedsFor("audio", "a01", freshState()).length, 0);
-assert.equal(seedsFor("plan", "2026-12-05", freshState()).length, 0);
+const freshPlan = seedsFor("plan", "2026-12-05", freshState());
+assert.ok(freshPlan.every((seed) => !seed.ko.includes("학생")), "a new learner is not quizzed on sentence lessons");
+assert.equal(freshPlan.some((seed) => banned.some((leak) => seed.ko.includes(leak))), false);
 
 const state = finishLessons(["a01", "a02"]);
 const taught = taughtSet(state);

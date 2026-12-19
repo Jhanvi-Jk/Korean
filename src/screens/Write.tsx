@@ -1,24 +1,20 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { drillById, drills, grammarById, promptById, prompts, toolkit } from "../content";
+
 import type { Drill, WritingPrompt } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { useStore } from "../lib/store";
 import { countCells, lengthTone, normalizeKo } from "../lib/text";
-import { taughtSet, textAllowed } from "../lib/taught";
+import { drillUnlocked, promptUnlocked } from "../lib/unlock";
 import { ChartFigure, StickyBar } from "../components/Bits";
 import { BackButton, Button, Chip, EmptyState, PageIntro, levelTone, cx } from "../components/ui";
 
 function drillReady(drill: Drill, state: ReturnType<typeof useStore>["state"]): boolean {
-  const taught = taughtSet(state);
-  const blob = [drill.hint, ...(drill.bank ?? []), ...(drill.accept ?? []), ...(drill.answer ?? [])].join("\n");
-  return taught.grammarIds.includes(drill.grammarId) && textAllowed(blob, taught);
+  return drillUnlocked(drill, state);
 }
 
 function promptReady(prompt: WritingPrompt, state: ReturnType<typeof useStore>["state"]): boolean {
-  const taught = taughtSet(state);
-  const chips = prompt.task === "53" ? toolkit.graph : prompt.task === "54" ? toolkit.essay : toolkit.sentence;
-  const blob = [prompt.stem ?? "", prompt.model, ...(prompt.bullets ?? []), ...prompt.patterns, ...chips].join("\n");
-  return textAllowed(blob, taught);
+  return promptUnlocked(prompt, state);
 }
 
 export function WriteHome() {

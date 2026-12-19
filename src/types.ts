@@ -42,6 +42,7 @@ export interface GrammarItem {
 export interface GlossParagraph {
   ko: string;
   glosses: Record<string, string>;
+  en?: string;
 }
 
 export type QuestionType =

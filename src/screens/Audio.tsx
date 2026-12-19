@@ -141,6 +141,9 @@ export function AudioPlayer({ id }: { id: string }) {
           <a href={`#/quiz/audio/${id}`} className="mt-3 block rounded-2xl bg-brand py-3 text-center font-bold text-on-brand">
             Pop quiz
           </a>
+          <a href={`#/speak?lesson=${id}`} className="mt-2 block rounded-2xl border border-line bg-paper-2 py-3 text-center font-bold text-pine">
+            Say these lines
+          </a>
           <Button className="mt-2" variant="quiet" onClick={() => { setCursor(0); cursorRef.current = 0; }}>
             Play again
           </Button>

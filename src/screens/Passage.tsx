@@ -240,6 +240,7 @@ export function ListeningView({ id }: { id: string }) {
   const [played, setPlayed] = useState(false);
   const [heard, setHeard] = useState<boolean | null>(null);
   const [done, setDone] = useState(false);
+  const [showScript, setShowScript] = useState(false);
   if (!set) return <p>That listening set is missing.</p>;
   const taught = taughtSet(state);
   const clip = set.clips[clipIndex];
@@ -285,14 +286,18 @@ export function ListeningView({ id }: { id: string }) {
           >
             {played && state.settings.examMode ? "Played once" : "Play"}
           </Button>
-          {(!state.settings.examMode || played) &&
-            clip.lines.map((line, index) => (
-              <p key={index} className="mt-3">
-                <span className="text-xs font-bold text-muted">{line.speaker}</span>
-                <span className="ko mt-1 block text-lg">{line.ko}</span>
-                {!state.settings.examMode ? <span className="text-sm text-muted">{line.en}</span> : null}
-              </p>
-            ))}
+          {showScript || (question != null && chosen[question.id] != null)
+            ? clip.lines.map((line, index) => (
+                <p key={index} className="mt-3">
+                  <span className="text-xs font-bold text-muted">{line.speaker}</span>
+                  <span className="ko mt-1 block text-lg">{line.ko}</span>
+                  <span className="text-sm text-muted">{line.en}</span>
+                </p>
+              ))
+            : null}
+          <button type="button" className="mt-3 text-sm font-bold text-pine" onClick={() => setShowScript((value) => !value)}>
+            {showScript ? "Hide script" : "Show script"}
+          </button>
           {question ? (
             <div className="mt-4">
               <QuestionBlock

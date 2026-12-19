@@ -10,6 +10,8 @@ import {
 } from "../content";
 import type { DayPlan, DayTask, Level, PhasePlan, PhaseTheme } from "../types";
 import { daysBetween, localISO, parseISODate } from "./dates";
+import type { Persisted } from "./persist";
+import { queueTasks } from "./curriculum";
 
 function pick<T>(items: T[], index: number): T {
   const item = items[index % items.length];
@@ -216,7 +218,19 @@ function logisticsTasks(dateKey: string): DayTask[] {
     }));
 }
 
-export function buildDay(date: Date): DayPlan {
+export function buildDay(date: Date, state?: Persisted): DayPlan {
+  const plan = buildCalendarDay(date);
+  if (!state || plan.examDay) return plan;
+  return {
+    ...plan,
+    theme: "Catch up, then the next unfinished lesson",
+    detail: "Missed days stay in the queue. Nothing already assigned is skipped.",
+    note: "Hangul is already known. The queue starts with the first unfinished sentence lesson, reading, or listening.",
+    tasks: queueTasks(state, plan.date),
+  };
+}
+
+function buildCalendarDay(date: Date): DayPlan {
   const key = localISO(date);
   if (key === planFile.examDate) {
     return {

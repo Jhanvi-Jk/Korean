@@ -37,8 +37,8 @@ function assertTaught(label: string, blob: string, view: ReturnType<typeof taugh
 }
 
 const fresh = freshState();
-assert.equal(coverageOf(taughtSet(fresh)).stage, "none");
-assert.equal(buildMiniSection(fresh), null);
+assert.equal(coverageOf(taughtSet(fresh)).stage, "hangul");
+assert.equal(buildMiniSection(fresh)?.title, "Hangul check");
 assert.equal(seedsFor("audio", "a01", fresh).length, 0);
 assert.equal(speakItems(fresh).length, 0);
 
@@ -107,7 +107,10 @@ for (const prompt of prompts) {
 for (const exam of sampleExams) assert.equal(examIsTaught(exam, studiedView), false);
 
 const spoken = speakItems(hangul);
-for (const item of spoken) assertTaught("speak", item.ko, hangulView);
-assert.equal(spoken.some((item) => item.ko.includes("집에")), false);
+assert.equal(spoken.length, 0, "Speak does not open on Hangul letters");
+const studiedSpeak = speakItems(studied);
+assert.ok(studiedSpeak.length > 0);
+assert.equal(studiedSpeak.some((item) => item.source === "hangul" || item.ko.includes("ㄱ")), false);
+for (const item of studiedSpeak) assertTaught("speak", item.ko, studiedView);
 
 console.log(`mini mocks ok · ${studiedCoverage.words} words · ${studiedCoverage.patterns} patterns · ${studiedCoverage.sentences} sentences · ${quizzes} quizzes`);

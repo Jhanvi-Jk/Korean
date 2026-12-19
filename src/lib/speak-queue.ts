@@ -27,8 +27,18 @@ function romFor(ko: string): string {
   return "";
 }
 
-export function speakItems(state: Persisted, quizLines: string[] = []): SpeakItem[] {
+export function speakItems(state: Persisted, quizLines: string[] = [], lessonLines: string[] = []): SpeakItem[] {
   const taught = taughtSet(state);
+  if (lessonLines.length) {
+    return lessonLines.filter((ko) => line(ko) && textAllowed(ko, taught)).slice(0, 6).map((ko, index) => ({
+      id: `lesson-${index}-${ko}`,
+      ko,
+      rom: romFor(ko),
+      en: "From the lesson you just finished.",
+      source: "audio" as const,
+      studied: true,
+    }));
+  }
   if (quizLines.length) {
     const fromQuiz = quizLines.filter((ko) => line(ko) && textAllowed(ko, taught)).slice(0, 3).map((ko, index) => ({
       id: `quiz-${index}-${ko}`,
@@ -50,7 +60,8 @@ export function speakItems(state: Persisted, quizLines: string[] = []): SpeakIte
     items.push(item);
   };
 
-  for (const phrase of taught.phrases) {
+  const spoken = taught.phrases.filter((phrase) => phrase.source !== "hangul");
+  for (const phrase of spoken) {
     push({
       id: `p-${phrase.ref}-${phrase.ko}`,
       ko: phrase.ko,

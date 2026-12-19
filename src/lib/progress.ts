@@ -12,11 +12,11 @@ export function taskComplete(task: DayTask, state: Persisted, day: string): bool
   if (task.auto === "manual") return false;
   if (task.auto === "vocab") return acts.filter((activity) => activity.kind === "vocab").length >= task.quota;
   if (task.auto === "grammar") return acts.filter((activity) => activity.kind === "grammar").length >= task.quota;
-  if (task.auto === "reading") return acts.some((activity) => activity.kind === "reading" && activity.ref === task.ref);
-  if (task.auto === "listening") return acts.some((activity) => activity.kind === "listening" && activity.ref === task.ref);
-  if (task.auto === "audio") return acts.some((activity) => activity.kind === "audio" && activity.ref === task.ref);
-  if (task.auto === "writing") return acts.some((activity) => activity.kind === "writing" && activity.ref === task.ref);
-  if (task.auto === "mock") return acts.some((activity) => activity.kind === "mock" && activity.ref === task.ref);
+  if (task.auto === "reading") return state.activities.some((activity) => activity.kind === "reading" && activity.ref === task.ref);
+  if (task.auto === "listening") return state.activities.some((activity) => activity.kind === "listening" && activity.ref === task.ref);
+  if (task.auto === "audio") return state.activities.some((activity) => activity.kind === "audio" && activity.ref === task.ref);
+  if (task.auto === "writing") return state.activities.some((activity) => activity.kind === "writing" && activity.ref === task.ref);
+  if (task.auto === "mock") return state.activities.some((activity) => activity.kind === "mock" && (activity.ref === task.ref || activity.ref === "mini"));
   if (task.auto === "review") {
     return acts.filter((activity) => activity.kind === "vocab" || activity.kind === "grammar").length >= task.quota;
   }
@@ -25,7 +25,7 @@ export function taskComplete(task: DayTask, state: Persisted, day: string): bool
 }
 
 export function dayDone(state: Persisted, day: string): boolean {
-  const plan = buildDay(parseISODate(day));
+  const plan = buildDay(parseISODate(day), state);
   return plan.tasks.length > 0 && plan.tasks.every((task) => taskComplete(task, state, day));
 }
 

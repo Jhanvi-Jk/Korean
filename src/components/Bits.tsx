@@ -113,7 +113,7 @@ export function QuestionBlock({
 
 export function StickyBar({ children }: { children: ReactNode }) {
   return (
-    <div className="fixed inset-x-0 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-30 border-t border-line bg-paper/95 backdrop-blur md:bottom-0 md:left-60">
+    <div className="fixed inset-x-0 bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-30 border-t border-line bg-paper/95 backdrop-blur md:bottom-0 md:left-60">
       <div className="mx-auto w-full max-w-3xl px-4 py-3 md:px-8">{children}</div>
     </div>
   );

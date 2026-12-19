@@ -24,7 +24,7 @@ export function Dashboard() {
       <PageIntro
         kicker="진도"
         title="Where today should be"
-        body="The plan's finished days, through yesterday, are the expected line. Today is still open. This is a study signal, not an official TOPIK score."
+        body="Progress follows the lessons you have actually finished and the queue still waiting, including anything missed. This is a study signal, not an official TOPIK score."
       />
       <section className={`rounded-3xl p-4 ${tone[pace.overall]}`}>
         <p className="text-xs font-bold tracking-wide uppercase">Overall</p>

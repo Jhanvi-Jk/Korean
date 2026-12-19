@@ -52,7 +52,7 @@ function fullPaper(key: string, id: string, extra: boolean): MockSlot {
     detail: extra
       ? "From June, a second Sunday-style mock sits on Wednesday at 9:00. It stays a mini until a full TOPIK I is unlocked."
       : "Sunday 9:00, like the real test. Until 40 words, 8 patterns, and 24 sentences, this is a mini mock from lessons you have finished.",
-    href: early ? "#/exam/sample-topik-i" : "#/exam/sample-topik-ii",
+    href: "#/mock/mini",
     matchRef: early ? "sample-topik-i" : "sample-topik-ii",
   };
 }
@@ -81,7 +81,7 @@ function sectionPaper(key: string, index: number): MockSlot {
     start: "16:00",
     title: "Thursday mock",
     detail: "Thursday at 16:00. One short section from what you have studied. The skill label rotates each week.",
-    href: `#/mock/${matchRef}`,
+    href: "#/mock/mini",
     matchRef,
   };
 }

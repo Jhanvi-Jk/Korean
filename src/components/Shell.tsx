@@ -155,10 +155,10 @@ export function Shell({ children }: { children: ReactNode }) {
             {due > 0 ? <span className="rounded-full bg-sky-soft px-2 py-1 text-sky">{due} due</span> : null}
           </div>
         </header>
-        <main className="mx-auto w-full max-w-3xl px-4 pt-4 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:px-8 md:pb-16">
+        <main className="mx-auto w-full max-w-3xl px-4 pt-4 pb-[calc(7rem+env(safe-area-inset-bottom))] md:px-8 md:pb-16">
           {children}
         </main>
-        <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-paper-2 pb-[env(safe-area-inset-bottom)] md:hidden">
+        <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-line bg-paper-2 pb-[env(safe-area-inset-bottom)] md:hidden">
           {tabs.map((tab) => {
             const on = tab.match(path);
             return (

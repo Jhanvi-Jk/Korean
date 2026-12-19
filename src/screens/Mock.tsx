@@ -7,6 +7,7 @@ import type { MockSection, Question } from "../types";
 import { localISO, uid } from "../lib/dates";
 import { loadVoices, pickVoices, speakText, waitMs } from "../lib/speech";
 import { useStore } from "../lib/store";
+import { catchUpSlots } from "../components/MockAgenda";
 import { countCells } from "../lib/text";
 import { ChartFigure, QuestionBlock, StickyBar } from "../components/Bits";
 import { MockAgenda } from "../components/MockAgenda";
@@ -160,7 +161,7 @@ function ChoiceMock({ mock }: { mock: MockSection }) {
             at: new Date().toISOString(),
             day: localISO(),
             kind: "mock",
-            ref: mock.id,
+            ref: catchUpSlots(prev, localISO())[0]?.id ?? mock.id,
             score,
             detail: mock.skill,
             correct: score >= 0.6,

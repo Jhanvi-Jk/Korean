@@ -16,6 +16,7 @@ import { PlanScreen } from "./screens/Plan";
 import { QuizScreen } from "./screens/Quiz";
 import { SpeakPractice } from "./screens/Speak";
 import { MistakeRun, ReviewHome } from "./screens/Review";
+import { SessionScreen } from "./screens/Session";
 import { Today } from "./screens/Today";
 import { WriteEditor, WriteHome } from "./screens/Write";
 
@@ -23,6 +24,7 @@ function Routes() {
   const { parts } = useRoute();
   const [head, tail] = parts;
   if (!head) return <Today />;
+  if (head === "session") return <SessionScreen />;
   if (head === "learn") return <LearnHome />;
   if (head === "vocab") return <VocabList />;
   if (head === "grammar" && tail) return <GrammarDetail id={tail} />;

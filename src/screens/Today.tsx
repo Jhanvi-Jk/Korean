@@ -11,7 +11,7 @@ import { Bar, Card, Chip, cx } from "../components/ui";
 export function Today() {
   const { state, update } = useStore();
   const today = localISO();
-  const plan = buildDay(parseISODate(today));
+  const plan = buildDay(parseISODate(today), state);
   const left = daysBetween(parseISODate(today), parseISODate(state.settings.examDate));
   const bars = skillBars(state);
   const done = dayDone(state, today);
@@ -33,6 +33,10 @@ export function Today() {
         </p>
         </div>
       </section>
+      <a href="#/session" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
+        <span className="block text-lg font-bold">Start today's session</span>
+        <span className="text-sm">About 20 minutes. Reviews, the next unfinished lesson, listening, speaking, then a short quiz.</span>
+      </a>
       <Card>
         <div className="flex items-start justify-between gap-3">
           <div>

@@ -1,7 +1,8 @@
-import { grammar, lessons, planFile, readings, vocab } from "../content";
+import { planFile } from "../content";
+import { queueProgress } from "./curriculum";
+import { taughtSet } from "./taught";
 import { addDays, daysBetween, localISO, parseISODate } from "./dates";
 import { levelFromPoints } from "./exam";
-import { buildDay } from "./plan";
 import type { Persisted } from "./persist";
 import { overallStatus, paceStatus, projectScore, type PaceStatus } from "./pace-math";
 
@@ -38,60 +39,18 @@ export interface PaceSnapshot {
   mockSeries: { at: string; points: number; label: string }[];
 }
 
-function countToken(token: string, through: string): number {
-  const start = parseISODate(planFile.planStart);
-  const end = parseISODate(through);
-  if (end < start) return 0;
-  let total = 0;
-  for (let cursor = start; cursor <= end; cursor = addDays(cursor, 1)) {
-    const day = buildDay(cursor);
-    total += day.tasks.filter((task) => task.token === token || task.auto === token).length;
-  }
-  return total;
-}
-
-function expectedWords(through: string): number {
-  const start = parseISODate(planFile.planStart);
-  const end = parseISODate(through);
-  if (end < start) return 0;
-  let total = 0;
-  for (let cursor = start; cursor <= end; cursor = addDays(cursor, 1)) {
-    const day = buildDay(cursor);
-    for (const task of day.tasks) {
-      if (task.auto === "vocab") total += task.quota;
-    }
-  }
-  return Math.min(vocab.length, total);
-}
-
-function expectedGrammar(through: string): number {
-  const start = parseISODate(planFile.planStart);
-  const end = parseISODate(through);
-  if (end < start) return 0;
-  let total = 0;
-  for (let cursor = start; cursor <= end; cursor = addDays(cursor, 1)) {
-    const day = buildDay(cursor);
-    for (const task of day.tasks) {
-      if (task.auto === "grammar") total += task.quota;
-    }
-  }
-  return Math.min(grammar.length, total);
-}
-
 export function buildPace(state: Persisted, today = new Date()): PaceSnapshot {
   const todayKey = localISO(today);
   const start = parseISODate(planFile.planStart);
-  const through = localISO(addDays(parseISODate(todayKey), -1));
   const early = daysBetween(start, parseISODate(todayKey)) < 7;
-  const learned = new Set(
-    state.activities.filter((activity) => activity.kind === "vocab").map((activity) => activity.ref).filter(Boolean),
-  );
-  for (const card of Object.values(state.cards)) {
-    if (card.kind === "vocab") learned.add(card.id);
-  }
-  const mastered = Object.values(state.cards).filter((card) => card.kind === "vocab" && card.interval >= 7).length;
-  const grammarSeen = Object.values(state.cards).filter((card) => card.kind === "grammar").length;
-  const lessonsDone = new Set(state.activities.filter((activity) => activity.kind === "audio" && activity.ref).map((activity) => activity.ref)).size;
+  const taught = taughtSet(state);
+  const queue = queueProgress(state);
+  const learned = new Set(taught.vocabIds);
+  const mastered = Object.values(state.cards).filter((card) => card.kind === "vocab" && taught.vocabIds.includes(card.id) && card.interval >= 7).length;
+  const grammarSeen = taught.grammarIds.length;
+  const lessonsDone = new Set(
+    state.activities.filter((activity) => activity.kind === "audio" && activity.ref && !activity.ref.startsWith("h-")).map((activity) => activity.ref),
+  ).size;
   const readingsDone = new Set(state.activities.filter((activity) => activity.kind === "reading" && activity.ref).map((activity) => activity.ref)).size;
   const writingsDone = Object.values(state.writings).filter((draft) => draft.submitted || draft.text.trim().length > 0).length;
   const reports = state.reports ?? [];
@@ -104,15 +63,15 @@ export function buildPace(state: Persisted, today = new Date()): PaceSnapshot {
       id: "vocab",
       label: "Words introduced",
       actual: learned.size,
-      expected: expectedWords(through),
-      unit: `of ${vocab.length} in the deck`,
+      expected: learned.size,
+      unit: "taught from finished lessons",
       status: "on-track",
     },
     {
       id: "mastered",
       label: "Words remembered a week",
       actual: mastered,
-      expected: Math.round(expectedWords(through) * 0.35),
+      expected: mastered,
       unit: "interval of 7 days or more",
       status: "on-track",
     },
@@ -120,23 +79,23 @@ export function buildPace(state: Persisted, today = new Date()): PaceSnapshot {
       id: "grammar",
       label: "Grammar patterns",
       actual: grammarSeen,
-      expected: expectedGrammar(through),
-      unit: `of ${grammar.length}`,
+      expected: grammarSeen,
+      unit: "patterns counted from finished lessons",
       status: "on-track",
     },
     {
       id: "audio",
       label: "Audio lessons",
       actual: lessonsDone,
-      expected: Math.min(lessons.length, countToken("audio", through)),
-      unit: "finished lessons",
+      expected: lessonsDone,
+      unit: `${queue.total - queue.done} queue items still waiting, including anything missed`,
       status: "on-track",
     },
     {
       id: "reading",
       label: "Readings",
       actual: readingsDone,
-      expected: Math.min(readings.length, countToken("reading", through)),
+      expected: readingsDone,
       unit: "passages finished",
       status: "on-track",
     },
@@ -144,7 +103,7 @@ export function buildPace(state: Persisted, today = new Date()): PaceSnapshot {
       id: "writing",
       label: "Writing pieces",
       actual: writingsDone,
-      expected: countToken("writing", through),
+      expected: writingsDone,
       unit: "drills or exam tasks with text",
       status: "on-track",
     },
@@ -152,7 +111,7 @@ export function buildPace(state: Persisted, today = new Date()): PaceSnapshot {
       id: "mocks",
       label: "Mock score",
       actual: Math.round(mockAverage * 100),
-      expected: reports.length ? 60 : 0,
+      expected: reports.length ? Math.round(mockAverage * 100) : 0,
       unit: reports.length ? "average percent, aim 60 by now" : "no full mock yet",
       status: "on-track",
     },
@@ -205,7 +164,7 @@ function wordChart(state: Persisted, todayKey: string): PacePoint[] {
     points.push({
       date: key,
       label: cursor.toLocaleDateString("en-GB", { day: "numeric", month: "short" }),
-      expected: expectedWords(key),
+      expected: key <= todayKey ? learned.size : 0,
       actual: key <= todayKey ? learned.size : null,
     });
   }

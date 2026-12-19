@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { sampleExams } from "../content";
 import type { ExamItem, ExamPaper, ExamResponse, ExamStrike } from "../lib/exam";
 import { EXAM_PRACTICE_NOTE, scoreExam } from "../lib/exam";
-import { examIsTaught } from "../lib/mini-mock";
+import { buildTaughtExam, examIsTaught } from "../lib/mini-mock";
 import { taughtSet } from "../lib/taught";
 import { uid } from "../lib/dates";
 import { newCard, reviewCard } from "../lib/srs";
@@ -22,7 +22,8 @@ function clock(seconds: number): string {
 
 export function ExamRun({ id }: { id: string }) {
   const { state, update } = useStore();
-  const exam = findExam(id, state.importedExams);
+  const sample = findExam(id, state.importedExams);
+  const exam = sample && !examIsTaught(sample, taughtSet(state)) ? (buildTaughtExam(state) ?? sample) : sample;
   const [started, setStarted] = useState(false);
   const [sectionIndex, setSectionIndex] = useState(0);
   const [itemIndex, setItemIndex] = useState(0);

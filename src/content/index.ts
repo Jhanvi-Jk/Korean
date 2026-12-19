@@ -6,6 +6,7 @@ import listeningsJson from "./listenings.json" with { type: "json" };
 import mocksJson from "./mocks.json" with { type: "json" };
 import planJson from "./plan.json" with { type: "json" };
 import promptsJson from "./prompts.json" with { type: "json" };
+import readingEnJson from "./reading-en.json" with { type: "json" };
 import readingsJson from "./readings.json" with { type: "json" };
 import sampleExamsJson from "./sample-exams.json" with { type: "json" };
 import toolkitJson from "./toolkit.json" with { type: "json" };
@@ -26,7 +27,14 @@ import type {
 export const vocab = vocabJson as VocabItem[];
 export const grammar = grammarJson as GrammarItem[];
 export const lessons = [...(hangulJson as AudioLesson[]), ...(lessonsJson as AudioLesson[])];
-export const readings = readingsJson as ReadingPassage[];
+const readingEn = readingEnJson as Record<string, string[]>;
+export const readings = (readingsJson as ReadingPassage[]).map((passage) => ({
+  ...passage,
+  paragraphs: passage.paragraphs.map((paragraph, index) => ({
+    ...paragraph,
+    en: readingEn[passage.id]?.[index] ?? paragraph.en,
+  })),
+}));
 export const listenings = listeningsJson as ListeningSet[];
 export const drills = drillsJson as Drill[];
 export const prompts = promptsJson as WritingPrompt[];
