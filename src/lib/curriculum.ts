@@ -1,6 +1,8 @@
 import { drills, lessonById, listeningById, lessons, listenings, readingById, readings } from "../content";
 import type { DayTask } from "../types";
 import type { Persisted } from "./persist";
+import { dueCount } from "./queue";
+import { taughtSet } from "./taught";
 import { drillUnlocked } from "./unlock";
 
 export interface QueueItem {
@@ -78,18 +80,31 @@ export function nextQueueItems(state: Persisted, limit = 3): QueueItem[] {
   return curriculumQueue(state).filter((item) => !item.done).slice(0, limit);
 }
 
+export function reviewReady(state: Persisted): boolean {
+  const taught = taughtSet(state);
+  const allow = new Set([...taught.vocabIds, ...taught.grammarIds]);
+  if (allow.size === 0) return false;
+  if (dueCount(state, undefined, allow) > 0) return true;
+  for (const id of allow) {
+    if (!state.cards[id]) return true;
+  }
+  return false;
+}
+
 export function queueTasks(state: Persisted, day: string): DayTask[] {
   const tasks: DayTask[] = [];
-  tasks.push({
-    id: `${day}:review`,
-    token: "review",
-    title: "Review",
-    detail: "Due cards and the mistake log",
-    minutes: 8,
-    href: `#/study/mix?day=${day}`,
-    quota: 1,
-    auto: "review",
-  });
+  if (reviewReady(state)) {
+    tasks.push({
+      id: `${day}:review`,
+      token: "review",
+      title: "Review",
+      detail: "Taught cards that are due, or ready to practice",
+      minutes: 8,
+      href: `#/study/mix?day=${day}`,
+      quota: 1,
+      auto: "review",
+    });
+  }
   for (const item of nextQueueItems(state, 3)) {
     tasks.push({
       id: `${day}:${item.id}`,

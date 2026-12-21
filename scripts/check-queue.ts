@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { lessonById } from "../src/content/index.ts";
 import { catchUpSlots, mockDone } from "../src/components/MockAgenda.tsx";
 import { vocabIdForForm } from "../src/lib/conjugate.ts";
-import { curriculumQueue, nextQueueItems } from "../src/lib/curriculum.ts";
+import { curriculumQueue, nextQueueItems, reviewReady } from "../src/lib/curriculum.ts";
 import { buildRecallSequence } from "../src/lib/lesson.ts";
 import { buildTaughtExam } from "../src/lib/mini-mock.ts";
 import { placedMocks } from "../src/lib/mock-schedule.ts";
@@ -90,6 +90,15 @@ const day = buildDay(new Date("2026-12-20T12:00:00"), freshState());
 assert.equal(day.tasks.some((task) => task.ref?.startsWith("h-")), false);
 assert.equal(day.tasks.some((task) => task.href.includes("/write/") && task.auto === "writing"), false);
 assert.ok(day.tasks.some((task) => task.ref === "a01"));
+assert.equal(reviewReady(freshState()), false);
+assert.equal(day.tasks.some((task) => task.href.includes("/study/")), false, "Today must not open an empty review");
+assert.equal(day.tasks[0]?.ref, "a01");
+const studiedDay = buildDay(new Date("2026-12-20T12:00:00"), finish(["a01"]));
+if (!reviewReady(finish(["a01"]))) {
+  assert.equal(studiedDay.tasks.some((task) => task.href.includes("/study/")), false);
+} else {
+  assert.ok(studiedDay.tasks.some((task) => task.href.includes("/study/")));
+}
 
 const slots = placedMocks({});
 const missed = slots.filter((slot) => slot.when < "2026-12-19");

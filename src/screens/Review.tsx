@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { localISO, uid } from "../lib/dates";
 import { openMistakes } from "../lib/progress";
+import { nextQueueItems, reviewReady } from "../lib/curriculum";
 import { dueCount } from "../lib/queue";
 import { taughtSet, textAllowed } from "../lib/taught";
 import { useStore } from "../lib/store";
@@ -12,6 +13,8 @@ export function ReviewHome() {
   const { state } = useStore();
   const taught = taughtSet(state);
   const due = dueCount(state, undefined, new Set([...taught.vocabIds, ...taught.grammarIds]));
+  const ready = reviewReady(state);
+  const next = nextQueueItems(state, 1)[0];
   const mistakes = openMistakes(state).filter((item) => mistakeAllowed(item, taughtSet(state)));
   return (
     <div>
@@ -21,16 +24,27 @@ export function ReviewHome() {
         body="Cards use SM-2. A miss comes back in about ten minutes. A good recall waits a day, then about six. Missed test questions stay here until you get them right twice."
       />
       <div className="space-y-2">
-        <a href="#/study/mix" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
-          <span className="block text-lg font-bold">Review due cards</span>
-          <span className="text-sm text-on-brand/90">
-            {due === 0
-              ? taught.phrases.length === 0
-                ? "Finish a lesson first. Reviews use only what that lesson taught."
-                : "None due."
-              : `${due} due now`}
-          </span>
-        </a>
+        {ready ? (
+          <a href="#/study/mix" className="block rounded-3xl bg-brand px-4 py-4 text-on-brand">
+            <span className="block text-lg font-bold">Review due cards</span>
+            <span className="text-sm text-on-brand/90">{due === 0 ? "Taught cards are ready to practice." : `${due} due now`}</span>
+          </a>
+        ) : (
+          <div className="rounded-3xl border border-line bg-paper-2 px-4 py-4">
+            <p className="text-lg font-bold">No taught cards to review yet</p>
+            <p className="mt-1 text-sm text-muted">
+              {taught.vocabIds.length + taught.grammarIds.length === 0
+                ? "Finish the next lesson first. Reviews only use words that lesson teaches."
+                : "Those cards are not due. Practice them early, or continue the lesson queue."}
+            </p>
+            <div className="mt-3 flex flex-col gap-2">
+              {taught.vocabIds.length + taught.grammarIds.length > 0 ? (
+                <a href="#/study/mix?early=1" className="font-bold text-pine">Practice taught cards early</a>
+              ) : null}
+              {next ? <a href={next.href} className="font-bold text-pine">Open {next.detail}</a> : null}
+            </div>
+          </div>
+        )}
         <a href="#/mistakes" className="block rounded-3xl border border-line bg-paper-2 px-4 py-4">
           <span className="block text-lg font-bold">Mistake log</span>
           <span className="text-sm text-muted">{mistakes.length === 0 ? "Empty. A wrong answer will land here." : `${mistakes.length} still open`}</span>

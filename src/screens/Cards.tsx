@@ -3,6 +3,7 @@ import { rememberQueue } from "./Quiz";
 import { grammar, grammarById, vocab, vocabById } from "../content";
 import { localISO, parseISODate, uid } from "../lib/dates";
 import { dayContext } from "../lib/plan";
+import { nextQueueItems } from "../lib/curriculum";
 import { sessionIds } from "../lib/queue";
 import { lineForVocab, linesForGrammar, taughtSet, textAllowed } from "../lib/taught";
 import { useRoute } from "../lib/route";
@@ -20,8 +21,12 @@ export function CardSession({ mode }: { mode: Mode }) {
   const dayKey = query.get("day") || localISO();
   const { theme, levels, phase } = dayContext(parseISODate(dayKey));
   const newLimit = mode === "grammar" ? (phase?.grammarQuota ?? 2) : (phase?.vocabQuota ?? 12);
-  const [queue] = useState(() => {
+  const buildQueue = (early: boolean) => {
     const taught = taughtSet(state);
+    if (early) {
+      const ids = mode === "grammar" ? taught.grammarIds : mode === "vocab" ? taught.vocabIds : [...taught.vocabIds, ...taught.grammarIds];
+      return ids.slice(0, 20);
+    }
     if (mode === "grammar") {
       const allowIds = new Set(taught.grammarIds);
       return sessionIds({
@@ -56,7 +61,8 @@ export function CardSession({ mode }: { mode: Mode }) {
       topics: theme?.topics,
       allowIds,
     });
-  });
+  };
+  const [queue, setQueue] = useState(() => buildQueue(query.get("early") === "1"));
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [flipMode, setFlipMode] = useState(() => localStorage.getItem("card-mode") === "flip");
@@ -86,17 +92,35 @@ export function CardSession({ mode }: { mode: Mode }) {
   }
 
   if (!id) {
+    const taught = taughtSet(state);
+    const taughtCount = taught.vocabIds.length + taught.grammarIds.length;
+    const next = nextQueueItems(state, 1)[0];
     return (
       <div>
         <BackButton onClick={() => history.back()} />
         <EmptyState
-          title={taughtSet(state).phrases.length === 0 ? "Finish a lesson first" : "Nothing in this queue"}
+          title={taughtCount === 0 ? "Learn the words first" : "No taught cards are due"}
           body={
-            taughtSet(state).phrases.length === 0
-              ? "Reviews only use words and patterns from lessons, readings, and listenings you have finished."
-              : "Due cards from those lessons are clear. Finish another lesson, or come back when a card is due."
+            taughtCount === 0
+              ? "Reviews wait until a lesson has taught the words. The next unfinished lesson is ready."
+              : "Nothing taught is due right now. You can practice those cards early, or continue the next unfinished lesson."
           }
-          action={<a className="font-bold text-pine" href="#/learn">Back to learn</a>}
+          action={
+            <span className="flex flex-col gap-2">
+              {taughtCount > 0 ? (
+                <button type="button" className="font-bold text-pine" onClick={() => { setQueue(buildQueue(true)); setIndex(0); }}>
+                  Practice taught cards early
+                </button>
+              ) : null}
+              {next ? (
+                <a className="font-bold text-pine" href={next.href}>
+                  Open {next.detail}
+                </a>
+              ) : (
+                <a className="font-bold text-pine" href="#/learn">Back to learn</a>
+              )}
+            </span>
+          }
         />
       </div>
     );
