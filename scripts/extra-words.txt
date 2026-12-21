@@ -1,0 +1,1354 @@
+가게|shop|noun|1|places|
+가방|bag|noun|1|places|
+가수|singer|noun|1|places|
+가을|autumn|noun|1|places|
+가족|family|noun|1|places|
+간장|soy sauce|noun|1|places|
+간호사|nurse|noun|1|places|
+갈색|brown|noun|1|places|
+값|price|noun|1|places|
+강|river|noun|1|places|
+개|dog|noun|1|places|
+거리|street|noun|1|places|
+거울|mirror|noun|1|places|
+거짓말|lie|noun|1|places|
+건물|building|noun|1|places|
+검정|black|noun|1|places|
+계단|stairs|noun|1|places|
+계절|season|noun|1|places|
+고기|meat|noun|1|places|
+고등학교|high school|noun|1|places|
+고양이|cat|noun|1|places|
+고향|hometown|noun|1|places|
+골목|alley|noun|1|places|
+공원|park|noun|1|places|
+공항|airport|noun|1|places|
+과일|fruit|noun|1|places|
+교실|classroom|noun|1|places|
+교통|traffic|noun|1|places|
+구두|dress shoes|noun|1|places|
+구름|cloud|noun|1|places|
+국|soup|noun|1|places|
+국수|noodles|noun|1|places|
+군인|soldier|noun|1|places|
+귀|ear|noun|1|places|
+규칙|rule|noun|1|places|
+귤|tangerine|noun|1|places|
+그릇|bowl|noun|1|places|
+극장|theater|noun|1|places|
+근처|nearby area|noun|1|places|
+글씨|handwriting|noun|1|places|
+금요일|Friday|noun|1|places|
+기차|train|noun|1|places|
+길|road|noun|1|places|
+김밥|gimbap|noun|1|places|
+김치|kimchi|noun|1|places|
+까만색|black color|noun|1|places|
+꽃|flower|noun|1|places|
+꿈|dream|noun|1|places|
+나라|country|noun|1|places|
+나무|tree|noun|1|places|
+나이|age|noun|1|places|
+낚시|fishing|noun|1|places|
+날씨|weather|noun|1|places|
+남동생|younger brother|noun|1|places|
+남자|man|noun|1|places|
+남편|husband|noun|1|places|
+낮|daytime|noun|1|places|
+내과|internal medicine|noun|1|places|
+내일|tomorrow|noun|1|places|
+냉장고|refrigerator|noun|1|places|
+넥타이|necktie|noun|1|places|
+노래|song|noun|1|places|
+노트|notebook|noun|1|places|
+녹색|green|noun|1|places|
+농구|basketball|noun|1|places|
+누나|older sister|noun|1|places|
+눈|eye or snow|noun|1|places|
+뉴스|news|noun|1|places|
+다리|leg or bridge|noun|1|places|
+달|moon|noun|1|places|
+닭|chicken|noun|1|places|
+담배|cigarette|noun|1|places|
+당근|carrot|noun|1|places|
+대사관|embassy|noun|1|places|
+대학|university|noun|1|places|
+대학교|university|noun|1|places|
+대학원|graduate school|noun|1|places|
+댁|home honorific|noun|1|places|
+도서관|library|noun|1|places|
+도시|city|noun|1|places|
+도착|arrival|noun|1|places|
+독일|Germany|noun|1|places|
+돈|money|noun|1|places|
+동네|neighborhood|noun|1|places|
+동물|animal|noun|1|places|
+동생|younger sibling|noun|1|places|
+돼지|pig|noun|1|places|
+두부|tofu|noun|1|places|
+뒤|back|noun|1|places|
+드라마|drama|noun|1|places|
+딸|daughter|noun|1|places|
+딸기|strawberry|noun|1|places|
+땅|ground|noun|1|places|
+떡|rice cake|noun|1|places|
+라디오|radio|noun|1|places|
+라면|ramen|noun|1|places|
+러시아|Russia|noun|1|places|
+로션|lotion|noun|1|places|
+마늘|garlic|noun|1|places|
+마음|heart|noun|1|places|
+마지막|last|noun|1|places|
+만|ten thousand|noun|1|places|
+만화|comic|noun|1|places|
+말|speech or horse|noun|1|places|
+맛|taste|noun|1|places|
+매일|every day|noun|1|places|
+맥주|beer|noun|1|places|
+머리|head or hair|noun|1|places|
+메뉴|menu|noun|1|places|
+며칠|a few days|noun|1|places|
+면도|shaving|noun|1|places|
+명함|business card|noun|1|places|
+모두|everyone|noun|1|places|
+모자|hat|noun|1|places|
+목|neck or throat|noun|1|places|
+목소리|voice|noun|1|places|
+목욕|bath|noun|1|places|
+몸|body|noun|1|places|
+몸살|body ache|noun|1|places|
+못|nail|noun|1|places|
+무릎|knee|noun|1|places|
+무슨|what kind of|noun|1|places|
+무엇|what|noun|1|places|
+문|door|noun|1|places|
+문제|question or problem|noun|1|places|
+문화|culture|noun|1|places|
+물|water|noun|1|places|
+물건|thing|noun|1|places|
+물어보다|to ask|verb|1|verbs|
+미국|America|noun|1|places|
+미안하다|to be sorry|adjective|1|adjectives|
+미술|art|noun|1|places|
+미용실|hair salon|noun|1|places|
+밑|bottom|noun|1|places|
+바꾸다|to change|verb|1|verbs|
+바나나|banana|noun|1|places|
+바다|sea|verb|1|verbs|
+바람|wind|noun|1|places|
+바지|pants|noun|1|places|
+박물관|museum|noun|1|places|
+반|half or class|noun|1|places|
+반지|ring|noun|1|places|
+반찬|side dish|noun|1|places|
+발|foot|noun|1|places|
+밤|night or chestnut|noun|1|places|
+밥|rice or meal|noun|1|places|
+방|room|noun|1|places|
+방법|method|noun|1|places|
+방학|vacation|noun|1|places|
+배|stomach boat pear|noun|1|places|
+배우|actor|noun|1|places|
+배추|napa cabbage|noun|1|places|
+백|hundred|noun|1|places|
+백화점|department store|noun|1|places|
+버스|bus|noun|1|places|
+번|number of times|noun|1|places|
+번호|number|noun|1|places|
+벌써|already|noun|1|places|
+벗다|to take off|verb|1|verbs|
+별로|not particularly|noun|1|places|
+병원|hospital|noun|1|places|
+보고서|report|noun|1|places|
+보리|barley|noun|1|places|
+복숭아|peach|noun|1|places|
+볶음밥|fried rice|noun|1|places|
+볼펜|ballpoint pen|noun|1|places|
+봉투|envelope|noun|1|places|
+부동산|real estate|noun|1|places|
+부부|married couple|noun|1|places|
+부산|Busan|noun|1|places|
+부인|wife|noun|1|places|
+부탁|favor|noun|1|places|
+북쪽|north|noun|1|places|
+분|minute or person|noun|1|places|
+불고기|bulgogi|noun|1|places|
+비누|soap|noun|1|places|
+비빔밥|bibimbap|noun|1|places|
+비행기|airplane|noun|1|places|
+빌리다|to borrow|verb|1|verbs|
+빨간색|red|noun|1|places|
+빨리|quickly|noun|1|places|
+빵|bread|noun|1|places|
+사거리|intersection|noun|1|places|
+사과|apple|noun|1|places|
+사람|person|noun|1|places|
+사무실|office|noun|1|places|
+사전|dictionary|noun|1|places|
+사진|photo|noun|1|places|
+사탕|candy|noun|1|places|
+산|mountain|noun|1|places|
+산책|walk|noun|1|places|
+살다|to live|verb|1|verbs|
+삼|three|noun|1|places|
+상자|box|noun|1|places|
+새|bird or new|noun|1|places|
+새벽|dawn|noun|1|places|
+색|color|noun|1|places|
+샌드위치|sandwich|noun|1|places|
+생각|thought|noun|1|places|
+생선|fish|noun|1|places|
+생일|birthday|noun|1|places|
+샤워|shower|noun|1|places|
+서점|bookstore|noun|1|places|
+서쪽|west|noun|1|places|
+선물|gift|noun|1|places|
+선생님|teacher|noun|1|places|
+설거지|dishwashing|noun|1|places|
+설탕|sugar|noun|1|places|
+성격|personality|noun|1|places|
+성함|name honorific|noun|1|places|
+세계|world|noun|1|places|
+세탁기|washing machine|noun|1|places|
+소개|introduction|noun|1|places|
+소금|salt|noun|1|places|
+소파|sofa|noun|1|places|
+소포|parcel|noun|1|places|
+속|inside|noun|1|places|
+손|hand|noun|1|places|
+손님|guest|noun|1|places|
+수건|towel|noun|1|places|
+수도|capital|noun|1|places|
+수업|class|noun|1|places|
+수영|swimming|noun|1|places|
+수영장|swimming pool|noun|1|places|
+수요일|Wednesday|noun|1|places|
+숙제|homework|noun|1|places|
+술|alcohol|noun|1|places|
+숫자|number|noun|1|places|
+쉬다|to rest|verb|1|verbs|
+슈퍼마켓|supermarket|noun|1|places|
+스키|ski|noun|1|places|
+스케이트|skate|noun|1|places|
+스트레스|stress|noun|1|places|
+슬리퍼|slippers|noun|1|places|
+시계|clock|noun|1|places|
+시골|countryside|noun|1|places|
+시내|downtown|noun|1|places|
+시다|to be sour|verb|1|verbs|
+시작|start|noun|1|places|
+시장|market|noun|1|places|
+시청|city hall|noun|1|places|
+시험|exam|noun|1|places|
+식구|family members|noun|1|places|
+식당|restaurant|noun|1|places|
+식사|meal|noun|1|places|
+식탁|dining table|noun|1|places|
+신발|shoes|noun|1|places|
+신문|newspaper|noun|1|places|
+신분증|ID card|noun|1|places|
+신호등|traffic light|noun|1|places|
+실수|mistake|noun|1|places|
+싫다|to dislike|verb|1|verbs|
+심심하다|to be bored|adjective|1|adjectives|
+싱겁다|to be bland|verb|1|verbs|
+싸다|to be cheap|verb|1|verbs|
+쌀|uncooked rice|noun|1|places|
+쌍둥이|twins|noun|1|places|
+씨|Mr or Ms|noun|1|places|
+아기|baby|noun|1|places|
+아내|wife|noun|1|places|
+아들|son|noun|1|places|
+아래|below|noun|1|places|
+아버지|father|noun|1|places|
+아이|child|noun|1|places|
+아이스크림|ice cream|noun|1|places|
+아저씨|middle-aged man|noun|1|places|
+아주|very|noun|1|places|
+아침|morning or breakfast|noun|1|places|
+아파트|apartment|noun|1|places|
+아프다|to be sick|verb|1|verbs|
+악기|instrument|noun|1|places|
+안|inside|noun|1|places|
+안경|glasses|noun|1|places|
+안녕하다|to be well|adjective|1|adjectives|
+안다|to know|verb|1|verbs|
+앉다|to sit|verb|1|verbs|
+알다|to know|verb|1|verbs|
+앞|front|noun|1|places|
+약|medicine|noun|1|places|
+약속|promise|noun|1|places|
+양말|socks|noun|1|places|
+양복|suit|noun|1|places|
+양파|onion|noun|1|places|
+어깨|shoulder|noun|1|places|
+어느|which|noun|1|places|
+어디|where|noun|1|places|
+어떤|what kind of|noun|1|places|
+어렵다|to be difficult|verb|1|verbs|
+어른|adult|noun|1|places|
+어린이|child|noun|1|places|
+어머니|mother|noun|1|places|
+어제|yesterday|noun|1|places|
+언니|older sister|noun|1|places|
+얼굴|face|noun|1|places|
+얼마|how much|noun|1|places|
+엄마|mom|noun|1|places|
+없다|to not exist|verb|1|verbs|
+에어컨|air conditioner|noun|1|places|
+엘리베이터|elevator|noun|1|places|
+여권|passport|noun|1|places|
+여기|here|noun|1|places|
+여동생|younger sister|noun|1|places|
+여러|several|noun|1|places|
+여름|summer|noun|1|places|
+여자|woman|noun|1|places|
+여행|travel|noun|1|places|
+역|station|noun|1|places|
+연락|contact|noun|1|places|
+연필|pencil|noun|1|places|
+연습|practice|noun|1|places|
+연휴|holiday|noun|1|places|
+열쇠|key|noun|1|places|
+영국|England|noun|1|places|
+영|zero|noun|1|places|
+영어|English|noun|1|places|
+영화|movie|noun|1|places|
+옆|side|noun|1|places|
+예|yes|noun|1|places|
+예쁘다|to be pretty|verb|1|verbs|
+오늘|today|noun|1|places|
+오다|to come|verb|1|verbs|
+오래|for a long time|noun|1|places|
+오렌지|orange|noun|1|places|
+오른쪽|right side|noun|1|places|
+오빠|older brother|noun|1|places|
+오전|morning|noun|1|places|
+오후|afternoon|noun|1|places|
+올해|this year|noun|1|places|
+옷|clothes|noun|1|places|
+왜|why|noun|1|places|
+왜냐하면|because|noun|1|places|
+외국|foreign country|noun|1|places|
+외국어|foreign language|noun|1|places|
+외할머니|maternal grandmother|noun|1|places|
+왼쪽|left side|noun|1|places|
+요리|cooking|noun|1|places|
+요일|day of the week|noun|1|places|
+요즘|these days|noun|1|places|
+우리|we|noun|1|places|
+우산|umbrella|noun|1|places|
+우유|milk|noun|1|places|
+우체국|post office|noun|1|places|
+운동|exercise|noun|1|places|
+운동장|playground|noun|1|places|
+운동화|sneakers|noun|1|places|
+울다|to cry|verb|1|verbs|
+웃다|to laugh|verb|1|verbs|
+원|won|noun|1|places|
+월요일|Monday|noun|1|places|
+위|above|noun|1|places|
+위험하다|to be dangerous|adjective|1|adjectives|
+유명하다|to be famous|adjective|1|adjectives|
+유럽|Europe|noun|1|places|
+유리|glass|noun|1|places|
+유치원|kindergarten|noun|1|places|
+은행|bank|noun|1|places|
+음식|food|noun|1|places|
+음악|music|noun|1|places|
+의사|doctor|noun|1|places|
+의자|chair|noun|1|places|
+이|two or tooth|noun|1|places|
+이것|this thing|noun|1|places|
+이다|to be|verb|1|verbs|
+이따가|later|noun|1|places|
+이름|name|noun|1|places|
+이메일|email|noun|1|places|
+이번|this time|noun|1|places|
+이분|this person|noun|1|places|
+이야기|story|noun|1|places|
+이월|February|noun|1|places|
+이제|now|noun|1|places|
+이틀|two days|noun|1|places|
+인분|portion|noun|1|places|
+인사|greeting|noun|1|places|
+인천|Incheon|noun|1|places|
+인터넷|internet|noun|1|places|
+일|work or day|noun|1|places|
+일곱|seven|noun|1|places|
+일본|Japan|noun|1|places|
+일요일|Sunday|noun|1|places|
+일찍|early|noun|1|places|
+읽다|to read|verb|1|verbs|
+입|mouth|noun|1|places|
+입다|to wear|verb|1|verbs|
+있다|to exist|verb|1|verbs|
+잊다|to forget|verb|1|verbs|
+자다|to sleep|verb|1|verbs|
+자동차|car|noun|1|places|
+자르다|to cut|verb|1|verbs|
+자리|seat|noun|1|places|
+자전거|bicycle|noun|1|places|
+자주|often|noun|1|places|
+작년|last year|noun|1|places|
+작다|to be small|verb|1|verbs|
+잔|cup counter|noun|1|places|
+잘|well|noun|1|places|
+잠|sleep|noun|1|places|
+잠깐|a moment|noun|1|places|
+잡지|magazine|noun|1|places|
+장갑|gloves|noun|1|places|
+장미|rose|noun|1|places|
+장소|place|noun|1|places|
+재미|fun|noun|1|places|
+저|I humble|noun|1|places|
+저기|over there|noun|1|places|
+저녁|evening or dinner|noun|1|places|
+적다|to be few|verb|1|verbs|
+전|before|noun|1|places|
+전화|phone|noun|1|places|
+점심|lunch|noun|1|places|
+젓가락|chopsticks|noun|1|places|
+정류장|bus stop|noun|1|places|
+정말|really|noun|1|places|
+제|my|noun|1|places|
+제일|most|noun|1|places|
+조금|a little|noun|1|places|
+조용하다|to be quiet|adjective|1|adjectives|
+졸업|graduation|noun|1|places|
+좀|a little|noun|1|places|
+종이|paper|noun|1|places|
+좋다|to be good|verb|1|verbs|
+죄송하다|to be sorry|adjective|1|adjectives|
+주다|to give|verb|1|verbs|
+주말|weekend|noun|1|places|
+주머니|pocket|noun|1|places|
+주소|address|noun|1|places|
+주차|parking|noun|1|places|
+주황색|orange color|noun|1|places|
+죽|porridge|noun|1|places|
+준비|preparation|noun|1|places|
+줄|line or rope|noun|1|places|
+중국|China|noun|1|places|
+즐겁다|to be pleasant|verb|1|verbs|
+지금|now|noun|1|places|
+지난|last|noun|1|places|
+지도|map|noun|1|places|
+지방|region|noun|1|places|
+지우개|eraser|noun|1|places|
+지하|underground|noun|1|places|
+지하철|subway|noun|1|places|
+직업|job|noun|1|places|
+질문|question|noun|1|places|
+집|house|noun|1|places|
+짜다|to be salty|verb|1|verbs|
+짧다|to be short|verb|1|verbs|
+찌개|stew|noun|1|places|
+찍다|to take a photo|verb|1|verbs|
+차|car or tea|noun|1|places|
+차다|to be cold|verb|1|verbs|
+착하다|to be kind|adjective|1|adjectives|
+참|really|noun|1|places|
+창문|window|noun|1|places|
+찾다|to look for|verb|1|verbs|
+책|book|noun|1|places|
+책상|desk|noun|1|places|
+처음|first time|noun|1|places|
+천|thousand|noun|1|places|
+천천히|slowly|noun|1|places|
+첫째|first|noun|1|places|
+청소|cleaning|noun|1|places|
+초등학교|elementary school|noun|1|places|
+초콜릿|chocolate|noun|1|places|
+축구|soccer|noun|1|places|
+출발|departure|noun|1|places|
+춤|dance|noun|1|places|
+춥다|to be cold|verb|1|verbs|
+취미|hobby|noun|1|places|
+층|floor|noun|1|places|
+치과|dental clinic|noun|1|places|
+치마|skirt|noun|1|places|
+친구|friend|noun|1|places|
+친절하다|to be kind|adjective|1|adjectives|
+칠|seven|noun|1|places|
+칠판|blackboard|noun|1|places|
+침대|bed|noun|1|places|
+칫솔|toothbrush|noun|1|places|
+카드|card|noun|1|places|
+카메라|camera|noun|1|places|
+칼|knife|noun|1|places|
+커피|coffee|noun|1|places|
+컴퓨터|computer|noun|1|places|
+켜다|to turn on|verb|1|verbs|
+코|nose|noun|1|places|
+코트|coat|noun|1|places|
+콜라|cola|noun|1|places|
+크기|size|noun|1|places|
+키|height|noun|1|places|
+타다|to ride|verb|1|verbs|
+탁구|table tennis|noun|1|places|
+태권도|taekwondo|noun|1|places|
+택시|taxi|noun|1|places|
+테니스|tennis|noun|1|places|
+텔레비전|television|noun|1|places|
+토끼|rabbit|noun|1|places|
+토요일|Saturday|noun|1|places|
+통화|phone call|noun|1|places|
+퇴근|leaving work|noun|1|places|
+파란색|blue|noun|1|places|
+팔|arm|noun|1|places|
+팔다|to sell|verb|1|verbs|
+편지|letter|noun|1|places|
+편하다|to be comfortable|adjective|1|adjectives|
+포도|grape|noun|1|places|
+표|ticket|noun|1|places|
+풀|grass or glue|noun|1|places|
+프랑스|France|noun|1|places|
+피곤하다|to be tired|adjective|1|adjectives|
+피우다|to smoke|verb|1|verbs|
+필요하다|to be necessary|adjective|1|adjectives|
+하나|one|noun|1|places|
+하늘|sky|noun|1|places|
+하다|to do|adjective|1|adjectives|
+하루|one day|noun|1|places|
+학교|school|noun|1|places|
+학년|school year|noun|1|places|
+학생|student|noun|1|places|
+한|one|noun|1|places|
+한국|Korea|noun|1|places|
+한글|Hangul|noun|1|places|
+할머니|grandmother|noun|1|places|
+할아버지|grandfather|noun|1|places|
+항상|always|noun|1|places|
+해|sun or year|noun|1|places|
+핸드폰|cell phone|noun|1|places|
+햄버거|hamburger|noun|1|places|
+허리|waist|noun|1|places|
+형|older brother|noun|1|places|
+호주|Australia|noun|1|places|
+호텔|hotel|noun|1|places|
+혼자|alone|noun|1|places|
+화|anger|noun|1|places|
+화요일|Tuesday|noun|1|places|
+화장실|restroom|noun|1|places|
+환자|patient|noun|1|places|
+회사|company|noun|1|places|
+회의|meeting|noun|1|places|
+횡단보도|crosswalk|noun|1|places|
+후|after|noun|1|places|
+휴지|tissue|noun|1|places|
+흐리다|to be cloudy|verb|1|verbs|
+흰색|white|noun|1|places|
+힘|strength|noun|1|places|
+가격|price|noun|2|daily|
+가구|furniture|noun|2|daily|
+가까이|nearby|noun|2|daily|
+가난하다|to be poor|adjective|2|adjectives|
+가능성|possibility|noun|2|daily|
+가득|full|noun|2|daily|
+가라앉다|to sink|verb|2|verbs|
+가루|powder|noun|2|daily|
+가로등|streetlight|noun|2|daily|
+가뭄|drought|noun|2|daily|
+가사|housework or lyrics|noun|2|daily|
+가슴|chest|noun|2|daily|
+가운데|middle|noun|2|daily|
+가입|joining|noun|2|daily|
+가장|most|noun|2|daily|
+가정|home or assumption|noun|2|daily|
+가죽|leather|noun|2|daily|
+가지|kind or branch|noun|2|daily|
+각|each|noun|2|daily|
+각자|each person|noun|2|daily|
+간식|snack|noun|2|daily|
+갈비|ribs|noun|2|daily|
+갈등|conflict|noun|2|daily|
+감각|sense|noun|2|daily|
+감기|cold|noun|2|daily|
+감독|director|noun|2|daily|
+감사|thanks|noun|2|daily|
+감정|emotion|noun|2|daily|
+갑자기|suddenly|noun|2|daily|
+강당|auditorium|noun|2|daily|
+강아지|puppy|noun|2|daily|
+강의|lecture|noun|2|daily|
+갖다|to have|verb|2|verbs|
+같다|to be the same|verb|2|verbs|
+갚다|to repay|verb|2|verbs|
+개나리|forsythia|noun|2|daily|
+개인|individual|noun|2|daily|
+거절|refusal|noun|2|daily|
+걱정|worry|noun|2|daily|
+건강|health|noun|2|daily|
+건너다|to cross|verb|2|verbs|
+건너편|opposite side|noun|2|daily|
+건조하다|to be dry|adjective|2|adjectives|
+건축|architecture|noun|2|daily|
+걸다|to hang|verb|2|verbs|
+걸레|mop|noun|2|daily|
+검다|to be black|verb|2|verbs|
+검사|inspection|noun|2|daily|
+겁|fear|noun|2|daily|
+게시판|bulletin board|noun|2|daily|
+게임|game|noun|2|daily|
+겨울|winter|noun|2|daily|
+결과|result|noun|2|daily|
+결국|finally|noun|2|daily|
+결석|absence|noun|2|daily|
+결정|decision|noun|2|daily|
+결혼|marriage|noun|2|daily|
+경기|game or economy|noun|2|daily|
+경고|warning|noun|2|daily|
+경복궁|Gyeongbokgung|noun|2|daily|
+경우|case|noun|2|daily|
+경쟁|competition|noun|2|daily|
+경제|economy|noun|2|daily|
+경험|experience|noun|2|daily|
+계산|calculation|noun|2|daily|
+계속|continuously|noun|2|daily|
+계획|plan|noun|2|daily|
+고객|customer|noun|2|daily|
+고구마|sweet potato|noun|2|daily|
+고르다|to choose|verb|2|verbs|
+고맙다|to be thankful|verb|2|verbs|
+고민|worry|noun|2|daily|
+고생|hardship|noun|2|daily|
+고장|breakdown|noun|2|daily|
+고추|chili pepper|noun|2|daily|
+고통|pain|noun|2|daily|
+곧|soon|noun|2|daily|
+곧장|straight|noun|2|daily|
+골프|golf|noun|2|daily|
+곱다|to be pretty|verb|2|verbs|
+곳|place|noun|2|daily|
+공간|space|noun|2|daily|
+공기|air|noun|2|daily|
+공무원|civil servant|noun|2|daily|
+공부|study|noun|2|daily|
+공사|construction|noun|2|daily|
+공연|performance|noun|2|daily|
+공장|factory|noun|2|daily|
+공책|notebook|noun|2|daily|
+공통|common|noun|2|daily|
+과거|past|noun|2|daily|
+과목|subject|noun|2|daily|
+과자|snack|noun|2|daily|
+과학|science|noun|2|daily|
+관계|relationship|noun|2|daily|
+관광|sightseeing|noun|2|daily|
+관심|interest|noun|2|daily|
+관하다|to concern|adjective|2|adjectives|
+광고|advertisement|noun|2|daily|
+괜찮다|to be okay|verb|2|verbs|
+교과서|textbook|noun|2|daily|
+교수|professor|noun|2|daily|
+교육|education|noun|2|daily|
+교환|exchange|noun|2|daily|
+교회|church|noun|2|daily|
+구멍|hole|noun|2|daily|
+구하다|to seek|adjective|2|adjectives|
+국내|domestic|noun|2|daily|
+국물|broth|noun|2|daily|
+국적|nationality|noun|2|daily|
+국회|national assembly|noun|2|daily|
+굽다|to bake|verb|2|verbs|
+궁금하다|to be curious|adjective|2|adjectives|
+권|volume counter|noun|2|daily|
+귀엽다|to be cute|verb|2|verbs|
+그날|that day|noun|2|daily|
+그냥|just|noun|2|daily|
+그동안|meanwhile|noun|2|daily|
+그때|then|noun|2|daily|
+그래|yes|noun|2|daily|
+그래서|so|noun|2|daily|
+그러나|but|noun|2|daily|
+그러면|then|noun|2|daily|
+그러므로|therefore|noun|2|daily|
+그런데|by the way|noun|2|daily|
+그럼|then|noun|2|daily|
+그렇게|like that|noun|2|daily|
+그렇다|to be so|verb|2|verbs|
+그룹|group|noun|2|daily|
+그리고|and|noun|2|daily|
+그림|picture|noun|2|daily|
+그만|stop|noun|2|daily|
+그분|that person|noun|2|daily|
+그저께|day before yesterday|noun|2|daily|
+글|writing|noun|2|daily|
+글쎄|well|noun|2|daily|
+금방|soon|noun|2|daily|
+급하다|to be urgent|adjective|2|adjectives|
+기계|machine|noun|2|daily|
+기념일|anniversary|noun|2|daily|
+기다리다|to wait|verb|2|verbs|
+기사|article or driver|noun|2|daily|
+기술|technology|noun|2|daily|
+기억|memory|noun|2|daily|
+기자|reporter|noun|2|daily|
+기침|cough|noun|2|daily|
+기타|guitar or others|noun|2|daily|
+긴장|tension|noun|2|daily|
+길다|to be long|verb|2|verbs|
+김|seaweed or steam|noun|2|daily|
+김치찌개|kimchi stew|noun|2|daily|
+깊이|depth|noun|2|daily|
+까닭|reason|noun|2|daily|
+깎다|to cut or discount|verb|2|verbs|
+깨끗하다|to be clean|adjective|2|adjectives|
+깨다|to wake or break|verb|2|verbs|
+꺼내다|to take out|verb|2|verbs|
+껌|gum|noun|2|daily|
+꼭|surely|noun|2|daily|
+꽃집|flower shop|noun|2|daily|
+꾸다|to dream|verb|2|verbs|
+끄다|to turn off|verb|2|verbs|
+끓이다|to boil|verb|2|verbs|
+끝나다|to end|verb|2|verbs|
+끼다|to wear or be caught|verb|2|verbs|
+나누다|to share|verb|2|verbs|
+나머지|remainder|noun|2|daily|
+나빠지다|to worsen|verb|2|verbs|
+나오다|to come out|verb|2|verbs|
+나중에|later|noun|2|daily|
+날|day|noun|2|daily|
+날다|to fly|verb|2|verbs|
+날씬하다|to be slim|adjective|2|adjectives|
+남|others|noun|2|daily|
+남기다|to leave behind|verb|2|verbs|
+남녀|men and women|noun|2|daily|
+남다|to remain|verb|2|verbs|
+남미|South America|noun|2|daily|
+남쪽|south|noun|2|daily|
+낮다|to be low|verb|2|verbs|
+낳다|to give birth|verb|2|verbs|
+내년|next year|noun|2|daily|
+내려가다|to go down|verb|2|verbs|
+내리다|to get off|verb|2|verbs|
+내용|content|noun|2|daily|
+냄새|smell|noun|2|daily|
+너|you|noun|2|daily|
+너무|too|noun|2|daily|
+널다|to hang laundry|verb|2|verbs|
+넓다|to be wide|verb|2|verbs|
+넘다|to exceed|verb|2|verbs|
+넘어지다|to fall|verb|2|verbs|
+넣다|to put in|verb|2|verbs|
+넷|four|noun|2|daily|
+년대|decade|noun|2|daily|
+노란색|yellow|noun|2|daily|
+노력|effort|noun|2|daily|
+노래방|karaoke|noun|2|daily|
+노인|elderly person|noun|2|daily|
+녹차|green tea|noun|2|daily|
+논문|thesis|noun|2|daily|
+놀다|to play|verb|2|verbs|
+놀라다|to be surprised|verb|2|verbs|
+놀이|play|noun|2|daily|
+농담|joke|noun|2|daily|
+농민|farmer|noun|2|daily|
+농업|agriculture|noun|2|daily|
+높다|to be high|verb|2|verbs|
+놓다|to put|verb|2|verbs|
+놓치다|to miss|verb|2|verbs|
+누구|who|noun|2|daily|
+누르다|to press|verb|2|verbs|
+누워서|lying down|noun|2|daily|
+눈병|eye disease|noun|2|daily|
+눈물|tear|noun|2|daily|
+눕다|to lie down|verb|2|verbs|
+뉴욕|New York|noun|2|daily|
+느끼다|to feel|verb|2|verbs|
+늘다|to increase|verb|2|verbs|
+늘|always|noun|2|daily|
+능력|ability|noun|2|daily|
+늦게|late|noun|2|daily|
+가득하다|to be full|adjective|3|adjectives|
+가상|virtual|noun|3|society|
+가요|pop song|noun|3|society|
+가입하다|to join|adjective|3|adjectives|
+각국|each country|noun|3|society|
+간격|interval|noun|3|society|
+간접|indirect|noun|3|society|
+감동|deep emotion|noun|3|society|
+감상|appreciation|noun|3|society|
+감소|decrease|noun|3|society|
+감옥|prison|noun|3|society|
+강물|river water|noun|3|society|
+강요|coercion|noun|3|society|
+강조|emphasis|noun|3|society|
+갖추다|to equip|verb|3|verbs|
+개념|concept|noun|3|society|
+개별|individual|noun|3|society|
+개선|improvement|noun|3|society|
+개인적|personal|noun|3|society|
+거대하다|to be huge|adjective|3|adjectives|
+거절하다|to refuse|adjective|3|adjectives|
+거품|bubble|noun|3|society|
+걱정하다|to worry|adjective|3|adjectives|
+건너뛰다|to skip|verb|3|verbs|
+건설|construction|noun|3|society|
+건축물|building|noun|3|society|
+걸음|step|noun|3|society|
+검사하다|to inspect|adjective|3|adjectives|
+검토|review|noun|3|society|
+겁나다|to be scared|verb|3|verbs|
+게시|posting|noun|3|society|
+게임기|game console|noun|3|society|
+겨우|barely|noun|3|society|
+겨울철|winter season|noun|3|society|
+결과적|resulting|noun|3|society|
+결론|conclusion|noun|3|society|
+결심|resolution|noun|3|society|
+결정하다|to decide|adjective|3|adjectives|
+결혼하다|to marry|adjective|3|adjectives|
+경계|boundary|noun|3|society|
+경고하다|to warn|adjective|3|adjectives|
+경기장|stadium|noun|3|society|
+경력|career|noun|3|society|
+경비|expense|noun|3|society|
+경영|management|noun|3|society|
+경쟁하다|to compete|adjective|3|adjectives|
+경제력|economic power|noun|3|society|
+경찰서|police station|noun|3|society|
+경험하다|to experience|adjective|3|adjectives|
+곁|side|noun|3|society|
+계산기|calculator|noun|3|society|
+계속되다|to continue|verb|3|verbs|
+계약|contract|noun|3|society|
+계절감|sense of season|noun|3|society|
+계층|class|noun|3|society|
+계획하다|to plan|adjective|3|adjectives|
+고객층|customer base|noun|3|society|
+고구려|Goguryeo|noun|3|society|
+고급|high grade|noun|3|society|
+고궁|palace|noun|3|society|
+고속|high speed|noun|3|society|
+고속도로|highway|noun|3|society|
+고생하다|to suffer|adjective|3|adjectives|
+고장나다|to break down|verb|3|verbs|
+고집|stubbornness|noun|3|society|
+고통스럽다|to be painful|adjective|3|adjectives|
+고향집|hometown house|noun|3|society|
+곡|piece of music|noun|3|society|
+곤란하다|to be difficult|adjective|3|adjectives|
+곧다|to be straight|verb|3|verbs|
+골목길|alleyway|noun|3|society|
+골짜기|valley|noun|3|society|
+곰|bear|noun|3|society|
+곱셈|multiplication|noun|3|society|
+곳곳|everywhere|noun|3|society|
+공간적|spatial|noun|3|society|
+공개|release|noun|3|society|
+공격|attack|noun|3|society|
+공공|public|noun|3|society|
+공급|supply|noun|3|society|
+공동|joint|noun|3|society|
+공무|official duty|noun|3|society|
+공부하다|to study|adjective|3|adjectives|
+공사하다|to construct|adjective|3|adjectives|
+공연하다|to perform|adjective|3|adjectives|
+공장장|factory manager|noun|3|society|
+공정|process|noun|3|society|
+공중|public or air|noun|3|society|
+공짜|free of charge|noun|3|society|
+공통점|common point|noun|3|society|
+공항버스|airport bus|noun|3|society|
+과거사|past history|noun|3|society|
+과로|overwork|noun|3|society|
+과소비|overconsumption|noun|3|society|
+과연|indeed|noun|3|society|
+과외|tutoring|noun|3|society|
+과장|exaggeration or manager|noun|3|society|
+과제|assignment|noun|3|society|
+과학적|scientific|noun|3|society|
+관객|audience|noun|3|society|
+관계자|related person|noun|3|society|
+관광객|tourist|noun|3|society|
+관념|notion|noun|3|society|
+관련|relation|noun|3|society|
+관리|management|noun|3|society|
+관심사|matter of interest|noun|3|society|
+관점|viewpoint|noun|3|society|
+광고하다|to advertise|adjective|3|adjectives|
+광장|plaza|noun|3|society|
+교과서적|textbook-like|noun|3|society|
+교류|exchange|noun|3|society|
+교문|school gate|noun|3|society|
+교사|teacher|noun|3|society|
+교실문|classroom door|noun|3|society|
+교외|suburbs|noun|3|society|
+교육비|education cost|noun|3|society|
+교장|principal|noun|3|society|
+교체|replacement|noun|3|society|
+교통비|transport fare|noun|3|society|
+교환하다|to exchange|adjective|3|adjectives|
+교회당|church building|noun|3|society|
+구간|section|noun|3|society|
+구경|sightseeing|noun|3|society|
+구두약|shoe polish|noun|3|society|
+구름다리|overpass|noun|3|society|
+구멍가게|small shop|noun|3|society|
+구별|distinction|noun|3|society|
+구분|division|noun|3|society|
+구석|corner|noun|3|society|
+구역|zone|noun|3|society|
+구조|structure|noun|3|society|
+구체적|concrete|noun|3|society|
+국가|nation|noun|3|society|
+국경|border|noun|3|society|
+국내선|domestic flight|noun|3|society|
+국립|national|noun|3|society|
+국산|domestic product|noun|3|society|
+국어|Korean language|noun|3|society|
+국왕|king|noun|3|society|
+국제|international|noun|3|society|
+국회의원|lawmaker|noun|3|society|
+군대|military|noun|3|society|
+군사|military affairs|noun|3|society|
+권위|authority|noun|3|society|
+권하다|to recommend|adjective|3|adjectives|
+귀중하다|to be precious|adjective|3|adjectives|
+규모|scale|noun|3|society|
+규정|regulation|noun|3|society|
+규칙적|regular|noun|3|society|
+균형|balance|noun|3|society|
+그날그날|day by day|noun|3|society|
+그냥저냥|so-so|noun|3|society|
+그때그때|each time|noun|3|society|
+그래픽|graphic|noun|3|society|
+그램|gram|noun|3|society|
+그래도|still|noun|3|society|
+그래서인지|perhaps because|noun|3|society|
+그러나저러나|anyway|noun|3|society|
+그러니까|so|noun|3|society|
+그런데도|even so|noun|3|society|
+그럼에도|nevertheless|noun|3|society|
+그렇게까지|to that extent|noun|3|society|
+그룹별|by group|noun|3|society|
+그리고나서|and then|noun|3|society|
+그림자|shadow|noun|3|society|
+그만두다|to quit|verb|3|verbs|
+그저|just|noun|3|society|
+극장가|theater district|noun|3|society|
+근거|basis|noun|3|society|
+근교|outskirts|noun|3|society|
+근대|modern era|noun|3|society|
+근로|labor|noun|3|society|
+근무|duty|noun|3|society|
+근육|muscle|noun|3|society|
+글쓴이|writer|noun|3|society|
+글자|letter|noun|3|society|
+금메달|gold medal|noun|3|society|
+금액|amount|noun|3|society|
+금연|no smoking|noun|3|society|
+금융|finance|noun|3|society|
+금지|prohibition|noun|3|society|
+급격하다|to be sudden|adjective|3|adjectives|
+급식|school meal|noun|3|society|
+급증|sharp increase|noun|3|society|
+기계적|mechanical|noun|3|society|
+기관|institution|noun|3|society|
+기념하다|to commemorate|adjective|3|adjectives|
+기능|function|noun|3|society|
+기다림|waiting|noun|3|society|
+기록|record|noun|3|society|
+기본|basics|noun|3|society|
+기분|mood|noun|3|society|
+기사문|news article|noun|3|society|
+기술자|technician|noun|3|society|
+기업|company|noun|3|society|
+기억하다|to remember|adjective|3|adjectives|
+기온|temperature|noun|3|society|
+기원|origin|noun|3|society|
+기자회견|press conference|noun|3|society|
+기준|standard|noun|3|society|
+기차역|train station|noun|3|society|
+기초|foundation|noun|3|society|
+기타등등|and so on|noun|3|society|
+기회|opportunity|noun|3|society|
+기후|climate|noun|3|society|
+긴급|emergency|noun|3|society|
+긴장하다|to be nervous|adjective|3|adjectives|
+길거리|street|noun|3|society|
+길가|roadside|noun|3|society|
+김치냉장고|kimchi fridge|noun|3|society|
+까마귀|crow|noun|3|society|
+까치|magpie|noun|3|society|
+깍두기|radish kimchi|noun|3|society|
+깔끔하다|to be neat|adjective|3|adjectives|
+깨소금|sesame salt|noun|3|society|
+꺼지다|to go out|verb|3|verbs|
+껌값|small change|noun|3|society|
+꼭대기|top|noun|3|society|
+꽃잎|petal|noun|3|society|
+꾀병|feigned illness|noun|3|society|
+꾸준하다|to be steady|adjective|3|adjectives|
+꿈꾸다|to dream|verb|3|verbs|
+끈|string|noun|3|society|
+끌다|to pull|verb|3|verbs|
+끓다|to boil|verb|3|verbs|
+끼니|meal|noun|3|society|
+나그네|traveler|noun|3|society|
+나라별|by country|noun|3|society|
+나무숲|woods|noun|3|society|
+나서다|to step forward|verb|3|verbs|
+낚시꾼|angler|noun|3|society|
+난로|stove|noun|3|society|
+날개|wing|noun|3|society|
+날씨예보|weather forecast|noun|3|society|
+날아가다|to fly away|verb|3|verbs|
+남녀노소|everyone|noun|3|society|
+남부|southern region|noun|3|society|
+남성|male|noun|3|society|
+남자답다|to be manly|adjective|3|adjectives|
+낮잠|nap|noun|3|society|
+낯설다|to be unfamiliar|verb|3|verbs|
+내다|to pay or put out|verb|3|verbs|
+내려오다|to come down|verb|3|verbs|
+내륙|inland|noun|3|society|
+내면|inner side|noun|3|society|
+내성적|introverted|noun|3|society|
+내용물|contents|noun|3|society|
+내일모레|tomorrow or the day after|noun|3|society|
+냄새나다|to smell|verb|3|verbs|
+냇가|streamside|noun|3|society|
+너구리|raccoon dog|noun|3|society|
+너머|beyond|noun|3|society|
+넉넉하다|to be ample|adjective|3|adjectives|
+널리|widely|noun|3|society|
+넓히다|to widen|verb|3|verbs|
+넘겨주다|to hand over|verb|3|verbs|
+넘치다|to overflow|verb|3|verbs|
+네거리|four-way intersection|noun|3|society|
+넥타이핀|tie pin|noun|3|society|
+노동|labor|noun|3|society|
+노력하다|to make an effort|adjective|3|adjectives|
+노선|route|noun|3|society|
+노약자|elderly and weak|noun|3|society|
+노인분|elderly person|noun|3|society|
+노처녀|unmarried woman|noun|3|society|
+녹음|recording|noun|3|society|
+녹이다|to melt|verb|3|verbs|
+논문집|collection of papers|noun|3|society|
+놀람|surprise|noun|3|society|
+놀이터|playground|noun|3|society|
+농산물|farm product|noun|3|society|
+높이다|to raise|verb|3|verbs|
+놓이다|to be placed|verb|3|verbs|
+뇌|brain|noun|3|society|
+누구든지|whoever|noun|3|society|
+눈동자|pupil|noun|3|society|
+눈물겹다|to be tearful|verb|3|verbs|
+눕히다|to lay down|verb|3|verbs|
+뉴스거리|news topic|noun|3|society|
+느끼하다|to be greasy|adjective|3|adjectives|
+늘리다|to increase|verb|3|verbs|
+늙다|to grow old|verb|3|verbs|
+가상현실|virtual reality|noun|4|academic|
+가요계|pop music scene|noun|4|academic|
+가중|weighting|noun|4|academic|
+가출|running away|noun|4|academic|
+가치관|values|noun|4|academic|
+각계|every field|noun|4|academic|
+각오|determination|noun|4|academic|
+간결하다|to be concise|adjective|4|adjectives|
+간접적|indirect|noun|4|academic|
+갈등하다|to conflict|adjective|4|adjectives|
+감동하다|to be moved|adjective|4|adjectives|
+감량|reduction|noun|4|academic|
+감상문|review essay|noun|4|academic|
+감소하다|to decrease|adjective|4|adjectives|
+감옥생활|prison life|noun|4|academic|
+감정노동|emotional labor|noun|4|academic|
+강수량|rainfall|noun|4|academic|
+강연|lecture talk|noun|4|academic|
+강요하다|to coerce|adjective|4|adjectives|
+강조하다|to emphasize|adjective|4|adjectives|
+개념적|conceptual|noun|4|academic|
+개별적|individual|noun|4|academic|
+개선하다|to improve|adjective|4|adjectives|
+개인주의|individualism|noun|4|academic|
+객관적|objective|noun|4|academic|
+거대기업|large corporation|noun|4|academic|
+거절당하다|to be refused|adjective|4|adjectives|
+거품경제|bubble economy|noun|4|academic|
+걱정거리|source of worry|noun|4|academic|
+건강관리|health care|noun|4|academic|
+건설현장|construction site|noun|4|academic|
+건축학|architecture studies|noun|4|academic|
+걸작|masterpiece|noun|4|academic|
+검사결과|test result|noun|4|academic|
+검토하다|to review|adjective|4|adjectives|
+게시물|posted item|noun|4|academic|
+겨우겨우|barely|noun|4|academic|
+결과물|outcome|noun|4|academic|
+결론짓다|to conclude|verb|4|verbs|
+결석하다|to be absent|adjective|4|adjectives|
+결심하다|to resolve|adjective|4|adjectives|
+결정권|decision right|noun|4|academic|
+결혼생활|married life|noun|4|academic|
+경계선|border line|noun|4|academic|
+경고문|warning notice|noun|4|academic|
+경기침체|economic downturn|noun|4|academic|
+경력직|experienced hire|noun|4|academic|
+경비원|security guard|noun|4|academic|
+경영학|business administration|noun|4|academic|
+경우의수|number of cases|noun|4|academic|
+경쟁력|competitiveness|noun|4|academic|
+경제성장|economic growth|noun|4|academic|
+경찰청|national police agency|noun|4|academic|
+경험담|account of experience|noun|4|academic|
+계산착오|calculation error|noun|4|academic|
+계속적|continuous|noun|4|academic|
+계약서|contract document|noun|4|academic|
+계층간|between classes|noun|4|academic|
+계획서|written plan|noun|4|academic|
+고객만족|customer satisfaction|noun|4|academic|
+고급스럽다|to be luxurious|adjective|4|adjectives|
+고궁투어|palace tour|noun|4|academic|
+고속도로망|highway network|noun|4|academic|
+고생담|story of hardship|noun|4|academic|
+고장원인|cause of breakdown|noun|4|academic|
+고집하다|to insist|adjective|4|adjectives|
+고통받다|to suffer|verb|4|verbs|
+곤란함|difficulty|noun|4|academic|
+골목문화|alley culture|noun|4|academic|
+공간활용|use of space|noun|4|academic|
+공개하다|to make public|adjective|4|adjectives|
+공격하다|to attack|adjective|4|adjectives|
+공공기관|public institution|noun|4|academic|
+공급하다|to supply|adjective|4|adjectives|
+공동생활|communal living|noun|4|academic|
+공무원시험|civil service exam|noun|4|academic|
+공사비|construction cost|noun|4|academic|
+공연예술|performing arts|noun|4|academic|
+공장자동화|factory automation|noun|4|academic|
+공정성|fairness|noun|4|academic|
+공중보건|public health|noun|4|academic|
+공통관심|shared interest|noun|4|academic|
+과거지향|orientation to the past|noun|4|academic|
+과로사|death from overwork|noun|4|academic|
+과소비문제|overconsumption problem|noun|4|academic|
+과외비|tutoring fee|noun|4|academic|
+과장광고|exaggerated advertising|noun|4|academic|
+과제물|assignment work|noun|4|academic|
+과학기술|science and technology|noun|4|academic|
+관객수|audience size|noun|4|academic|
+관계개선|improvement of relations|noun|4|academic|
+관광산업|tourism industry|noun|4|academic|
+관념적|notional|noun|4|academic|
+관련성|relevance|noun|4|academic|
+관리자|manager|noun|4|academic|
+관심분야|field of interest|noun|4|academic|
+관점차이|difference of viewpoint|noun|4|academic|
+광고비|advertising cost|noun|4|academic|
+광장문화|plaza culture|noun|4|academic|
+교과서내용|textbook content|noun|4|academic|
+교류하다|to interact|adjective|4|adjectives|
+교문앞|in front of the school gate|noun|4|academic|
+교사자격|teaching license|noun|4|academic|
+교육과정|curriculum|noun|4|academic|
+교육제도|education system|noun|4|academic|
+교장선생님|principal|noun|4|academic|
+교체하다|to replace|adjective|4|adjectives|
+교통사고|traffic accident|noun|4|academic|
+교환학생|exchange student|noun|4|academic|
+구간반복|section repeat|noun|4|academic|
+구경하다|to look around|adjective|4|adjectives|
+구름양|cloud cover|noun|4|academic|
+구별하다|to distinguish|adjective|4|adjectives|
+구분하다|to divide|adjective|4|adjectives|
+구석자리|corner seat|noun|4|academic|
+구역별|by zone|noun|4|academic|
+구조조정|restructuring|noun|4|academic|
+구체화|concretization|noun|4|academic|
+구호|slogan or relief|noun|4|academic|
+국가기관|state institution|noun|4|academic|
+국경일|national holiday|noun|4|academic|
+국내총생산|gross domestic product|noun|4|academic|
+국립대학|national university|noun|4|academic|
+국산품|domestic goods|noun|4|academic|
+국어사전|Korean dictionary|noun|4|academic|
+국제관계|international relations|noun|4|academic|
+국회의원선거|legislative election|noun|4|academic|
+군대생활|military life|noun|4|academic|
+군사력|military power|noun|4|academic|
+권위적|authoritarian|noun|4|academic|
+권장하다|to encourage|adjective|4|adjectives|
+귀중품|valuables|noun|4|academic|
+규정하다|to regulate|adjective|4|adjectives|
+균형감각|sense of balance|noun|4|academic|
+그래픽디자인|graphic design|noun|4|academic|
+그럼에도불구하고|nevertheless|noun|4|academic|
+그림자효과|shadow effect|noun|4|academic|
+근거자료|supporting material|noun|4|academic|
+근교도시|suburban city|noun|4|academic|
+근대사회|modern society|noun|4|academic|
+근로시간|working hours|noun|4|academic|
+근무환경|working environment|noun|4|academic|
+근육통|muscle pain|noun|4|academic|
+글쓰기|writing|noun|4|academic|
+금메달권|gold medal range|noun|4|academic|
+금액차이|difference in amount|noun|4|academic|
+금연구역|no smoking zone|noun|4|academic|
+금융위기|financial crisis|noun|4|academic|
+금지하다|to prohibit|adjective|4|adjectives|
+급격히|sharply|noun|4|academic|
+급식실|cafeteria|noun|4|academic|
+급증하다|to surge|adjective|4|adjectives|
+기계화|mechanization|noun|4|academic|
+기관지|bronchus or bulletin|noun|4|academic|
+기념식|commemoration|noun|4|academic|
+기능성|functionality|noun|4|academic|
+기록하다|to record|adjective|4|adjectives|
+기본권|basic rights|noun|4|academic|
+기분전환|change of mood|noun|4|academic|
+기사작성|article writing|noun|4|academic|
+기술개발|technology development|noun|4|academic|
+기업가|entrepreneur|noun|4|academic|
+기억력|memory ability|noun|4|academic|
+기온차|temperature difference|noun|4|academic|
+기원전|before common era|noun|4|academic|
+기자간담회|press briefing|noun|4|academic|
+기준점|reference point|noun|4|academic|
+기초생활|basic livelihood|noun|4|academic|
+기회비용|opportunity cost|noun|4|academic|
+기후변화|climate change|noun|4|academic|
+긴급회의|emergency meeting|noun|4|academic|
+긴장감|sense of tension|noun|4|academic|
+길고양이|stray cat|noun|4|academic|
+까다롭다|to be picky|adjective|4|adjectives|
+깔끔함|neatness|noun|4|academic|
+깨달음|realization|noun|4|academic|
+꺾다|to snap|verb|4|verbs|
+꼭필요하다|to be essential|adjective|4|adjectives|
+꽃가루|pollen|noun|4|academic|
+꾸준히|steadily|noun|4|academic|
+꿈속|inside a dream|noun|4|academic|
+끈기|persistence|noun|4|academic|
+끌어올리다|to pull up|verb|4|verbs|
+끓는점|boiling point|noun|4|academic|
+끝없이|endlessly|noun|4|academic|
+끼어들다|to cut in|verb|4|verbs|
+나누어주다|to distribute|verb|4|verbs|
+나라사랑|love of country|noun|4|academic|
+나머지시간|remaining time|noun|4|academic|
+나무젓가락|wooden chopsticks|noun|4|academic|
+낚시터|fishing spot|noun|4|academic|
+날개짓|flapping|noun|4|academic|
+날씨변화|weather change|noun|4|academic|
+남녀평등|gender equality|noun|4|academic|
+남부지방|southern region|noun|4|academic|
+남성복|menswear|noun|4|academic|
+낮시간|daytime hours|noun|4|academic|
+낯설음|unfamiliarity|noun|4|academic|
+내년도|next year|noun|4|academic|
+내놓다|to put out|verb|4|verbs|
+내려놓다|to set down|verb|4|verbs|
+내륙지방|inland region|noun|4|academic|
+내면세계|inner world|noun|4|academic|
+내성적성격|introverted personality|noun|4|academic|
+내일아침|tomorrow morning|noun|4|academic|
+냄새제거|odor removal|noun|4|academic|
+너그럽다|to be generous|verb|4|verbs|
+넉넉히|amply|noun|4|academic|
+널리알리다|to publicize widely|verb|4|verbs|
+넘겨보다|to look through|verb|4|verbs|
+넘어서다|to overcome|verb|4|verbs|
+노동시장|labor market|noun|4|academic|
+노력결과|result of effort|noun|4|academic|
+노선도|route map|noun|4|academic|
+노약자석|priority seat|noun|4|academic|
+녹음기|recorder|noun|4|academic|
+논문주제|thesis topic|noun|4|academic|
+놀이문화|play culture|noun|4|academic|
+농산물가격|farm product price|noun|4|academic|
+농업정책|agricultural policy|noun|4|academic|
+뇌과학|brain science|noun|4|academic|
+누구나|anyone|noun|4|academic|
+눈높이|eye level|noun|4|academic|
+뉴스보도|news report|noun|4|academic|
+늘어서다|to line up|verb|4|verbs|
+능력평가|ability assessment|noun|4|academic|
+가다|to go|verb|1|verbs|가요
+먹다|to eat|verb|1|verbs|먹어요
+마시다|to drink|verb|1|verbs|마셔요
+보다|to see|verb|1|verbs|봐요
+사다|to buy|verb|1|verbs|사요
+만나다|to meet|verb|1|verbs|만나요
+일하다|to work|verb|1|verbs|일해요
+쓰다|to write|verb|1|verbs|써요
+듣다|to listen|verb|1|verbs|들어요
+말하다|to speak|verb|1|verbs|말해요
+걷다|to walk|verb|1|verbs|걸어요
+뛰다|to run|verb|1|verbs|뛰어요
+서다|to stand|verb|1|verbs|서요
+열다|to open|verb|1|verbs|열어요
+닫다|to close|verb|1|verbs|닫아요
+받다|to receive|verb|1|verbs|받아요
+준비하다|to prepare|verb|2|verbs|준비해요
+연습하다|to practice|verb|2|verbs|연습해요
+약속하다|to promise|verb|2|verbs|약속해요
+소개하다|to introduce|verb|2|verbs|소개해요
+도착하다|to arrive|verb|2|verbs|도착해요
+출발하다|to depart|verb|2|verbs|출발해요
+설명하다|to explain|verb|2|verbs|설명해요
+질문하다|to ask|verb|2|verbs|질문해요
+대답하다|to answer|verb|2|verbs|대답해요
+빌려주다|to lend|verb|2|verbs|빌려줘요
+갈아입다|to change clothes|verb|2|verbs|갈아입어요
+씻다|to wash|verb|2|verbs|씻어요
+청소하다|to clean|verb|2|verbs|청소해요
+요리하다|to cook|verb|2|verbs|요리해요
+주문하다|to order|verb|2|verbs|주문해요
+계산하다|to pay|verb|2|verbs|계산해요
+예약하다|to reserve|verb|2|verbs|예약해요
+분석하다|to analyze|verb|3|verbs|분석해요
+비교하다|to compare|verb|3|verbs|비교해요
+증가하다|to increase|verb|3|verbs|증가해요
+해결하다|to solve|verb|3|verbs|해결해요
+참여하다|to participate|verb|3|verbs|참여해요
+발전하다|to develop|verb|3|verbs|발전해요
+보호하다|to protect|verb|3|verbs|보호해요
+오염시키다|to pollute|verb|3|verbs|오염시켜요
+조사하다|to investigate|verb|3|verbs|조사해요
+발표하다|to announce|verb|3|verbs|발표해요
+토론하다|to discuss|verb|3|verbs|토론해요
+협력하다|to cooperate|verb|3|verbs|협력해요
+성공하다|to succeed|verb|3|verbs|성공해요
+평가하다|to evaluate|verb|4|verbs|평가해요
+해석하다|to interpret|verb|4|verbs|해석해요
+비판하다|to criticize|verb|4|verbs|비판해요
+확대하다|to expand|verb|4|verbs|확대해요
+축소하다|to reduce|verb|4|verbs|축소해요
+유지하다|to maintain|verb|4|verbs|유지해요
+폐지하다|to abolish|verb|4|verbs|폐지해요
+시행하다|to implement|verb|4|verbs|시행해요
+규제하다|to regulate|verb|4|verbs|규제해요
+지원하다|to support|verb|4|verbs|지원해요
+반대하다|to oppose|verb|4|verbs|반대해요
+찬성하다|to agree|verb|4|verbs|찬성해요
+크다|to be big|adjective|1|adjectives|커요
+많다|to be many|adjective|1|adjectives|많아요
+덥다|to be hot|adjective|1|adjectives|더워요
+맛있다|to be delicious|adjective|1|adjectives|맛있어요
+재미있다|to be fun|adjective|1|adjectives|재미있어요
+바쁘다|to be busy|adjective|2|adjectives|바빠요
+쉽다|to be easy|adjective|2|adjectives|쉬워요
+행복하다|to be happy|adjective|2|adjectives|행복해요
+슬프다|to be sad|adjective|2|adjectives|슬퍼요
+중요하다|to be important|adjective|3|adjectives|중요해요
+다양하다|to be various|adjective|3|adjectives|다양해요
+비슷하다|to be similar|adjective|3|adjectives|비슷해요
+특별하다|to be special|adjective|3|adjectives|특별해요
+평범하다|to be ordinary|adjective|3|adjectives|평범해요
+심각하다|to be serious|adjective|3|adjectives|심각해요
+긍정적이다|to be positive|adjective|3|adjectives|긍정적이에요
+객관적이다|to be objective|adjective|4|adjectives|객관적이에요
+주관적이다|to be subjective|adjective|4|adjectives|주관적이에요
+효율적이다|to be efficient|adjective|4|adjectives|효율적이에요
+현실적이다|to be realistic|adjective|4|adjectives|현실적이에요
+추상적이다|to be abstract|adjective|4|adjectives|추상적이에요
+구체적이다|to be concrete|adjective|4|adjectives|구체적이에요
+공정하다|to be fair|adjective|4|adjectives|공정해요
+불공정하다|to be unfair|adjective|4|adjectives|불공정해요

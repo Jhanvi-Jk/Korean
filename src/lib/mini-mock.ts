@@ -8,13 +8,16 @@ import type { ListenClip, MockSection, Question } from "../types";
 export const TOPIK_I_WORDS = 40;
 export const TOPIK_I_PATTERNS = 8;
 export const TOPIK_I_SENTENCES = 24;
+export const TOPIK_II_WORDS = 120;
+export const TOPIK_II_PATTERNS = 24;
+export const TOPIK_II_SENTENCES = 48;
 
 export interface Coverage {
   hangul: boolean;
   words: number;
   patterns: number;
   sentences: number;
-  stage: "none" | "hangul" | "words" | "sentences" | "topik-i";
+  stage: "none" | "hangul" | "words" | "sentences" | "topik-i" | "topik-ii";
   /** 0–100, share of the way to a full TOPIK I mock. */
   toward: number;
 }
@@ -32,7 +35,8 @@ export function coverageOf(view: TaughtView): Coverage {
       25,
   );
   let stage: Coverage["stage"] = "none";
-  if (hangul && words >= TOPIK_I_WORDS && patterns >= TOPIK_I_PATTERNS && sentences >= TOPIK_I_SENTENCES) stage = "topik-i";
+  if (hangul && words >= TOPIK_II_WORDS && patterns >= TOPIK_II_PATTERNS && sentences >= TOPIK_II_SENTENCES) stage = "topik-ii";
+  else if (hangul && words >= TOPIK_I_WORDS && patterns >= TOPIK_I_PATTERNS && sentences >= TOPIK_I_SENTENCES) stage = "topik-i";
   else if (sentences >= 4 && patterns >= 1) stage = "sentences";
   else if (words >= 4) stage = "words";
   else if (hangul && hangulTokens(view).length >= 4) stage = "hangul";
@@ -254,12 +258,12 @@ export function buildMiniSection(state: Persisted, id = "mini"): MockSection | n
       ? hangulQuestions(view)
       : coverage.stage === "words"
         ? wordQuestions(view)
-        : sentenceQuestions(view, coverage.stage === "topik-i" ? 16 : 8);
+        : sentenceQuestions(view, coverage.stage === "topik-ii" ? 24 : coverage.stage === "topik-i" ? 16 : 8);
   const keep = (items: Question[]) =>
     items.filter((item) => textAllowed([item.stemKo, item.why, ...item.choices].filter(Boolean).join("\n"), view));
   const safe = keep(built).length >= 4 ? keep(built) : keep(wordQuestions(view)).length >= 4 ? keep(wordQuestions(view)) : keep(hangulQuestions(view));
   if (safe.length < 4) return null;
-  const minutes = coverage.stage === "hangul" ? 4 : coverage.stage === "words" ? 5 : coverage.stage === "sentences" ? 8 : 20;
+  const minutes = coverage.stage === "hangul" ? 4 : coverage.stage === "words" ? 5 : coverage.stage === "sentences" ? 8 : coverage.stage === "topik-ii" ? 30 : 20;
   const title =
     coverage.stage === "hangul"
       ? "Hangul check"
@@ -267,15 +271,19 @@ export function buildMiniSection(state: Persisted, id = "mini"): MockSection | n
         ? "Word check"
         : coverage.stage === "sentences"
           ? "Mini mock"
-          : "Full TOPIK I mock";
+          : coverage.stage === "topik-ii"
+            ? "Full TOPIK II mock"
+            : "Full TOPIK I mock";
   return {
     id,
-    paper: "I",
+    paper: coverage.stage === "topik-ii" ? "II" : "I",
     skill: coverage.stage === "words" ? "reading" : "listening",
     title,
     minutes,
     blurb:
-      coverage.stage === "topik-i"
+      coverage.stage === "topik-ii"
+        ? "You have 120 words, 24 patterns, and 48 sentences, so this is a TOPIK II shape. Every line is still one you have studied."
+        : coverage.stage === "topik-i"
         ? "You have 40 words, 8 patterns, and 24 sentences, so this is a full TOPIK I shape. Every line is still one you have studied."
         : "A short timed check made only from Hangul, words, and sentences you have already finished.",
     clips: safe.map((item) => clip(item, audioFor(item, view))),
@@ -284,8 +292,9 @@ export function buildMiniSection(state: Persisted, id = "mini"): MockSection | n
 
 export function buildTaughtExam(state: Persisted): ExamPaper | null {
   const view = taughtSet(state);
-  if (coverageOf(view).stage !== "topik-i") return null;
-  const section = buildMiniSection(state, "taught-topik-i");
+  const stage = coverageOf(view).stage;
+  if (stage !== "topik-i" && stage !== "topik-ii") return null;
+  const section = buildMiniSection(state, stage === "topik-ii" ? "taught-topik-ii" : "taught-topik-i");
   if (!section) return null;
   const items = (section.clips ?? []).flatMap((clip, index) =>
     clip.questions.map((question) => ({
@@ -304,13 +313,32 @@ export function buildTaughtExam(state: Persisted): ExamPaper | null {
   const listening = items.filter((_, index) => index % 2 === 0);
   const reading = items.filter((_, index) => index % 2 === 1);
   return {
-    id: "taught-topik-i",
-    title: "Full TOPIK I mock",
-    paper: "I",
+    id: stage === "topik-ii" ? "taught-topik-ii" : "taught-topik-i",
+    title: stage === "topik-ii" ? "Full TOPIK II mock" : "Full TOPIK I mock",
+    paper: stage === "topik-ii" ? "II" : "I",
     note: "Built only from words, patterns, and sentences you have already studied.",
     sections: [
-      { skill: "listening", minutes: 20, title: "Listening", items: listening },
-      { skill: "reading", minutes: 20, title: "Reading", items: reading.length ? reading : listening },
+      { skill: "listening", minutes: stage === "topik-ii" ? 30 : 20, title: "Listening", items: listening },
+      { skill: "reading", minutes: stage === "topik-ii" ? 30 : 20, title: "Reading", items: reading.length ? reading : listening },
+      ...(stage === "topik-ii"
+        ? [{
+            skill: "writing" as const,
+            minutes: 20,
+            title: "Writing",
+            items: [{
+              id: "taught-write",
+              number: 1,
+              type: "writing",
+              stem: "Write 4–6 sentences using only patterns you have studied.",
+              choices: [],
+              answer: -1,
+              points: 10,
+              task: "54" as const,
+              targetMin: 80,
+              targetMax: 200,
+            }],
+          }]
+        : []),
     ],
   };
 }

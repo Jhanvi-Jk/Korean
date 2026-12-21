@@ -78,6 +78,7 @@ export interface ReadingPassage {
   paragraphs: GlossParagraph[];
   questions: Question[];
   chart?: ChartSpec;
+  teaches?: TaughtMeta;
 }
 
 export interface ListenLine {
@@ -101,6 +102,7 @@ export interface ListeningSet {
   minutes: number;
   intro: string;
   clips: ListenClip[];
+  teaches?: TaughtMeta;
 }
 
 export interface AudioItem {
@@ -111,6 +113,11 @@ export interface AudioItem {
   note?: string;
 }
 
+export interface TaughtMeta {
+  vocabIds: string[];
+  grammarIds: string[];
+}
+
 export interface AudioLesson {
   id: string;
   level: Level;
@@ -119,6 +126,7 @@ export interface AudioLesson {
   minutes: number;
   intro: string;
   items: AudioItem[];
+  teaches?: TaughtMeta;
 }
 
 export interface Drill {

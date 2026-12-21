@@ -145,6 +145,43 @@ function grammarIdsIn(phrases: string[]): string[] {
   add("g-whether", /는지/.test(text));
   add("g-tend", /편이다|편이에요/.test(text));
   add("g-advance", /[아어해]\s?놓/.test(text));
+  add("g-formal", /습니다|ㅂ니다|입니다/.test(text));
+  add("g-plain", /[가-힣](ㄴ다|는다)(?:\.|$|\s)/.test(text) || /이다\./.test(text));
+  add("g-honor", /[가-힣]시(?:어요|었어요|ㅂ니다|면)/.test(text));
+  add("g-nikka", /니까/.test(text));
+  add("g-jiman", /지만/.test(text));
+  add("g-geona", /거나/.test(text));
+  add("g-myeonseo", /면서/.test(text));
+  add("g-gonaseo", /고 나서/.test(text));
+  add("g-experience", /[은ㄴ]\s*적/.test(text));
+  add("g-dongan", /동안/.test(text));
+  add("g-따라", /에 따르면/.test(text));
+  add("g-daehae", /에 대해/.test(text));
+  add("g-tonghae", /을 통해|를 통해/.test(text));
+  add("g-inhe", /로 인해/.test(text));
+  add("g-jocha", /조차/.test(text));
+  add("g-bakke", /밖에/.test(text));
+  add("g-mankeum", /만큼/.test(text));
+  add("g-cheoreom", /처럼/.test(text));
+  add("g-subakke", /수밖에 없/.test(text));
+  add("g-manhada", /만하/.test(text));
+  add("g-ryeogo", /려고/.test(text));
+  add("g-dorok", /도록/.test(text));
+  add("g-passive", /[이히리기]어|된다|됩니다/.test(text));
+  add("g-causative", /[이히리기우]게 하/.test(text));
+  add("g-indirect-q", /냐고/.test(text));
+  add("g-indirect-cmd", /라고 하|달라고/.test(text));
+  add("g-nominal", /는 것|기 위해/.test(text));
+  add("g-eunda", /는다|ㄴ다/.test(text));
+  add("g-myeon-formal", /으면|면/.test(text));
+  add("g-giro", /기로/.test(text));
+  add("g-deut", /듯이|듯하다/.test(text));
+  add("g-ppun", /뿐만/.test(text));
+  add("g-tende", /텐데/.test(text));
+  add("g-eul-geot", /을 것이다|ㄹ 것이다|것입니다/.test(text));
+  add("g-aseo-formal", /아서|어서/.test(text));
+  add("g-jamkkan", /는 중이다|고 있다/.test(text));
+  add("g-boda", /보다/.test(text));
   return [...ids];
 }
 
@@ -223,8 +260,23 @@ export function deriveTaught(state: Persisted): TaughtRecord {
       tokens.some((token) => wordInToken(token, word.ko) || vocabIdForForm(token) === word.id),
     )
     .map((word) => word.id);
-  const grammarIds = grammarIdsIn(lessonPhrases.map((phrase) => phrase.ko));
-  return { vocabIds, grammarIds, phrases };
+  const grammarIds = new Set(grammarIdsIn(lessonPhrases.map((phrase) => phrase.ko)));
+  const declaredVocab = new Set(vocabIds);
+  const addDeclared = (meta?: { vocabIds: string[]; grammarIds: string[] }) => {
+    if (!meta) return;
+    for (const id of meta.vocabIds) if (vocabById.has(id)) declaredVocab.add(id);
+    for (const id of meta.grammarIds) if (grammarById.has(id)) grammarIds.add(id);
+  };
+  for (const lesson of lessons) {
+    if (finishedAudio.has(lesson.id)) addDeclared(lesson.teaches);
+  }
+  for (const passage of readings) {
+    if (finishedReadings.has(passage.id)) addDeclared(passage.teaches);
+  }
+  for (const set of listenings) {
+    if (finishedListening.has(set.id)) addDeclared(set.teaches);
+  }
+  return { vocabIds: [...declaredVocab], grammarIds: [...grammarIds], phrases };
 }
 
 export function taughtView(record: TaughtRecord): TaughtView {

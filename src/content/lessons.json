@@ -56,7 +56,19 @@
         "ko": "내일 봐요.",
         "rom": "naeil bwayo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v007",
+        "v008",
+        "v064",
+        "v100",
+        "v548",
+        "v801"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a02",
@@ -114,7 +126,20 @@
         "ko": "감사합니다.",
         "rom": "gamsahamnida"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v126",
+        "v343",
+        "v356",
+        "v471",
+        "v472",
+        "v473",
+        "v549",
+        "v892"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a03",
@@ -172,7 +197,20 @@
         "ko": "연필이 없어요.",
         "rom": "yeonpili eopseoyo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v050",
+        "v052",
+        "v054",
+        "v056",
+        "v077",
+        "v359",
+        "v362",
+        "v777"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a04",
@@ -230,7 +268,20 @@
         "ko": "오 분만 기다릴게요.",
         "rom": "o bunman gidarilgeyo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v027",
+        "v029",
+        "v039",
+        "v367",
+        "v483",
+        "v484",
+        "v816",
+        "v1046"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a05",
@@ -288,7 +339,27 @@
         "ko": "오늘은 시간이 조금 있어요.",
         "rom": "oneureun sigani jogeum isseoyo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v047",
+        "v048",
+        "v099",
+        "v102",
+        "v103",
+        "v110",
+        "v111",
+        "v114",
+        "v121",
+        "v153",
+        "v155",
+        "v348",
+        "v369",
+        "v641",
+        "v715"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a06",
@@ -346,7 +417,20 @@
         "ko": "카드로 계산해도 돼요?",
         "rom": "kadeuro gyesanhaedo dwaeyo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v089",
+        "v096",
+        "v147",
+        "v343",
+        "v368",
+        "v505",
+        "v803",
+        "v920"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a07",
@@ -404,7 +488,21 @@
         "ko": "비가 왔어요.",
         "rom": "biga wasseoyo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v004",
+        "v029",
+        "v048",
+        "v050",
+        "v062",
+        "v101",
+        "v156",
+        "v162",
+        "v483"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a08",
@@ -462,7 +560,18 @@
         "ko": "도서관에서 만날까요?",
         "rom": "doseogwaneseo mannalkkayo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v029",
+        "v052",
+        "v099",
+        "v344",
+        "v522",
+        "v1046"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a09",
@@ -520,7 +629,25 @@
         "ko": "시작한 지 얼마 안 됐어요.",
         "rom": "sijakan ji eolma an dwaesseoyo"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v005",
+        "v046",
+        "v047",
+        "v072",
+        "v100",
+        "v103",
+        "v112",
+        "v176",
+        "v345",
+        "v368",
+        "v476",
+        "v543",
+        "v715"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "a10",
@@ -578,6 +705,5553 @@
         "ko": "결국 매일의 습관이 점수가 됩니다.",
         "rom": "gyeolguk maeirui seupgwani jeomsuga doemnida"
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v047",
+        "v054",
+        "v063",
+        "v072",
+        "v080",
+        "v103",
+        "v121",
+        "v373",
+        "v377",
+        "v382",
+        "v386",
+        "v387",
+        "v394",
+        "v426",
+        "v428",
+        "v432",
+        "v707",
+        "v792"
+      ],
+      "grammarIds": []
+    }
+  },
+  {
+    "id": "a11",
+    "level": 1,
+    "title": "Unit 11",
+    "titleKo": "11과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a11-1",
+        "en": "There is singer.",
+        "ko": "가수가 있어요.",
+        "rom": "가수가 있어요."
+      },
+      {
+        "id": "a11-2",
+        "en": "I like soy sauce.",
+        "ko": "저는 간장을 좋아해요.",
+        "rom": "저는 간장을 좋아해요."
+      },
+      {
+        "id": "a11-3",
+        "en": "There is nurse.",
+        "ko": "간호사가 있어요.",
+        "rom": "간호사가 있어요."
+      },
+      {
+        "id": "a11-4",
+        "en": "I like brown.",
+        "ko": "저는 갈색을 좋아해요.",
+        "rom": "저는 갈색을 좋아해요."
+      },
+      {
+        "id": "a11-5",
+        "en": "There is price.",
+        "ko": "값이 있어요.",
+        "rom": "값이 있어요."
+      },
+      {
+        "id": "a11-6",
+        "en": "I like river.",
+        "ko": "저는 강을 좋아해요.",
+        "rom": "저는 강을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v558",
+        "v559",
+        "v560",
+        "v561",
+        "v562",
+        "v563",
+        "v564",
+        "v565",
+        "v566",
+        "v567",
+        "v568",
+        "v569"
+      ],
+      "grammarIds": [
+        "g-try"
+      ]
+    }
+  },
+  {
+    "id": "a12",
+    "level": 1,
+    "title": "Unit 12",
+    "titleKo": "12과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a12-1",
+        "en": "There is season.",
+        "ko": "계절이 있어요.",
+        "rom": "계절이 있어요."
+      },
+      {
+        "id": "a12-2",
+        "en": "I like cat.",
+        "ko": "저는 고양이를 좋아해요.",
+        "rom": "저는 고양이를 좋아해요."
+      },
+      {
+        "id": "a12-3",
+        "en": "There is hometown.",
+        "ko": "고향이 있어요.",
+        "rom": "고향이 있어요."
+      },
+      {
+        "id": "a12-4",
+        "en": "I like alley.",
+        "ko": "저는 골목을 좋아해요.",
+        "rom": "저는 골목을 좋아해요."
+      },
+      {
+        "id": "a12-5",
+        "en": "There is traffic.",
+        "ko": "교통이 있어요.",
+        "rom": "교통이 있어요."
+      },
+      {
+        "id": "a12-6",
+        "en": "I like dress shoes.",
+        "ko": "저는 구두를 좋아해요.",
+        "rom": "저는 구두를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v570",
+        "v571",
+        "v572",
+        "v573",
+        "v574",
+        "v575",
+        "v576",
+        "v577",
+        "v578",
+        "v579",
+        "v580",
+        "v581"
+      ],
+      "grammarIds": [
+        "g-if"
+      ]
+    }
+  },
+  {
+    "id": "a13",
+    "level": 1,
+    "title": "Unit 13",
+    "titleKo": "13과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a13-1",
+        "en": "There is bowl.",
+        "ko": "그릇이 있어요.",
+        "rom": "그릇이 있어요."
+      },
+      {
+        "id": "a13-2",
+        "en": "I like theater.",
+        "ko": "저는 극장을 좋아해요.",
+        "rom": "저는 극장을 좋아해요."
+      },
+      {
+        "id": "a13-3",
+        "en": "There is nearby area.",
+        "ko": "근처가 있어요.",
+        "rom": "근처가 있어요."
+      },
+      {
+        "id": "a13-4",
+        "en": "I like handwriting.",
+        "ko": "저는 글씨를 좋아해요.",
+        "rom": "저는 글씨를 좋아해요."
+      },
+      {
+        "id": "a13-5",
+        "en": "There is gimbap.",
+        "ko": "김밥이 있어요.",
+        "rom": "김밥이 있어요."
+      },
+      {
+        "id": "a13-6",
+        "en": "I like black color.",
+        "ko": "저는 까만색을 좋아해요.",
+        "rom": "저는 까만색을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v582",
+        "v583",
+        "v584",
+        "v585",
+        "v586",
+        "v587",
+        "v588",
+        "v589",
+        "v590",
+        "v591",
+        "v592",
+        "v593"
+      ],
+      "grammarIds": [
+        "g-aseo"
+      ]
+    }
+  },
+  {
+    "id": "a14",
+    "level": 1,
+    "title": "Unit 14",
+    "titleKo": "14과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a14-1",
+        "en": "There is husband.",
+        "ko": "남편이 있어요.",
+        "rom": "남편이 있어요."
+      },
+      {
+        "id": "a14-2",
+        "en": "I like daytime.",
+        "ko": "저는 낮을 좋아해요.",
+        "rom": "저는 낮을 좋아해요."
+      },
+      {
+        "id": "a14-3",
+        "en": "There is internal medicine.",
+        "ko": "내과가 있어요.",
+        "rom": "내과가 있어요."
+      },
+      {
+        "id": "a14-4",
+        "en": "I like refrigerator.",
+        "ko": "저는 냉장고를 좋아해요.",
+        "rom": "저는 냉장고를 좋아해요."
+      },
+      {
+        "id": "a14-5",
+        "en": "There is necktie.",
+        "ko": "넥타이가 있어요.",
+        "rom": "넥타이가 있어요."
+      },
+      {
+        "id": "a14-6",
+        "en": "I like green.",
+        "ko": "저는 녹색을 좋아해요.",
+        "rom": "저는 녹색을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v594",
+        "v595",
+        "v596",
+        "v597",
+        "v598",
+        "v599",
+        "v600",
+        "v601",
+        "v602",
+        "v603",
+        "v604",
+        "v605"
+      ],
+      "grammarIds": [
+        "g-because"
+      ]
+    }
+  },
+  {
+    "id": "a15",
+    "level": 1,
+    "title": "Unit 15",
+    "titleKo": "15과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a15-1",
+        "en": "There is embassy.",
+        "ko": "대사관이 있어요.",
+        "rom": "대사관이 있어요."
+      },
+      {
+        "id": "a15-2",
+        "en": "I like university.",
+        "ko": "저는 대학을 좋아해요.",
+        "rom": "저는 대학을 좋아해요."
+      },
+      {
+        "id": "a15-3",
+        "en": "There is university.",
+        "ko": "대학교가 있어요.",
+        "rom": "대학교가 있어요."
+      },
+      {
+        "id": "a15-4",
+        "en": "I like graduate school.",
+        "ko": "저는 대학원을 좋아해요.",
+        "rom": "저는 대학원을 좋아해요."
+      },
+      {
+        "id": "a15-5",
+        "en": "There is home honorific.",
+        "ko": "댁이 있어요.",
+        "rom": "댁이 있어요."
+      },
+      {
+        "id": "a15-6",
+        "en": "I like arrival.",
+        "ko": "저는 도착을 좋아해요.",
+        "rom": "저는 도착을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v606",
+        "v607",
+        "v608",
+        "v609",
+        "v610",
+        "v611",
+        "v612",
+        "v613",
+        "v614",
+        "v615",
+        "v616",
+        "v617"
+      ],
+      "grammarIds": [
+        "g-neyo"
+      ]
+    }
+  },
+  {
+    "id": "a16",
+    "level": 1,
+    "title": "Unit 16",
+    "titleKo": "16과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a16-1",
+        "en": "There is drama.",
+        "ko": "드라마가 있어요.",
+        "rom": "드라마가 있어요."
+      },
+      {
+        "id": "a16-2",
+        "en": "I like daughter.",
+        "ko": "저는 딸을 좋아해요.",
+        "rom": "저는 딸을 좋아해요."
+      },
+      {
+        "id": "a16-3",
+        "en": "There is strawberry.",
+        "ko": "딸기가 있어요.",
+        "rom": "딸기가 있어요."
+      },
+      {
+        "id": "a16-4",
+        "en": "I like ground.",
+        "ko": "저는 땅을 좋아해요.",
+        "rom": "저는 땅을 좋아해요."
+      },
+      {
+        "id": "a16-5",
+        "en": "There is rice cake.",
+        "ko": "떡이 있어요.",
+        "rom": "떡이 있어요."
+      },
+      {
+        "id": "a16-6",
+        "en": "I like radio.",
+        "ko": "저는 라디오를 좋아해요.",
+        "rom": "저는 라디오를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v618",
+        "v619",
+        "v620",
+        "v621",
+        "v622",
+        "v623",
+        "v624",
+        "v625",
+        "v626",
+        "v627",
+        "v628",
+        "v629"
+      ],
+      "grammarIds": [
+        "g-promise"
+      ]
+    }
+  },
+  {
+    "id": "a17",
+    "level": 1,
+    "title": "Unit 17",
+    "titleKo": "17과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a17-1",
+        "en": "There is beer.",
+        "ko": "맥주가 있어요.",
+        "rom": "맥주가 있어요."
+      },
+      {
+        "id": "a17-2",
+        "en": "I like a few days.",
+        "ko": "저는 며칠을 좋아해요.",
+        "rom": "저는 며칠을 좋아해요."
+      },
+      {
+        "id": "a17-3",
+        "en": "There is shaving.",
+        "ko": "면도가 있어요.",
+        "rom": "면도가 있어요."
+      },
+      {
+        "id": "a17-4",
+        "en": "I like business card.",
+        "ko": "저는 명함을 좋아해요.",
+        "rom": "저는 명함을 좋아해요."
+      },
+      {
+        "id": "a17-5",
+        "en": "There is everyone.",
+        "ko": "모두가 있어요.",
+        "rom": "모두가 있어요."
+      },
+      {
+        "id": "a17-6",
+        "en": "I like neck or throat.",
+        "ko": "저는 목을 좋아해요.",
+        "rom": "저는 목을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v630",
+        "v631",
+        "v632",
+        "v633",
+        "v634",
+        "v635",
+        "v636",
+        "v637",
+        "v638",
+        "v639",
+        "v640",
+        "v641"
+      ],
+      "grammarIds": [
+        "g-than"
+      ]
+    }
+  },
+  {
+    "id": "a18",
+    "level": 1,
+    "title": "Unit 18",
+    "titleKo": "18과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a18-1",
+        "en": "There is thing.",
+        "ko": "물건이 있어요.",
+        "rom": "물건이 있어요."
+      },
+      {
+        "id": "a18-2",
+        "en": "I ask every day.",
+        "ko": "저는 매일 물어봐요.",
+        "rom": "저는 매일 물어봐요."
+      },
+      {
+        "id": "a18-3",
+        "en": "There is America.",
+        "ko": "미국이 있어요.",
+        "rom": "미국이 있어요."
+      },
+      {
+        "id": "a18-4",
+        "en": "I like art.",
+        "ko": "저는 미술을 좋아해요.",
+        "rom": "저는 미술을 좋아해요."
+      },
+      {
+        "id": "a18-5",
+        "en": "There is hair salon.",
+        "ko": "미용실이 있어요.",
+        "rom": "미용실이 있어요."
+      },
+      {
+        "id": "a18-6",
+        "en": "I like bottom.",
+        "ko": "저는 밑을 좋아해요.",
+        "rom": "저는 밑을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v642",
+        "v643",
+        "v644",
+        "v645",
+        "v646",
+        "v647",
+        "v648",
+        "v649",
+        "v650",
+        "v651",
+        "v652",
+        "v653"
+      ],
+      "grammarIds": [
+        "g-not"
+      ]
+    }
+  },
+  {
+    "id": "a19",
+    "level": 1,
+    "title": "Unit 19",
+    "titleKo": "19과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a19-1",
+        "en": "There is side dish.",
+        "ko": "반찬이 있어요.",
+        "rom": "반찬이 있어요."
+      },
+      {
+        "id": "a19-2",
+        "en": "I like actor.",
+        "ko": "저는 배우를 좋아해요.",
+        "rom": "저는 배우를 좋아해요."
+      },
+      {
+        "id": "a19-3",
+        "en": "There is napa cabbage.",
+        "ko": "배추가 있어요.",
+        "rom": "배추가 있어요."
+      },
+      {
+        "id": "a19-4",
+        "en": "I like department store.",
+        "ko": "저는 백화점을 좋아해요.",
+        "rom": "저는 백화점을 좋아해요."
+      },
+      {
+        "id": "a19-5",
+        "en": "There is number.",
+        "ko": "번호가 있어요.",
+        "rom": "번호가 있어요."
+      },
+      {
+        "id": "a19-6",
+        "en": "I take off every day.",
+        "ko": "저는 매일 벗어요.",
+        "rom": "저는 매일 벗어요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v654",
+        "v655",
+        "v656",
+        "v657",
+        "v658",
+        "v659",
+        "v660",
+        "v661",
+        "v662",
+        "v663",
+        "v664",
+        "v665"
+      ],
+      "grammarIds": [
+        "g-before"
+      ]
+    }
+  },
+  {
+    "id": "a20",
+    "level": 1,
+    "title": "Unit 20",
+    "titleKo": "20과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a20-1",
+        "en": "There is envelope.",
+        "ko": "봉투가 있어요.",
+        "rom": "봉투가 있어요."
+      },
+      {
+        "id": "a20-2",
+        "en": "I like real estate.",
+        "ko": "저는 부동산을 좋아해요.",
+        "rom": "저는 부동산을 좋아해요."
+      },
+      {
+        "id": "a20-3",
+        "en": "There is married couple.",
+        "ko": "부부가 있어요.",
+        "rom": "부부가 있어요."
+      },
+      {
+        "id": "a20-4",
+        "en": "I like Busan.",
+        "ko": "저는 부산을 좋아해요.",
+        "rom": "저는 부산을 좋아해요."
+      },
+      {
+        "id": "a20-5",
+        "en": "There is wife.",
+        "ko": "부인이 있어요.",
+        "rom": "부인이 있어요."
+      },
+      {
+        "id": "a20-6",
+        "en": "I like north.",
+        "ko": "저는 북쪽을 좋아해요.",
+        "rom": "저는 북쪽을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v666",
+        "v667",
+        "v668",
+        "v669",
+        "v670",
+        "v671",
+        "v672",
+        "v673",
+        "v674",
+        "v675",
+        "v676",
+        "v677"
+      ],
+      "grammarIds": [
+        "g-after"
+      ]
+    }
+  },
+  {
+    "id": "a21",
+    "level": 1,
+    "title": "Unit 21",
+    "titleKo": "21과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a21-1",
+        "en": "There is dictionary.",
+        "ko": "사전이 있어요.",
+        "rom": "사전이 있어요."
+      },
+      {
+        "id": "a21-2",
+        "en": "I like candy.",
+        "ko": "저는 사탕을 좋아해요.",
+        "rom": "저는 사탕을 좋아해요."
+      },
+      {
+        "id": "a21-3",
+        "en": "There is mountain.",
+        "ko": "산이 있어요.",
+        "rom": "산이 있어요."
+      },
+      {
+        "id": "a21-4",
+        "en": "I like walk.",
+        "ko": "저는 산책을 좋아해요.",
+        "rom": "저는 산책을 좋아해요."
+      },
+      {
+        "id": "a21-5",
+        "en": "I live every day.",
+        "ko": "저는 매일 살아요.",
+        "rom": "저는 매일 살아요."
+      },
+      {
+        "id": "a21-6",
+        "en": "I like three.",
+        "ko": "저는 삼을 좋아해요.",
+        "rom": "저는 삼을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v678",
+        "v679",
+        "v680",
+        "v681",
+        "v682",
+        "v683",
+        "v684",
+        "v685",
+        "v686",
+        "v687",
+        "v688",
+        "v689"
+      ],
+      "grammarIds": [
+        "g-seems"
+      ]
+    }
+  },
+  {
+    "id": "a22",
+    "level": 1,
+    "title": "Unit 22",
+    "titleKo": "22과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a22-1",
+        "en": "There is west.",
+        "ko": "서쪽이 있어요.",
+        "rom": "서쪽이 있어요."
+      },
+      {
+        "id": "a22-2",
+        "en": "I like dishwashing.",
+        "ko": "저는 설거지를 좋아해요.",
+        "rom": "저는 설거지를 좋아해요."
+      },
+      {
+        "id": "a22-3",
+        "en": "There is sugar.",
+        "ko": "설탕이 있어요.",
+        "rom": "설탕이 있어요."
+      },
+      {
+        "id": "a22-4",
+        "en": "I like personality.",
+        "ko": "저는 성격을 좋아해요.",
+        "rom": "저는 성격을 좋아해요."
+      },
+      {
+        "id": "a22-5",
+        "en": "There is name honorific.",
+        "ko": "성함이 있어요.",
+        "rom": "성함이 있어요."
+      },
+      {
+        "id": "a22-6",
+        "en": "I like world.",
+        "ko": "저는 세계를 좋아해요.",
+        "rom": "저는 세계를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v690",
+        "v691",
+        "v692",
+        "v693",
+        "v694",
+        "v695",
+        "v696",
+        "v697",
+        "v698",
+        "v699",
+        "v700",
+        "v701"
+      ],
+      "grammarIds": [
+        "g-decide"
+      ]
+    }
+  },
+  {
+    "id": "a23",
+    "level": 1,
+    "title": "Unit 23",
+    "titleKo": "23과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a23-1",
+        "en": "There is towel.",
+        "ko": "수건이 있어요.",
+        "rom": "수건이 있어요."
+      },
+      {
+        "id": "a23-2",
+        "en": "I like capital.",
+        "ko": "저는 수도를 좋아해요.",
+        "rom": "저는 수도를 좋아해요."
+      },
+      {
+        "id": "a23-3",
+        "en": "There is swimming.",
+        "ko": "수영이 있어요.",
+        "rom": "수영이 있어요."
+      },
+      {
+        "id": "a23-4",
+        "en": "I like swimming pool.",
+        "ko": "저는 수영장을 좋아해요.",
+        "rom": "저는 수영장을 좋아해요."
+      },
+      {
+        "id": "a23-5",
+        "en": "There is alcohol.",
+        "ko": "술이 있어요.",
+        "rom": "술이 있어요."
+      },
+      {
+        "id": "a23-6",
+        "en": "I like number.",
+        "ko": "저는 숫자를 좋아해요.",
+        "rom": "저는 숫자를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v702",
+        "v703",
+        "v704",
+        "v705",
+        "v706",
+        "v707",
+        "v708",
+        "v709",
+        "v710",
+        "v711",
+        "v712",
+        "v713"
+      ],
+      "grammarIds": [
+        "g-intend"
+      ]
+    }
+  },
+  {
+    "id": "a24",
+    "level": 1,
+    "title": "Unit 24",
+    "titleKo": "24과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a24-1",
+        "en": "I be sour every day.",
+        "ko": "저는 매일 여요.",
+        "rom": "저는 매일 여요."
+      },
+      {
+        "id": "a24-2",
+        "en": "I like start.",
+        "ko": "저는 시작을 좋아해요.",
+        "rom": "저는 시작을 좋아해요."
+      },
+      {
+        "id": "a24-3",
+        "en": "There is city hall.",
+        "ko": "시청이 있어요.",
+        "rom": "시청이 있어요."
+      },
+      {
+        "id": "a24-4",
+        "en": "I like family members.",
+        "ko": "저는 식구를 좋아해요.",
+        "rom": "저는 식구를 좋아해요."
+      },
+      {
+        "id": "a24-5",
+        "en": "There is meal.",
+        "ko": "식사가 있어요.",
+        "rom": "식사가 있어요."
+      },
+      {
+        "id": "a24-6",
+        "en": "I like dining table.",
+        "ko": "저는 식탁을 좋아해요.",
+        "rom": "저는 식탁을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v714",
+        "v715",
+        "v716",
+        "v717",
+        "v718",
+        "v719",
+        "v720",
+        "v721",
+        "v722",
+        "v723",
+        "v724",
+        "v725"
+      ],
+      "grammarIds": [
+        "g-while"
+      ]
+    }
+  },
+  {
+    "id": "a25",
+    "level": 1,
+    "title": "Unit 25",
+    "titleKo": "25과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a25-1",
+        "en": "There is twins.",
+        "ko": "쌍둥이가 있어요.",
+        "rom": "쌍둥이가 있어요."
+      },
+      {
+        "id": "a25-2",
+        "en": "I like Mr or Ms.",
+        "ko": "저는 씨를 좋아해요.",
+        "rom": "저는 씨를 좋아해요."
+      },
+      {
+        "id": "a25-3",
+        "en": "There is baby.",
+        "ko": "아기가 있어요.",
+        "rom": "아기가 있어요."
+      },
+      {
+        "id": "a25-4",
+        "en": "I like wife.",
+        "ko": "저는 아내를 좋아해요.",
+        "rom": "저는 아내를 좋아해요."
+      },
+      {
+        "id": "a25-5",
+        "en": "There is son.",
+        "ko": "아들이 있어요.",
+        "rom": "아들이 있어요."
+      },
+      {
+        "id": "a25-6",
+        "en": "I like ice cream.",
+        "ko": "저는 아이스크림을 좋아해요.",
+        "rom": "저는 아이스크림을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v726",
+        "v727",
+        "v728",
+        "v729",
+        "v730",
+        "v731",
+        "v732",
+        "v733",
+        "v734",
+        "v735",
+        "v736",
+        "v737"
+      ],
+      "grammarIds": [
+        "g-soon"
+      ]
+    }
+  },
+  {
+    "id": "a26",
+    "level": 1,
+    "title": "Unit 26",
+    "titleKo": "26과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a26-1",
+        "en": "There is socks.",
+        "ko": "양말이 있어요.",
+        "rom": "양말이 있어요."
+      },
+      {
+        "id": "a26-2",
+        "en": "I like suit.",
+        "ko": "저는 양복을 좋아해요.",
+        "rom": "저는 양복을 좋아해요."
+      },
+      {
+        "id": "a26-3",
+        "en": "There is onion.",
+        "ko": "양파가 있어요.",
+        "rom": "양파가 있어요."
+      },
+      {
+        "id": "a26-4",
+        "en": "I like shoulder.",
+        "ko": "저는 어깨를 좋아해요.",
+        "rom": "저는 어깨를 좋아해요."
+      },
+      {
+        "id": "a26-5",
+        "en": "There is which.",
+        "ko": "어느가 있어요.",
+        "rom": "어느가 있어요."
+      },
+      {
+        "id": "a26-6",
+        "en": "I like what kind of.",
+        "ko": "저는 어떤을 좋아해요.",
+        "rom": "저는 어떤을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v738",
+        "v739",
+        "v740",
+        "v741",
+        "v742",
+        "v743",
+        "v744",
+        "v745",
+        "v746",
+        "v747",
+        "v748",
+        "v749"
+      ],
+      "grammarIds": [
+        "g-since"
+      ]
+    }
+  },
+  {
+    "id": "a27",
+    "level": 1,
+    "title": "Unit 27",
+    "titleKo": "27과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a27-1",
+        "en": "There is passport.",
+        "ko": "여권이 있어요.",
+        "rom": "여권이 있어요."
+      },
+      {
+        "id": "a27-2",
+        "en": "I like younger sister.",
+        "ko": "저는 여동생을 좋아해요.",
+        "rom": "저는 여동생을 좋아해요."
+      },
+      {
+        "id": "a27-3",
+        "en": "There is several.",
+        "ko": "여러가 있어요.",
+        "rom": "여러가 있어요."
+      },
+      {
+        "id": "a27-4",
+        "en": "I like contact.",
+        "ko": "저는 연락을 좋아해요.",
+        "rom": "저는 연락을 좋아해요."
+      },
+      {
+        "id": "a27-5",
+        "en": "There is practice.",
+        "ko": "연습이 있어요.",
+        "rom": "연습이 있어요."
+      },
+      {
+        "id": "a27-6",
+        "en": "I like holiday.",
+        "ko": "저는 연휴를 좋아해요.",
+        "rom": "저는 연휴를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v750",
+        "v751",
+        "v752",
+        "v753",
+        "v754",
+        "v755",
+        "v756",
+        "v757",
+        "v758",
+        "v759",
+        "v760",
+        "v761"
+      ],
+      "grammarIds": [
+        "g-become"
+      ]
+    }
+  },
+  {
+    "id": "a28",
+    "level": 1,
+    "title": "Unit 28",
+    "titleKo": "28과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a28-1",
+        "en": "There is orange.",
+        "ko": "오렌지가 있어요.",
+        "rom": "오렌지가 있어요."
+      },
+      {
+        "id": "a28-2",
+        "en": "I like this year.",
+        "ko": "저는 올해를 좋아해요.",
+        "rom": "저는 올해를 좋아해요."
+      },
+      {
+        "id": "a28-3",
+        "en": "There is because.",
+        "ko": "왜냐하면이 있어요.",
+        "rom": "왜냐하면이 있어요."
+      },
+      {
+        "id": "a28-4",
+        "en": "I like foreign language.",
+        "ko": "저는 외국어를 좋아해요.",
+        "rom": "저는 외국어를 좋아해요."
+      },
+      {
+        "id": "a28-5",
+        "en": "There is maternal grandmother.",
+        "ko": "외할머니가 있어요.",
+        "rom": "외할머니가 있어요."
+      },
+      {
+        "id": "a28-6",
+        "en": "I like cooking.",
+        "ko": "저는 요리를 좋아해요.",
+        "rom": "저는 요리를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v762",
+        "v763",
+        "v764",
+        "v765",
+        "v766",
+        "v767",
+        "v768",
+        "v769",
+        "v770",
+        "v771",
+        "v772",
+        "v773"
+      ],
+      "grammarIds": [
+        "g-endup"
+      ]
+    }
+  },
+  {
+    "id": "a29",
+    "level": 1,
+    "title": "Unit 29",
+    "titleKo": "29과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a29-1",
+        "en": "There is kindergarten.",
+        "ko": "유치원이 있어요.",
+        "rom": "유치원이 있어요."
+      },
+      {
+        "id": "a29-2",
+        "en": "I like food.",
+        "ko": "저는 음식을 좋아해요.",
+        "rom": "저는 음식을 좋아해요."
+      },
+      {
+        "id": "a29-3",
+        "en": "There is two or tooth.",
+        "ko": "이가 있어요.",
+        "rom": "이가 있어요."
+      },
+      {
+        "id": "a29-4",
+        "en": "I like this thing.",
+        "ko": "저는 이것을 좋아해요.",
+        "rom": "저는 이것을 좋아해요."
+      },
+      {
+        "id": "a29-5",
+        "en": "I be every day.",
+        "ko": "저는 매일 여요.",
+        "rom": "저는 매일 여요."
+      },
+      {
+        "id": "a29-6",
+        "en": "I like later.",
+        "ko": "저는 이따가를 좋아해요.",
+        "rom": "저는 이따가를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v774",
+        "v775",
+        "v776",
+        "v777",
+        "v778",
+        "v779",
+        "v780",
+        "v781",
+        "v782",
+        "v783",
+        "v784",
+        "v785"
+      ],
+      "grammarIds": [
+        "g-evenif"
+      ]
+    }
+  },
+  {
+    "id": "a30",
+    "level": 1,
+    "title": "Unit 30",
+    "titleKo": "30과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a30-1",
+        "en": "There is Incheon.",
+        "ko": "인천이 있어요.",
+        "rom": "인천이 있어요."
+      },
+      {
+        "id": "a30-2",
+        "en": "I like work or day.",
+        "ko": "저는 일을 좋아해요.",
+        "rom": "저는 일을 좋아해요."
+      },
+      {
+        "id": "a30-3",
+        "en": "There is Japan.",
+        "ko": "일본이 있어요.",
+        "rom": "일본이 있어요."
+      },
+      {
+        "id": "a30-4",
+        "en": "I like mouth.",
+        "ko": "저는 입을 좋아해요.",
+        "rom": "저는 입을 좋아해요."
+      },
+      {
+        "id": "a30-5",
+        "en": "I cut every day.",
+        "ko": "저는 매일 자어요.",
+        "rom": "저는 매일 자어요."
+      },
+      {
+        "id": "a30-6",
+        "en": "I like seat.",
+        "ko": "저는 자리를 좋아해요.",
+        "rom": "저는 자리를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v786",
+        "v787",
+        "v788",
+        "v789",
+        "v790",
+        "v791",
+        "v792",
+        "v793",
+        "v794",
+        "v795",
+        "v796",
+        "v797"
+      ],
+      "grammarIds": [
+        "g-said"
+      ]
+    }
+  },
+  {
+    "id": "a31",
+    "level": 1,
+    "title": "Unit 31",
+    "titleKo": "31과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a31-1",
+        "en": "There is fun.",
+        "ko": "재미가 있어요.",
+        "rom": "재미가 있어요."
+      },
+      {
+        "id": "a31-2",
+        "en": "I like chopsticks.",
+        "ko": "저는 젓가락을 좋아해요.",
+        "rom": "저는 젓가락을 좋아해요."
+      },
+      {
+        "id": "a31-3",
+        "en": "There is bus stop.",
+        "ko": "정류장이 있어요.",
+        "rom": "정류장이 있어요."
+      },
+      {
+        "id": "a31-4",
+        "en": "I like my.",
+        "ko": "저는 제를 좋아해요.",
+        "rom": "저는 제를 좋아해요."
+      },
+      {
+        "id": "a31-5",
+        "en": "There is graduation.",
+        "ko": "졸업이 있어요.",
+        "rom": "졸업이 있어요."
+      },
+      {
+        "id": "a31-6",
+        "en": "I like a little.",
+        "ko": "저는 좀을 좋아해요.",
+        "rom": "저는 좀을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v798",
+        "v799",
+        "v800",
+        "v801",
+        "v802",
+        "v803",
+        "v804",
+        "v805",
+        "v806",
+        "v807",
+        "v808",
+        "v809"
+      ],
+      "grammarIds": [
+        "g-order"
+      ]
+    }
+  },
+  {
+    "id": "a32",
+    "level": 1,
+    "title": "Unit 32",
+    "titleKo": "32과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a32-1",
+        "en": "There is porridge.",
+        "ko": "죽이 있어요.",
+        "rom": "죽이 있어요."
+      },
+      {
+        "id": "a32-2",
+        "en": "I like line or rope.",
+        "ko": "저는 줄을 좋아해요.",
+        "rom": "저는 줄을 좋아해요."
+      },
+      {
+        "id": "a32-3",
+        "en": "There is China.",
+        "ko": "중국이 있어요.",
+        "rom": "중국이 있어요."
+      },
+      {
+        "id": "a32-4",
+        "en": "I be pleasant every day.",
+        "ko": "저는 매일 즐겁어요.",
+        "rom": "저는 매일 즐겁어요."
+      },
+      {
+        "id": "a32-5",
+        "en": "There is region.",
+        "ko": "지방이 있어요.",
+        "rom": "지방이 있어요."
+      },
+      {
+        "id": "a32-6",
+        "en": "I like eraser.",
+        "ko": "저는 지우개를 좋아해요.",
+        "rom": "저는 지우개를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v810",
+        "v811",
+        "v812",
+        "v813",
+        "v814",
+        "v815",
+        "v816",
+        "v817",
+        "v818",
+        "v819",
+        "v820",
+        "v821"
+      ],
+      "grammarIds": [
+        "g-sothat"
+      ]
+    }
+  },
+  {
+    "id": "a33",
+    "level": 1,
+    "title": "Unit 33",
+    "titleKo": "33과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a33-1",
+        "en": "There is really.",
+        "ko": "참이 있어요.",
+        "rom": "참이 있어요."
+      },
+      {
+        "id": "a33-2",
+        "en": "I like first.",
+        "ko": "저는 첫째를 좋아해요.",
+        "rom": "저는 첫째를 좋아해요."
+      },
+      {
+        "id": "a33-3",
+        "en": "There is cleaning.",
+        "ko": "청소가 있어요.",
+        "rom": "청소가 있어요."
+      },
+      {
+        "id": "a33-4",
+        "en": "I like elementary school.",
+        "ko": "저는 초등학교를 좋아해요.",
+        "rom": "저는 초등학교를 좋아해요."
+      },
+      {
+        "id": "a33-5",
+        "en": "There is chocolate.",
+        "ko": "초콜릿이 있어요.",
+        "rom": "초콜릿이 있어요."
+      },
+      {
+        "id": "a33-6",
+        "en": "I like departure.",
+        "ko": "저는 출발을 좋아해요.",
+        "rom": "저는 출발을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v822",
+        "v823",
+        "v824",
+        "v825",
+        "v826",
+        "v827",
+        "v828",
+        "v829",
+        "v830",
+        "v831",
+        "v832",
+        "v833"
+      ],
+      "grammarIds": [
+        "g-more"
+      ]
+    }
+  },
+  {
+    "id": "a34",
+    "level": 1,
+    "title": "Unit 34",
+    "titleKo": "34과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a34-1",
+        "en": "There is camera.",
+        "ko": "카메라가 있어요.",
+        "rom": "카메라가 있어요."
+      },
+      {
+        "id": "a34-2",
+        "en": "I like knife.",
+        "ko": "저는 칼을 좋아해요.",
+        "rom": "저는 칼을 좋아해요."
+      },
+      {
+        "id": "a34-3",
+        "en": "I turn on every day.",
+        "ko": "저는 매일 켜어요.",
+        "rom": "저는 매일 켜어요."
+      },
+      {
+        "id": "a34-4",
+        "en": "I like nose.",
+        "ko": "저는 코를 좋아해요.",
+        "rom": "저는 코를 좋아해요."
+      },
+      {
+        "id": "a34-5",
+        "en": "There is coat.",
+        "ko": "코트가 있어요.",
+        "rom": "코트가 있어요."
+      },
+      {
+        "id": "a34-6",
+        "en": "I like cola.",
+        "ko": "저는 콜라를 좋아해요.",
+        "rom": "저는 콜라를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v834",
+        "v835",
+        "v836",
+        "v837",
+        "v838",
+        "v839",
+        "v840",
+        "v841",
+        "v842",
+        "v843",
+        "v844",
+        "v845"
+      ],
+      "grammarIds": [
+        "g-wind"
+      ]
+    }
+  },
+  {
+    "id": "a35",
+    "level": 1,
+    "title": "Unit 35",
+    "titleKo": "35과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a35-1",
+        "en": "There is phone call.",
+        "ko": "통화가 있어요.",
+        "rom": "통화가 있어요."
+      },
+      {
+        "id": "a35-2",
+        "en": "I like leaving work.",
+        "ko": "저는 퇴근을 좋아해요.",
+        "rom": "저는 퇴근을 좋아해요."
+      },
+      {
+        "id": "a35-3",
+        "en": "There is arm.",
+        "ko": "팔이 있어요.",
+        "rom": "팔이 있어요."
+      },
+      {
+        "id": "a35-4",
+        "en": "I like grape.",
+        "ko": "저는 포도를 좋아해요.",
+        "rom": "저는 포도를 좋아해요."
+      },
+      {
+        "id": "a35-5",
+        "en": "There is grass or glue.",
+        "ko": "풀이 있어요.",
+        "rom": "풀이 있어요."
+      },
+      {
+        "id": "a35-6",
+        "en": "I like France.",
+        "ko": "저는 프랑스를 좋아해요.",
+        "rom": "저는 프랑스를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v846",
+        "v847",
+        "v848",
+        "v849",
+        "v850",
+        "v851",
+        "v852",
+        "v853",
+        "v854",
+        "v855",
+        "v856",
+        "v857"
+      ],
+      "grammarIds": [
+        "g-instead"
+      ]
+    }
+  },
+  {
+    "id": "a36",
+    "level": 1,
+    "title": "Unit 36",
+    "titleKo": "36과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a36-1",
+        "en": "There is hamburger.",
+        "ko": "햄버거가 있어요.",
+        "rom": "햄버거가 있어요."
+      },
+      {
+        "id": "a36-2",
+        "en": "I like waist.",
+        "ko": "저는 허리를 좋아해요.",
+        "rom": "저는 허리를 좋아해요."
+      },
+      {
+        "id": "a36-3",
+        "en": "There is Australia.",
+        "ko": "호주가 있어요.",
+        "rom": "호주가 있어요."
+      },
+      {
+        "id": "a36-4",
+        "en": "I like hotel.",
+        "ko": "저는 호텔을 좋아해요.",
+        "rom": "저는 호텔을 좋아해요."
+      },
+      {
+        "id": "a36-5",
+        "en": "There is anger.",
+        "ko": "화가 있어요.",
+        "rom": "화가 있어요."
+      },
+      {
+        "id": "a36-6",
+        "en": "I like patient.",
+        "ko": "저는 환자를 좋아해요.",
+        "rom": "저는 환자를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v858",
+        "v859",
+        "v860",
+        "v861",
+        "v862",
+        "v863",
+        "v864",
+        "v865",
+        "v866",
+        "v867",
+        "v868",
+        "v869"
+      ],
+      "grammarIds": [
+        "g-compared"
+      ]
+    }
+  },
+  {
+    "id": "a37",
+    "level": 2,
+    "title": "Unit 37",
+    "titleKo": "37과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a37-1",
+        "en": "There is nearby.",
+        "ko": "가까이가 있어요.",
+        "rom": "가까이가 있어요."
+      },
+      {
+        "id": "a37-2",
+        "en": "It is to be poor.",
+        "ko": "오늘은 가난해요.",
+        "rom": "오늘은 가난해요."
+      },
+      {
+        "id": "a37-3",
+        "en": "There is possibility.",
+        "ko": "가능성이 있어요.",
+        "rom": "가능성이 있어요."
+      },
+      {
+        "id": "a37-4",
+        "en": "I like full.",
+        "ko": "저는 가득을 좋아해요.",
+        "rom": "저는 가득을 좋아해요."
+      },
+      {
+        "id": "a37-5",
+        "en": "I sink every day.",
+        "ko": "저는 매일 가라앉아요.",
+        "rom": "저는 매일 가라앉아요."
+      },
+      {
+        "id": "a37-6",
+        "en": "I like powder.",
+        "ko": "저는 가루를 좋아해요.",
+        "rom": "저는 가루를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v870",
+        "v871",
+        "v872",
+        "v873",
+        "v874",
+        "v875",
+        "v876",
+        "v877",
+        "v878",
+        "v879",
+        "v880",
+        "v881"
+      ],
+      "grammarIds": [
+        "g-notonly"
+      ]
+    }
+  },
+  {
+    "id": "a38",
+    "level": 2,
+    "title": "Unit 38",
+    "titleKo": "38과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a38-1",
+        "en": "There is home or assumption.",
+        "ko": "가정이 있어요.",
+        "rom": "가정이 있어요."
+      },
+      {
+        "id": "a38-2",
+        "en": "I like leather.",
+        "ko": "저는 가죽을 좋아해요.",
+        "rom": "저는 가죽을 좋아해요."
+      },
+      {
+        "id": "a38-3",
+        "en": "There is kind or branch.",
+        "ko": "가지가 있어요.",
+        "rom": "가지가 있어요."
+      },
+      {
+        "id": "a38-4",
+        "en": "I like each.",
+        "ko": "저는 각을 좋아해요.",
+        "rom": "저는 각을 좋아해요."
+      },
+      {
+        "id": "a38-5",
+        "en": "There is each person.",
+        "ko": "각자가 있어요.",
+        "rom": "각자가 있어요."
+      },
+      {
+        "id": "a38-6",
+        "en": "I like snack.",
+        "ko": "저는 간식을 좋아해요.",
+        "rom": "저는 간식을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v882",
+        "v883",
+        "v884",
+        "v885",
+        "v886",
+        "v887",
+        "v888",
+        "v889",
+        "v890",
+        "v891",
+        "v892",
+        "v893"
+      ],
+      "grammarIds": [
+        "g-although"
+      ]
+    }
+  },
+  {
+    "id": "a39",
+    "level": 2,
+    "title": "Unit 39",
+    "titleKo": "39과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a39-1",
+        "en": "There is auditorium.",
+        "ko": "강당이 있어요.",
+        "rom": "강당이 있어요."
+      },
+      {
+        "id": "a39-2",
+        "en": "I like puppy.",
+        "ko": "저는 강아지를 좋아해요.",
+        "rom": "저는 강아지를 좋아해요."
+      },
+      {
+        "id": "a39-3",
+        "en": "There is lecture.",
+        "ko": "강의가 있어요.",
+        "rom": "강의가 있어요."
+      },
+      {
+        "id": "a39-4",
+        "en": "I have every day.",
+        "ko": "저는 매일 갖아요.",
+        "rom": "저는 매일 갖아요."
+      },
+      {
+        "id": "a39-5",
+        "en": "I repay every day.",
+        "ko": "저는 매일 갚아요.",
+        "rom": "저는 매일 갚아요."
+      },
+      {
+        "id": "a39-6",
+        "en": "I like forsythia.",
+        "ko": "저는 개나리를 좋아해요.",
+        "rom": "저는 개나리를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v894",
+        "v895",
+        "v896",
+        "v897",
+        "v898",
+        "v899",
+        "v900",
+        "v901",
+        "v902",
+        "v903",
+        "v904",
+        "v905"
+      ],
+      "grammarIds": [
+        "g-whether"
+      ]
+    }
+  },
+  {
+    "id": "a40",
+    "level": 2,
+    "title": "Unit 40",
+    "titleKo": "40과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a40-1",
+        "en": "I hang every day.",
+        "ko": "저는 매일 걸어요.",
+        "rom": "저는 매일 걸어요."
+      },
+      {
+        "id": "a40-2",
+        "en": "I like mop.",
+        "ko": "저는 걸레를 좋아해요.",
+        "rom": "저는 걸레를 좋아해요."
+      },
+      {
+        "id": "a40-3",
+        "en": "I be black every day.",
+        "ko": "저는 매일 검어요.",
+        "rom": "저는 매일 검어요."
+      },
+      {
+        "id": "a40-4",
+        "en": "I like inspection.",
+        "ko": "저는 검사를 좋아해요.",
+        "rom": "저는 검사를 좋아해요."
+      },
+      {
+        "id": "a40-5",
+        "en": "There is fear.",
+        "ko": "겁이 있어요.",
+        "rom": "겁이 있어요."
+      },
+      {
+        "id": "a40-6",
+        "en": "I like bulletin board.",
+        "ko": "저는 게시판을 좋아해요.",
+        "rom": "저는 게시판을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v906",
+        "v907",
+        "v908",
+        "v909",
+        "v910",
+        "v911",
+        "v912",
+        "v913",
+        "v914",
+        "v915",
+        "v916",
+        "v917"
+      ],
+      "grammarIds": [
+        "g-tend"
+      ]
+    }
+  },
+  {
+    "id": "a41",
+    "level": 2,
+    "title": "Unit 41",
+    "titleKo": "41과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a41-1",
+        "en": "There is Gyeongbokgung.",
+        "ko": "경복궁이 있어요.",
+        "rom": "경복궁이 있어요."
+      },
+      {
+        "id": "a41-2",
+        "en": "I like competition.",
+        "ko": "저는 경쟁을 좋아해요.",
+        "rom": "저는 경쟁을 좋아해요."
+      },
+      {
+        "id": "a41-3",
+        "en": "There is calculation.",
+        "ko": "계산이 있어요.",
+        "rom": "계산이 있어요."
+      },
+      {
+        "id": "a41-4",
+        "en": "I like continuously.",
+        "ko": "저는 계속을 좋아해요.",
+        "rom": "저는 계속을 좋아해요."
+      },
+      {
+        "id": "a41-5",
+        "en": "There is customer.",
+        "ko": "고객이 있어요.",
+        "rom": "고객이 있어요."
+      },
+      {
+        "id": "a41-6",
+        "en": "I like sweet potato.",
+        "ko": "저는 고구마를 좋아해요.",
+        "rom": "저는 고구마를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v918",
+        "v919",
+        "v920",
+        "v921",
+        "v922",
+        "v923",
+        "v924",
+        "v925",
+        "v926",
+        "v927",
+        "v928",
+        "v929"
+      ],
+      "grammarIds": [
+        "g-advance"
+      ]
+    }
+  },
+  {
+    "id": "a42",
+    "level": 2,
+    "title": "Unit 42",
+    "titleKo": "42과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a42-1",
+        "en": "There is straight.",
+        "ko": "곧장이 있어요.",
+        "rom": "곧장이 있어요."
+      },
+      {
+        "id": "a42-2",
+        "en": "I like golf.",
+        "ko": "저는 골프를 좋아해요.",
+        "rom": "저는 골프를 좋아해요."
+      },
+      {
+        "id": "a42-3",
+        "en": "I be pretty every day.",
+        "ko": "저는 매일 곱아요.",
+        "rom": "저는 매일 곱아요."
+      },
+      {
+        "id": "a42-4",
+        "en": "I like space.",
+        "ko": "저는 공간을 좋아해요.",
+        "rom": "저는 공간을 좋아해요."
+      },
+      {
+        "id": "a42-5",
+        "en": "There is air.",
+        "ko": "공기가 있어요.",
+        "rom": "공기가 있어요."
+      },
+      {
+        "id": "a42-6",
+        "en": "I like civil servant.",
+        "ko": "저는 공무원을 좋아해요.",
+        "rom": "저는 공무원을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v930",
+        "v931",
+        "v932",
+        "v933",
+        "v934",
+        "v935",
+        "v936",
+        "v937",
+        "v938",
+        "v939",
+        "v940",
+        "v941"
+      ],
+      "grammarIds": [
+        "g-formal"
+      ]
+    }
+  },
+  {
+    "id": "a43",
+    "level": 2,
+    "title": "Unit 43",
+    "titleKo": "43과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a43-1",
+        "en": "There is science.",
+        "ko": "과학이 있어요.",
+        "rom": "과학이 있어요."
+      },
+      {
+        "id": "a43-2",
+        "en": "I like sightseeing.",
+        "ko": "저는 관광을 좋아해요.",
+        "rom": "저는 관광을 좋아해요."
+      },
+      {
+        "id": "a43-3",
+        "en": "It is to concern.",
+        "ko": "오늘은 관해요.",
+        "rom": "오늘은 관해요."
+      },
+      {
+        "id": "a43-4",
+        "en": "I be okay every day.",
+        "ko": "저는 매일 괜찮아요.",
+        "rom": "저는 매일 괜찮아요."
+      },
+      {
+        "id": "a43-5",
+        "en": "There is textbook.",
+        "ko": "교과서가 있어요.",
+        "rom": "교과서가 있어요."
+      },
+      {
+        "id": "a43-6",
+        "en": "I like professor.",
+        "ko": "저는 교수를 좋아해요.",
+        "rom": "저는 교수를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v942",
+        "v943",
+        "v944",
+        "v945",
+        "v946",
+        "v947",
+        "v948",
+        "v949",
+        "v950",
+        "v951",
+        "v952",
+        "v953"
+      ],
+      "grammarIds": [
+        "g-plain"
+      ]
+    }
+  },
+  {
+    "id": "a44",
+    "level": 2,
+    "title": "Unit 44",
+    "titleKo": "44과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a44-1",
+        "en": "There is nationality.",
+        "ko": "국적이 있어요.",
+        "rom": "국적이 있어요."
+      },
+      {
+        "id": "a44-2",
+        "en": "I like national assembly.",
+        "ko": "저는 국회를 좋아해요.",
+        "rom": "저는 국회를 좋아해요."
+      },
+      {
+        "id": "a44-3",
+        "en": "I bake every day.",
+        "ko": "저는 매일 굽어요.",
+        "rom": "저는 매일 굽어요."
+      },
+      {
+        "id": "a44-4",
+        "en": "It is to be curious.",
+        "ko": "오늘은 궁금해요.",
+        "rom": "오늘은 궁금해요."
+      },
+      {
+        "id": "a44-5",
+        "en": "I be cute every day.",
+        "ko": "저는 매일 귀엽어요.",
+        "rom": "저는 매일 귀엽어요."
+      },
+      {
+        "id": "a44-6",
+        "en": "I like that day.",
+        "ko": "저는 그날을 좋아해요.",
+        "rom": "저는 그날을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v954",
+        "v955",
+        "v956",
+        "v957",
+        "v958",
+        "v959",
+        "v960",
+        "v961",
+        "v962",
+        "v963",
+        "v964",
+        "v965"
+      ],
+      "grammarIds": [
+        "g-honor"
+      ]
+    }
+  },
+  {
+    "id": "a45",
+    "level": 2,
+    "title": "Unit 45",
+    "titleKo": "45과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a45-1",
+        "en": "There is then.",
+        "ko": "그럼이 있어요.",
+        "rom": "그럼이 있어요."
+      },
+      {
+        "id": "a45-2",
+        "en": "I like like that.",
+        "ko": "저는 그렇게를 좋아해요.",
+        "rom": "저는 그렇게를 좋아해요."
+      },
+      {
+        "id": "a45-3",
+        "en": "I be so every day.",
+        "ko": "저는 매일 그래요.",
+        "rom": "저는 매일 그래요."
+      },
+      {
+        "id": "a45-4",
+        "en": "I like group.",
+        "ko": "저는 그룹을 좋아해요.",
+        "rom": "저는 그룹을 좋아해요."
+      },
+      {
+        "id": "a45-5",
+        "en": "There is picture.",
+        "ko": "그림이 있어요.",
+        "rom": "그림이 있어요."
+      },
+      {
+        "id": "a45-6",
+        "en": "I like stop.",
+        "ko": "저는 그만을 좋아해요.",
+        "rom": "저는 그만을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v966",
+        "v967",
+        "v968",
+        "v969",
+        "v970",
+        "v971",
+        "v972",
+        "v973",
+        "v974",
+        "v975",
+        "v976",
+        "v977"
+      ],
+      "grammarIds": [
+        "g-nikka"
+      ]
+    }
+  },
+  {
+    "id": "a46",
+    "level": 2,
+    "title": "Unit 46",
+    "titleKo": "46과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a46-1",
+        "en": "There is machine.",
+        "ko": "기계가 있어요.",
+        "rom": "기계가 있어요."
+      },
+      {
+        "id": "a46-2",
+        "en": "I like anniversary.",
+        "ko": "저는 기념일을 좋아해요.",
+        "rom": "저는 기념일을 좋아해요."
+      },
+      {
+        "id": "a46-3",
+        "en": "There is memory.",
+        "ko": "기억이 있어요.",
+        "rom": "기억이 있어요."
+      },
+      {
+        "id": "a46-4",
+        "en": "I like reporter.",
+        "ko": "저는 기자를 좋아해요.",
+        "rom": "저는 기자를 좋아해요."
+      },
+      {
+        "id": "a46-5",
+        "en": "There is cough.",
+        "ko": "기침이 있어요.",
+        "rom": "기침이 있어요."
+      },
+      {
+        "id": "a46-6",
+        "en": "I like guitar or others.",
+        "ko": "저는 기타를 좋아해요.",
+        "rom": "저는 기타를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v978",
+        "v979",
+        "v980",
+        "v981",
+        "v982",
+        "v983",
+        "v984",
+        "v985",
+        "v986",
+        "v987",
+        "v988",
+        "v989"
+      ],
+      "grammarIds": [
+        "g-jiman"
+      ]
+    }
+  },
+  {
+    "id": "a47",
+    "level": 2,
+    "title": "Unit 47",
+    "titleKo": "47과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a47-1",
+        "en": "I wake or break every day.",
+        "ko": "저는 매일 깨어요.",
+        "rom": "저는 매일 깨어요."
+      },
+      {
+        "id": "a47-2",
+        "en": "I take out every day.",
+        "ko": "저는 매일 꺼내어요.",
+        "rom": "저는 매일 꺼내어요."
+      },
+      {
+        "id": "a47-3",
+        "en": "There is gum.",
+        "ko": "껌이 있어요.",
+        "rom": "껌이 있어요."
+      },
+      {
+        "id": "a47-4",
+        "en": "I like surely.",
+        "ko": "저는 꼭을 좋아해요.",
+        "rom": "저는 꼭을 좋아해요."
+      },
+      {
+        "id": "a47-5",
+        "en": "There is flower shop.",
+        "ko": "꽃집이 있어요.",
+        "rom": "꽃집이 있어요."
+      },
+      {
+        "id": "a47-6",
+        "en": "I dream every day.",
+        "ko": "저는 매일 워요.",
+        "rom": "저는 매일 워요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v990",
+        "v991",
+        "v992",
+        "v993",
+        "v994",
+        "v995",
+        "v996",
+        "v997",
+        "v998",
+        "v999",
+        "v1000",
+        "v1001"
+      ],
+      "grammarIds": [
+        "g-geona"
+      ]
+    }
+  },
+  {
+    "id": "a48",
+    "level": 2,
+    "title": "Unit 48",
+    "titleKo": "48과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a48-1",
+        "en": "There is day.",
+        "ko": "날이 있어요.",
+        "rom": "날이 있어요."
+      },
+      {
+        "id": "a48-2",
+        "en": "I fly every day.",
+        "ko": "저는 매일 날아요.",
+        "rom": "저는 매일 날아요."
+      },
+      {
+        "id": "a48-3",
+        "en": "It is to be slim.",
+        "ko": "오늘은 날씬해요.",
+        "rom": "오늘은 날씬해요."
+      },
+      {
+        "id": "a48-4",
+        "en": "I like others.",
+        "ko": "저는 남을 좋아해요.",
+        "rom": "저는 남을 좋아해요."
+      },
+      {
+        "id": "a48-5",
+        "en": "I leave behind every day.",
+        "ko": "저는 매일 남여요.",
+        "rom": "저는 매일 남여요."
+      },
+      {
+        "id": "a48-6",
+        "en": "I like men and women.",
+        "ko": "저는 남녀를 좋아해요.",
+        "rom": "저는 남녀를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1002",
+        "v1003",
+        "v1004",
+        "v1005",
+        "v1006",
+        "v1007",
+        "v1008",
+        "v1009",
+        "v1010",
+        "v1011",
+        "v1012",
+        "v1013"
+      ],
+      "grammarIds": [
+        "g-myeonseo"
+      ]
+    }
+  },
+  {
+    "id": "a49",
+    "level": 2,
+    "title": "Unit 49",
+    "titleKo": "49과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a49-1",
+        "en": "There is smell.",
+        "ko": "냄새가 있어요.",
+        "rom": "냄새가 있어요."
+      },
+      {
+        "id": "a49-2",
+        "en": "I like you.",
+        "ko": "저는 너를 좋아해요.",
+        "rom": "저는 너를 좋아해요."
+      },
+      {
+        "id": "a49-3",
+        "en": "I hang laundry every day.",
+        "ko": "저는 매일 널어요.",
+        "rom": "저는 매일 널어요."
+      },
+      {
+        "id": "a49-4",
+        "en": "I be wide every day.",
+        "ko": "저는 매일 넓어요.",
+        "rom": "저는 매일 넓어요."
+      },
+      {
+        "id": "a49-5",
+        "en": "I exceed every day.",
+        "ko": "저는 매일 넘어요.",
+        "rom": "저는 매일 넘어요."
+      },
+      {
+        "id": "a49-6",
+        "en": "I fall every day.",
+        "ko": "저는 매일 넘어여요.",
+        "rom": "저는 매일 넘어여요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1014",
+        "v1015",
+        "v1016",
+        "v1017",
+        "v1018",
+        "v1019",
+        "v1020",
+        "v1021",
+        "v1022",
+        "v1023",
+        "v1024",
+        "v1025"
+      ],
+      "grammarIds": [
+        "g-gonaseo"
+      ]
+    }
+  },
+  {
+    "id": "a50",
+    "level": 2,
+    "title": "Unit 50",
+    "titleKo": "50과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a50-1",
+        "en": "I play every day.",
+        "ko": "저는 매일 놀아요.",
+        "rom": "저는 매일 놀아요."
+      },
+      {
+        "id": "a50-2",
+        "en": "I be surprised every day.",
+        "ko": "저는 매일 놀아요.",
+        "rom": "저는 매일 놀아요."
+      },
+      {
+        "id": "a50-3",
+        "en": "There is play.",
+        "ko": "놀이가 있어요.",
+        "rom": "놀이가 있어요."
+      },
+      {
+        "id": "a50-4",
+        "en": "I like joke.",
+        "ko": "저는 농담을 좋아해요.",
+        "rom": "저는 농담을 좋아해요."
+      },
+      {
+        "id": "a50-5",
+        "en": "There is farmer.",
+        "ko": "농민이 있어요.",
+        "rom": "농민이 있어요."
+      },
+      {
+        "id": "a50-6",
+        "en": "I like agriculture.",
+        "ko": "저는 농업을 좋아해요.",
+        "rom": "저는 농업을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1026",
+        "v1027",
+        "v1028",
+        "v1029",
+        "v1030",
+        "v1031",
+        "v1032",
+        "v1033",
+        "v1034",
+        "v1035",
+        "v1036",
+        "v1037"
+      ],
+      "grammarIds": [
+        "g-experience"
+      ]
+    }
+  },
+  {
+    "id": "a51",
+    "level": 2,
+    "title": "Unit 51",
+    "titleKo": "51과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a51-1",
+        "en": "I lie down every day.",
+        "ko": "저는 매일 눕어요.",
+        "rom": "저는 매일 눕어요."
+      },
+      {
+        "id": "a51-2",
+        "en": "I like New York.",
+        "ko": "저는 뉴욕을 좋아해요.",
+        "rom": "저는 뉴욕을 좋아해요."
+      },
+      {
+        "id": "a51-3",
+        "en": "I feel every day.",
+        "ko": "저는 매일 느여요.",
+        "rom": "저는 매일 느여요."
+      },
+      {
+        "id": "a51-4",
+        "en": "I increase every day.",
+        "ko": "저는 매일 어요.",
+        "rom": "저는 매일 어요."
+      },
+      {
+        "id": "a51-5",
+        "en": "There is always.",
+        "ko": "늘이 있어요.",
+        "rom": "늘이 있어요."
+      },
+      {
+        "id": "a51-6",
+        "en": "I like ability.",
+        "ko": "저는 능력을 좋아해요.",
+        "rom": "저는 능력을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1038",
+        "v1039",
+        "v1040",
+        "v1041",
+        "v1042",
+        "v1043",
+        "v1044",
+        "v1045",
+        "v1046",
+        "v1047",
+        "v1048",
+        "v1049"
+      ],
+      "grammarIds": [
+        "g-dongan"
+      ]
+    }
+  },
+  {
+    "id": "a52",
+    "level": 3,
+    "title": "Unit 52",
+    "titleKo": "52과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a52-1",
+        "en": "There is indirect.",
+        "ko": "간접이 있어요.",
+        "rom": "간접이 있어요."
+      },
+      {
+        "id": "a52-2",
+        "en": "I like deep emotion.",
+        "ko": "저는 감동을 좋아해요.",
+        "rom": "저는 감동을 좋아해요."
+      },
+      {
+        "id": "a52-3",
+        "en": "There is appreciation.",
+        "ko": "감상이 있어요.",
+        "rom": "감상이 있어요."
+      },
+      {
+        "id": "a52-4",
+        "en": "I like prison.",
+        "ko": "저는 감옥을 좋아해요.",
+        "rom": "저는 감옥을 좋아해요."
+      },
+      {
+        "id": "a52-5",
+        "en": "There is river water.",
+        "ko": "강물이 있어요.",
+        "rom": "강물이 있어요."
+      },
+      {
+        "id": "a52-6",
+        "en": "I like coercion.",
+        "ko": "저는 강요를 좋아해요.",
+        "rom": "저는 강요를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1050",
+        "v1051",
+        "v1052",
+        "v1053",
+        "v1054",
+        "v1055",
+        "v1056",
+        "v1057",
+        "v1058",
+        "v1059",
+        "v1060",
+        "v1061"
+      ],
+      "grammarIds": [
+        "g-따라"
+      ]
+    }
+  },
+  {
+    "id": "a53",
+    "level": 3,
+    "title": "Unit 53",
+    "titleKo": "53과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a53-1",
+        "en": "It is to be huge.",
+        "ko": "오늘은 거대해요.",
+        "rom": "오늘은 거대해요."
+      },
+      {
+        "id": "a53-2",
+        "en": "It is to refuse.",
+        "ko": "오늘은 거절해요.",
+        "rom": "오늘은 거절해요."
+      },
+      {
+        "id": "a53-3",
+        "en": "There is bubble.",
+        "ko": "거품이 있어요.",
+        "rom": "거품이 있어요."
+      },
+      {
+        "id": "a53-4",
+        "en": "It is to worry.",
+        "ko": "오늘은 걱정해요.",
+        "rom": "오늘은 걱정해요."
+      },
+      {
+        "id": "a53-5",
+        "en": "I skip every day.",
+        "ko": "저는 매일 건너뛰어요.",
+        "rom": "저는 매일 건너뛰어요."
+      },
+      {
+        "id": "a53-6",
+        "en": "I like construction.",
+        "ko": "저는 건설을 좋아해요.",
+        "rom": "저는 건설을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1062",
+        "v1063",
+        "v1064",
+        "v1065",
+        "v1066",
+        "v1067",
+        "v1068",
+        "v1069",
+        "v1070",
+        "v1071",
+        "v1072",
+        "v1073"
+      ],
+      "grammarIds": [
+        "g-daehae"
+      ]
+    }
+  },
+  {
+    "id": "a54",
+    "level": 3,
+    "title": "Unit 54",
+    "titleKo": "54과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a54-1",
+        "en": "There is game console.",
+        "ko": "게임기가 있어요.",
+        "rom": "게임기가 있어요."
+      },
+      {
+        "id": "a54-2",
+        "en": "I like barely.",
+        "ko": "저는 겨우를 좋아해요.",
+        "rom": "저는 겨우를 좋아해요."
+      },
+      {
+        "id": "a54-3",
+        "en": "There is winter season.",
+        "ko": "겨울철이 있어요.",
+        "rom": "겨울철이 있어요."
+      },
+      {
+        "id": "a54-4",
+        "en": "I like resulting.",
+        "ko": "저는 결과적을 좋아해요.",
+        "rom": "저는 결과적을 좋아해요."
+      },
+      {
+        "id": "a54-5",
+        "en": "There is resolution.",
+        "ko": "결심이 있어요.",
+        "rom": "결심이 있어요."
+      },
+      {
+        "id": "a54-6",
+        "en": "It is to marry.",
+        "ko": "오늘은 결혼해요.",
+        "rom": "오늘은 결혼해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1074",
+        "v1075",
+        "v1076",
+        "v1077",
+        "v1078",
+        "v1079",
+        "v1080",
+        "v1081",
+        "v1082",
+        "v1083",
+        "v1084",
+        "v1085"
+      ],
+      "grammarIds": [
+        "g-tonghae"
+      ]
+    }
+  },
+  {
+    "id": "a55",
+    "level": 3,
+    "title": "Unit 55",
+    "titleKo": "55과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a55-1",
+        "en": "It is to compete.",
+        "ko": "오늘은 경쟁해요.",
+        "rom": "오늘은 경쟁해요."
+      },
+      {
+        "id": "a55-2",
+        "en": "I like economic power.",
+        "ko": "저는 경제력을 좋아해요.",
+        "rom": "저는 경제력을 좋아해요."
+      },
+      {
+        "id": "a55-3",
+        "en": "There is police station.",
+        "ko": "경찰서가 있어요.",
+        "rom": "경찰서가 있어요."
+      },
+      {
+        "id": "a55-4",
+        "en": "I like side.",
+        "ko": "저는 곁을 좋아해요.",
+        "rom": "저는 곁을 좋아해요."
+      },
+      {
+        "id": "a55-5",
+        "en": "There is calculator.",
+        "ko": "계산기가 있어요.",
+        "rom": "계산기가 있어요."
+      },
+      {
+        "id": "a55-6",
+        "en": "I continue every day.",
+        "ko": "저는 매일 계속되어요.",
+        "rom": "저는 매일 계속되어요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1086",
+        "v1087",
+        "v1088",
+        "v1089",
+        "v1090",
+        "v1091",
+        "v1092",
+        "v1093",
+        "v1094",
+        "v1095",
+        "v1096",
+        "v1097"
+      ],
+      "grammarIds": [
+        "g-inhe"
+      ]
+    }
+  },
+  {
+    "id": "a56",
+    "level": 3,
+    "title": "Unit 56",
+    "titleKo": "56과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a56-1",
+        "en": "There is high grade.",
+        "ko": "고급이 있어요.",
+        "rom": "고급이 있어요."
+      },
+      {
+        "id": "a56-2",
+        "en": "I like palace.",
+        "ko": "저는 고궁을 좋아해요.",
+        "rom": "저는 고궁을 좋아해요."
+      },
+      {
+        "id": "a56-3",
+        "en": "There is high speed.",
+        "ko": "고속이 있어요.",
+        "rom": "고속이 있어요."
+      },
+      {
+        "id": "a56-4",
+        "en": "I like highway.",
+        "ko": "저는 고속도로를 좋아해요.",
+        "rom": "저는 고속도로를 좋아해요."
+      },
+      {
+        "id": "a56-5",
+        "en": "It is to suffer.",
+        "ko": "오늘은 고생해요.",
+        "rom": "오늘은 고생해요."
+      },
+      {
+        "id": "a56-6",
+        "en": "I break down every day.",
+        "ko": "저는 매일 고장아요.",
+        "rom": "저는 매일 고장아요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1098",
+        "v1099",
+        "v1100",
+        "v1101",
+        "v1102",
+        "v1103",
+        "v1104",
+        "v1105",
+        "v1106",
+        "v1107",
+        "v1108",
+        "v1109"
+      ],
+      "grammarIds": [
+        "g-jocha"
+      ]
+    }
+  },
+  {
+    "id": "a57",
+    "level": 3,
+    "title": "Unit 57",
+    "titleKo": "57과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a57-1",
+        "en": "There is alleyway.",
+        "ko": "골목길이 있어요.",
+        "rom": "골목길이 있어요."
+      },
+      {
+        "id": "a57-2",
+        "en": "I like valley.",
+        "ko": "저는 골짜기를 좋아해요.",
+        "rom": "저는 골짜기를 좋아해요."
+      },
+      {
+        "id": "a57-3",
+        "en": "There is bear.",
+        "ko": "곰이 있어요.",
+        "rom": "곰이 있어요."
+      },
+      {
+        "id": "a57-4",
+        "en": "I like multiplication.",
+        "ko": "저는 곱셈을 좋아해요.",
+        "rom": "저는 곱셈을 좋아해요."
+      },
+      {
+        "id": "a57-5",
+        "en": "There is everywhere.",
+        "ko": "곳곳이 있어요.",
+        "rom": "곳곳이 있어요."
+      },
+      {
+        "id": "a57-6",
+        "en": "I like spatial.",
+        "ko": "저는 공간적을 좋아해요.",
+        "rom": "저는 공간적을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1110",
+        "v1111",
+        "v1112",
+        "v1113",
+        "v1114",
+        "v1115",
+        "v1116",
+        "v1117",
+        "v1118",
+        "v1119",
+        "v1120",
+        "v1121"
+      ],
+      "grammarIds": [
+        "g-bakke"
+      ]
+    }
+  },
+  {
+    "id": "a58",
+    "level": 3,
+    "title": "Unit 58",
+    "titleKo": "58과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a58-1",
+        "en": "It is to construct.",
+        "ko": "오늘은 공사해요.",
+        "rom": "오늘은 공사해요."
+      },
+      {
+        "id": "a58-2",
+        "en": "It is to perform.",
+        "ko": "오늘은 공연해요.",
+        "rom": "오늘은 공연해요."
+      },
+      {
+        "id": "a58-3",
+        "en": "There is factory manager.",
+        "ko": "공장장이 있어요.",
+        "rom": "공장장이 있어요."
+      },
+      {
+        "id": "a58-4",
+        "en": "I like process.",
+        "ko": "저는 공정을 좋아해요.",
+        "rom": "저는 공정을 좋아해요."
+      },
+      {
+        "id": "a58-5",
+        "en": "There is public or air.",
+        "ko": "공중이 있어요.",
+        "rom": "공중이 있어요."
+      },
+      {
+        "id": "a58-6",
+        "en": "I like free of charge.",
+        "ko": "저는 공짜를 좋아해요.",
+        "rom": "저는 공짜를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1122",
+        "v1123",
+        "v1124",
+        "v1125",
+        "v1126",
+        "v1127",
+        "v1128",
+        "v1129",
+        "v1130",
+        "v1131",
+        "v1132",
+        "v1133"
+      ],
+      "grammarIds": [
+        "g-mankeum"
+      ]
+    }
+  },
+  {
+    "id": "a59",
+    "level": 3,
+    "title": "Unit 59",
+    "titleKo": "59과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a59-1",
+        "en": "There is tutoring.",
+        "ko": "과외가 있어요.",
+        "rom": "과외가 있어요."
+      },
+      {
+        "id": "a59-2",
+        "en": "I like exaggeration or manager.",
+        "ko": "저는 과장을 좋아해요.",
+        "rom": "저는 과장을 좋아해요."
+      },
+      {
+        "id": "a59-3",
+        "en": "There is assignment.",
+        "ko": "과제가 있어요.",
+        "rom": "과제가 있어요."
+      },
+      {
+        "id": "a59-4",
+        "en": "I like scientific.",
+        "ko": "저는 과학적을 좋아해요.",
+        "rom": "저는 과학적을 좋아해요."
+      },
+      {
+        "id": "a59-5",
+        "en": "There is audience.",
+        "ko": "관객이 있어요.",
+        "rom": "관객이 있어요."
+      },
+      {
+        "id": "a59-6",
+        "en": "I like related person.",
+        "ko": "저는 관계자를 좋아해요.",
+        "rom": "저는 관계자를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1134",
+        "v1135",
+        "v1136",
+        "v1137",
+        "v1138",
+        "v1139",
+        "v1140",
+        "v1141",
+        "v1142",
+        "v1143",
+        "v1144",
+        "v1145"
+      ],
+      "grammarIds": [
+        "g-cheoreom"
+      ]
+    }
+  },
+  {
+    "id": "a60",
+    "level": 3,
+    "title": "Unit 60",
+    "titleKo": "60과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a60-1",
+        "en": "It is to advertise.",
+        "ko": "오늘은 광고해요.",
+        "rom": "오늘은 광고해요."
+      },
+      {
+        "id": "a60-2",
+        "en": "I like plaza.",
+        "ko": "저는 광장을 좋아해요.",
+        "rom": "저는 광장을 좋아해요."
+      },
+      {
+        "id": "a60-3",
+        "en": "There is textbook-like.",
+        "ko": "교과서적이 있어요.",
+        "rom": "교과서적이 있어요."
+      },
+      {
+        "id": "a60-4",
+        "en": "I like exchange.",
+        "ko": "저는 교류를 좋아해요.",
+        "rom": "저는 교류를 좋아해요."
+      },
+      {
+        "id": "a60-5",
+        "en": "There is school gate.",
+        "ko": "교문이 있어요.",
+        "rom": "교문이 있어요."
+      },
+      {
+        "id": "a60-6",
+        "en": "I like teacher.",
+        "ko": "저는 교사를 좋아해요.",
+        "rom": "저는 교사를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1146",
+        "v1147",
+        "v1148",
+        "v1149",
+        "v1150",
+        "v1151",
+        "v1152",
+        "v1153",
+        "v1154",
+        "v1155",
+        "v1156",
+        "v1157"
+      ],
+      "grammarIds": [
+        "g-subakke"
+      ]
+    }
+  },
+  {
+    "id": "a61",
+    "level": 3,
+    "title": "Unit 61",
+    "titleKo": "61과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a61-1",
+        "en": "It is to exchange.",
+        "ko": "오늘은 교환해요.",
+        "rom": "오늘은 교환해요."
+      },
+      {
+        "id": "a61-2",
+        "en": "I like church building.",
+        "ko": "저는 교회당을 좋아해요.",
+        "rom": "저는 교회당을 좋아해요."
+      },
+      {
+        "id": "a61-3",
+        "en": "There is section.",
+        "ko": "구간이 있어요.",
+        "rom": "구간이 있어요."
+      },
+      {
+        "id": "a61-4",
+        "en": "I like sightseeing.",
+        "ko": "저는 구경을 좋아해요.",
+        "rom": "저는 구경을 좋아해요."
+      },
+      {
+        "id": "a61-5",
+        "en": "There is shoe polish.",
+        "ko": "구두약이 있어요.",
+        "rom": "구두약이 있어요."
+      },
+      {
+        "id": "a61-6",
+        "en": "I like overpass.",
+        "ko": "저는 구름다리를 좋아해요.",
+        "rom": "저는 구름다리를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1158",
+        "v1159",
+        "v1160",
+        "v1161",
+        "v1162",
+        "v1163",
+        "v1164",
+        "v1165",
+        "v1166",
+        "v1167",
+        "v1168",
+        "v1169"
+      ],
+      "grammarIds": [
+        "g-manhada"
+      ]
+    }
+  },
+  {
+    "id": "a62",
+    "level": 3,
+    "title": "Unit 62",
+    "titleKo": "62과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a62-1",
+        "en": "There is concrete.",
+        "ko": "구체적이 있어요.",
+        "rom": "구체적이 있어요."
+      },
+      {
+        "id": "a62-2",
+        "en": "I like nation.",
+        "ko": "저는 국가를 좋아해요.",
+        "rom": "저는 국가를 좋아해요."
+      },
+      {
+        "id": "a62-3",
+        "en": "There is border.",
+        "ko": "국경이 있어요.",
+        "rom": "국경이 있어요."
+      },
+      {
+        "id": "a62-4",
+        "en": "I like domestic flight.",
+        "ko": "저는 국내선을 좋아해요.",
+        "rom": "저는 국내선을 좋아해요."
+      },
+      {
+        "id": "a62-5",
+        "en": "There is national.",
+        "ko": "국립이 있어요.",
+        "rom": "국립이 있어요."
+      },
+      {
+        "id": "a62-6",
+        "en": "I like domestic product.",
+        "ko": "저는 국산을 좋아해요.",
+        "rom": "저는 국산을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1170",
+        "v1171",
+        "v1172",
+        "v1173",
+        "v1174",
+        "v1175",
+        "v1176",
+        "v1177",
+        "v1178",
+        "v1179",
+        "v1180",
+        "v1181"
+      ],
+      "grammarIds": [
+        "g-ryeogo"
+      ]
+    }
+  },
+  {
+    "id": "a63",
+    "level": 3,
+    "title": "Unit 63",
+    "titleKo": "63과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a63-1",
+        "en": "There is authority.",
+        "ko": "권위가 있어요.",
+        "rom": "권위가 있어요."
+      },
+      {
+        "id": "a63-2",
+        "en": "It is to recommend.",
+        "ko": "오늘은 권해요.",
+        "rom": "오늘은 권해요."
+      },
+      {
+        "id": "a63-3",
+        "en": "It is to be precious.",
+        "ko": "오늘은 귀중해요.",
+        "rom": "오늘은 귀중해요."
+      },
+      {
+        "id": "a63-4",
+        "en": "I like scale.",
+        "ko": "저는 규모를 좋아해요.",
+        "rom": "저는 규모를 좋아해요."
+      },
+      {
+        "id": "a63-5",
+        "en": "There is regulation.",
+        "ko": "규정이 있어요.",
+        "rom": "규정이 있어요."
+      },
+      {
+        "id": "a63-6",
+        "en": "I like regular.",
+        "ko": "저는 규칙적을 좋아해요.",
+        "rom": "저는 규칙적을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1182",
+        "v1183",
+        "v1184",
+        "v1185",
+        "v1186",
+        "v1187",
+        "v1188",
+        "v1189",
+        "v1190",
+        "v1191",
+        "v1192",
+        "v1193"
+      ],
+      "grammarIds": [
+        "g-passive"
+      ]
+    }
+  },
+  {
+    "id": "a64",
+    "level": 3,
+    "title": "Unit 64",
+    "titleKo": "64과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a64-1",
+        "en": "There is still.",
+        "ko": "그래도가 있어요.",
+        "rom": "그래도가 있어요."
+      },
+      {
+        "id": "a64-2",
+        "en": "I like perhaps because.",
+        "ko": "저는 그래서인지를 좋아해요.",
+        "rom": "저는 그래서인지를 좋아해요."
+      },
+      {
+        "id": "a64-3",
+        "en": "There is anyway.",
+        "ko": "그러나저러나가 있어요.",
+        "rom": "그러나저러나가 있어요."
+      },
+      {
+        "id": "a64-4",
+        "en": "I like so.",
+        "ko": "저는 그러니까를 좋아해요.",
+        "rom": "저는 그러니까를 좋아해요."
+      },
+      {
+        "id": "a64-5",
+        "en": "There is even so.",
+        "ko": "그런데도가 있어요.",
+        "rom": "그런데도가 있어요."
+      },
+      {
+        "id": "a64-6",
+        "en": "I like nevertheless.",
+        "ko": "저는 그럼에도를 좋아해요.",
+        "rom": "저는 그럼에도를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1194",
+        "v1195",
+        "v1196",
+        "v1197",
+        "v1198",
+        "v1199",
+        "v1200",
+        "v1201",
+        "v1202",
+        "v1203",
+        "v1204",
+        "v1205"
+      ],
+      "grammarIds": [
+        "g-causative"
+      ]
+    }
+  },
+  {
+    "id": "a65",
+    "level": 3,
+    "title": "Unit 65",
+    "titleKo": "65과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a65-1",
+        "en": "There is theater district.",
+        "ko": "극장가가 있어요.",
+        "rom": "극장가가 있어요."
+      },
+      {
+        "id": "a65-2",
+        "en": "I like basis.",
+        "ko": "저는 근거를 좋아해요.",
+        "rom": "저는 근거를 좋아해요."
+      },
+      {
+        "id": "a65-3",
+        "en": "There is outskirts.",
+        "ko": "근교가 있어요.",
+        "rom": "근교가 있어요."
+      },
+      {
+        "id": "a65-4",
+        "en": "I like modern era.",
+        "ko": "저는 근대를 좋아해요.",
+        "rom": "저는 근대를 좋아해요."
+      },
+      {
+        "id": "a65-5",
+        "en": "There is labor.",
+        "ko": "근로가 있어요.",
+        "rom": "근로가 있어요."
+      },
+      {
+        "id": "a65-6",
+        "en": "I like duty.",
+        "ko": "저는 근무를 좋아해요.",
+        "rom": "저는 근무를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1206",
+        "v1207",
+        "v1208",
+        "v1209",
+        "v1210",
+        "v1211",
+        "v1212",
+        "v1213",
+        "v1214",
+        "v1215",
+        "v1216",
+        "v1217"
+      ],
+      "grammarIds": [
+        "g-indirect-q"
+      ]
+    }
+  },
+  {
+    "id": "a66",
+    "level": 3,
+    "title": "Unit 66",
+    "titleKo": "66과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a66-1",
+        "en": "There is finance.",
+        "ko": "금융이 있어요.",
+        "rom": "금융이 있어요."
+      },
+      {
+        "id": "a66-2",
+        "en": "I like prohibition.",
+        "ko": "저는 금지를 좋아해요.",
+        "rom": "저는 금지를 좋아해요."
+      },
+      {
+        "id": "a66-3",
+        "en": "It is to be sudden.",
+        "ko": "오늘은 급격해요.",
+        "rom": "오늘은 급격해요."
+      },
+      {
+        "id": "a66-4",
+        "en": "I like school meal.",
+        "ko": "저는 급식을 좋아해요.",
+        "rom": "저는 급식을 좋아해요."
+      },
+      {
+        "id": "a66-5",
+        "en": "There is sharp increase.",
+        "ko": "급증이 있어요.",
+        "rom": "급증이 있어요."
+      },
+      {
+        "id": "a66-6",
+        "en": "I like mechanical.",
+        "ko": "저는 기계적을 좋아해요.",
+        "rom": "저는 기계적을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1218",
+        "v1219",
+        "v1220",
+        "v1221",
+        "v1222",
+        "v1223",
+        "v1224",
+        "v1225",
+        "v1226",
+        "v1227",
+        "v1228",
+        "v1229"
+      ],
+      "grammarIds": [
+        "g-indirect-cmd"
+      ]
+    }
+  },
+  {
+    "id": "a67",
+    "level": 3,
+    "title": "Unit 67",
+    "titleKo": "67과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a67-1",
+        "en": "There is news article.",
+        "ko": "기사문이 있어요.",
+        "rom": "기사문이 있어요."
+      },
+      {
+        "id": "a67-2",
+        "en": "I like technician.",
+        "ko": "저는 기술자를 좋아해요.",
+        "rom": "저는 기술자를 좋아해요."
+      },
+      {
+        "id": "a67-3",
+        "en": "There is company.",
+        "ko": "기업이 있어요.",
+        "rom": "기업이 있어요."
+      },
+      {
+        "id": "a67-4",
+        "en": "I like temperature.",
+        "ko": "저는 기온을 좋아해요.",
+        "rom": "저는 기온을 좋아해요."
+      },
+      {
+        "id": "a67-5",
+        "en": "There is origin.",
+        "ko": "기원이 있어요.",
+        "rom": "기원이 있어요."
+      },
+      {
+        "id": "a67-6",
+        "en": "I like press conference.",
+        "ko": "저는 기자회견을 좋아해요.",
+        "rom": "저는 기자회견을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1230",
+        "v1231",
+        "v1232",
+        "v1233",
+        "v1234",
+        "v1235",
+        "v1236",
+        "v1237",
+        "v1238",
+        "v1239",
+        "v1240",
+        "v1241"
+      ],
+      "grammarIds": [
+        "g-nominal"
+      ]
+    }
+  },
+  {
+    "id": "a68",
+    "level": 3,
+    "title": "Unit 68",
+    "titleKo": "68과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a68-1",
+        "en": "It is to be nervous.",
+        "ko": "오늘은 긴장해요.",
+        "rom": "오늘은 긴장해요."
+      },
+      {
+        "id": "a68-2",
+        "en": "I like street.",
+        "ko": "저는 길거리를 좋아해요.",
+        "rom": "저는 길거리를 좋아해요."
+      },
+      {
+        "id": "a68-3",
+        "en": "There is roadside.",
+        "ko": "길가가 있어요.",
+        "rom": "길가가 있어요."
+      },
+      {
+        "id": "a68-4",
+        "en": "I like kimchi fridge.",
+        "ko": "저는 김치냉장고를 좋아해요.",
+        "rom": "저는 김치냉장고를 좋아해요."
+      },
+      {
+        "id": "a68-5",
+        "en": "There is crow.",
+        "ko": "까마귀가 있어요.",
+        "rom": "까마귀가 있어요."
+      },
+      {
+        "id": "a68-6",
+        "en": "I like magpie.",
+        "ko": "저는 까치를 좋아해요.",
+        "rom": "저는 까치를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1242",
+        "v1243",
+        "v1244",
+        "v1245",
+        "v1246",
+        "v1247",
+        "v1248",
+        "v1249",
+        "v1250",
+        "v1251",
+        "v1252",
+        "v1253"
+      ],
+      "grammarIds": [
+        "g-eunda"
+      ]
+    }
+  },
+  {
+    "id": "a69",
+    "level": 3,
+    "title": "Unit 69",
+    "titleKo": "69과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a69-1",
+        "en": "There is petal.",
+        "ko": "꽃잎이 있어요.",
+        "rom": "꽃잎이 있어요."
+      },
+      {
+        "id": "a69-2",
+        "en": "I like feigned illness.",
+        "ko": "저는 꾀병을 좋아해요.",
+        "rom": "저는 꾀병을 좋아해요."
+      },
+      {
+        "id": "a69-3",
+        "en": "It is to be steady.",
+        "ko": "오늘은 꾸준해요.",
+        "rom": "오늘은 꾸준해요."
+      },
+      {
+        "id": "a69-4",
+        "en": "I dream every day.",
+        "ko": "저는 매일 꿈워요.",
+        "rom": "저는 매일 꿈워요."
+      },
+      {
+        "id": "a69-5",
+        "en": "There is string.",
+        "ko": "끈이 있어요.",
+        "rom": "끈이 있어요."
+      },
+      {
+        "id": "a69-6",
+        "en": "I pull every day.",
+        "ko": "저는 매일 어요.",
+        "rom": "저는 매일 어요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1254",
+        "v1255",
+        "v1256",
+        "v1257",
+        "v1258",
+        "v1259",
+        "v1260",
+        "v1261",
+        "v1262",
+        "v1263",
+        "v1264",
+        "v1265"
+      ],
+      "grammarIds": [
+        "g-deut"
+      ]
+    }
+  },
+  {
+    "id": "a70",
+    "level": 3,
+    "title": "Unit 70",
+    "titleKo": "70과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a70-1",
+        "en": "There is angler.",
+        "ko": "낚시꾼이 있어요.",
+        "rom": "낚시꾼이 있어요."
+      },
+      {
+        "id": "a70-2",
+        "en": "I like stove.",
+        "ko": "저는 난로를 좋아해요.",
+        "rom": "저는 난로를 좋아해요."
+      },
+      {
+        "id": "a70-3",
+        "en": "There is wing.",
+        "ko": "날개가 있어요.",
+        "rom": "날개가 있어요."
+      },
+      {
+        "id": "a70-4",
+        "en": "I like weather forecast.",
+        "ko": "저는 날씨예보를 좋아해요.",
+        "rom": "저는 날씨예보를 좋아해요."
+      },
+      {
+        "id": "a70-5",
+        "en": "I fly away every day.",
+        "ko": "저는 매일 날아아요.",
+        "rom": "저는 매일 날아아요."
+      },
+      {
+        "id": "a70-6",
+        "en": "I like everyone.",
+        "ko": "저는 남녀노소를 좋아해요.",
+        "rom": "저는 남녀노소를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1266",
+        "v1267",
+        "v1268",
+        "v1269",
+        "v1270",
+        "v1271",
+        "v1272",
+        "v1273",
+        "v1274",
+        "v1275",
+        "v1276",
+        "v1277"
+      ],
+      "grammarIds": [
+        "g-tende"
+      ]
+    }
+  },
+  {
+    "id": "a71",
+    "level": 3,
+    "title": "Unit 71",
+    "titleKo": "71과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a71-1",
+        "en": "I come down every day.",
+        "ko": "저는 매일 내려와요.",
+        "rom": "저는 매일 내려와요."
+      },
+      {
+        "id": "a71-2",
+        "en": "I like inland.",
+        "ko": "저는 내륙을 좋아해요.",
+        "rom": "저는 내륙을 좋아해요."
+      },
+      {
+        "id": "a71-3",
+        "en": "There is inner side.",
+        "ko": "내면이 있어요.",
+        "rom": "내면이 있어요."
+      },
+      {
+        "id": "a71-4",
+        "en": "I like introverted.",
+        "ko": "저는 내성적을 좋아해요.",
+        "rom": "저는 내성적을 좋아해요."
+      },
+      {
+        "id": "a71-5",
+        "en": "There is contents.",
+        "ko": "내용물이 있어요.",
+        "rom": "내용물이 있어요."
+      },
+      {
+        "id": "a71-6",
+        "en": "I like tomorrow or the day after.",
+        "ko": "저는 내일모레를 좋아해요.",
+        "rom": "저는 내일모레를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1278",
+        "v1279",
+        "v1280",
+        "v1281",
+        "v1282",
+        "v1283",
+        "v1284",
+        "v1285",
+        "v1286",
+        "v1287",
+        "v1288",
+        "v1289"
+      ],
+      "grammarIds": [
+        "g-eul-geot"
+      ]
+    }
+  },
+  {
+    "id": "a72",
+    "level": 3,
+    "title": "Unit 72",
+    "titleKo": "72과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a72-1",
+        "en": "I widen every day.",
+        "ko": "저는 매일 넓여요.",
+        "rom": "저는 매일 넓여요."
+      },
+      {
+        "id": "a72-2",
+        "en": "I hand over every day.",
+        "ko": "저는 매일 넘겨워요.",
+        "rom": "저는 매일 넘겨워요."
+      },
+      {
+        "id": "a72-3",
+        "en": "I overflow every day.",
+        "ko": "저는 매일 넘여요.",
+        "rom": "저는 매일 넘여요."
+      },
+      {
+        "id": "a72-4",
+        "en": "I like four-way intersection.",
+        "ko": "저는 네거리를 좋아해요.",
+        "rom": "저는 네거리를 좋아해요."
+      },
+      {
+        "id": "a72-5",
+        "en": "There is tie pin.",
+        "ko": "넥타이핀이 있어요.",
+        "rom": "넥타이핀이 있어요."
+      },
+      {
+        "id": "a72-6",
+        "en": "I like labor.",
+        "ko": "저는 노동을 좋아해요.",
+        "rom": "저는 노동을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1290",
+        "v1291",
+        "v1292",
+        "v1293",
+        "v1294",
+        "v1295",
+        "v1296",
+        "v1297",
+        "v1298",
+        "v1299",
+        "v1300",
+        "v1301"
+      ],
+      "grammarIds": [
+        "g-jamkkan"
+      ]
+    }
+  },
+  {
+    "id": "a73",
+    "level": 3,
+    "title": "Unit 73",
+    "titleKo": "73과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a73-1",
+        "en": "There is collection of papers.",
+        "ko": "논문집이 있어요.",
+        "rom": "논문집이 있어요."
+      },
+      {
+        "id": "a73-2",
+        "en": "I like surprise.",
+        "ko": "저는 놀람을 좋아해요.",
+        "rom": "저는 놀람을 좋아해요."
+      },
+      {
+        "id": "a73-3",
+        "en": "There is playground.",
+        "ko": "놀이터가 있어요.",
+        "rom": "놀이터가 있어요."
+      },
+      {
+        "id": "a73-4",
+        "en": "I like farm product.",
+        "ko": "저는 농산물을 좋아해요.",
+        "rom": "저는 농산물을 좋아해요."
+      },
+      {
+        "id": "a73-5",
+        "en": "I raise every day.",
+        "ko": "저는 매일 높여요.",
+        "rom": "저는 매일 높여요."
+      },
+      {
+        "id": "a73-6",
+        "en": "I be placed every day.",
+        "ko": "저는 매일 놓여요.",
+        "rom": "저는 매일 놓여요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1302",
+        "v1303",
+        "v1304",
+        "v1305",
+        "v1306",
+        "v1307",
+        "v1308",
+        "v1309",
+        "v1310",
+        "v1311",
+        "v1312",
+        "v1313"
+      ],
+      "grammarIds": [
+        "g-giro"
+      ]
+    }
+  },
+  {
+    "id": "a74",
+    "level": 3,
+    "title": "Unit 74",
+    "titleKo": "74과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a74-1",
+        "en": "It is to be greasy.",
+        "ko": "오늘은 느끼해요.",
+        "rom": "오늘은 느끼해요."
+      },
+      {
+        "id": "a74-2",
+        "en": "I increase every day.",
+        "ko": "저는 매일 늘여요.",
+        "rom": "저는 매일 늘여요."
+      },
+      {
+        "id": "a74-3",
+        "en": "I grow old every day.",
+        "ko": "저는 매일 어요.",
+        "rom": "저는 매일 어요."
+      },
+      {
+        "id": "a74-4",
+        "en": "I like virtual reality.",
+        "ko": "저는 가상현실을 좋아해요.",
+        "rom": "저는 가상현실을 좋아해요."
+      },
+      {
+        "id": "a74-5",
+        "en": "There is pop music scene.",
+        "ko": "가요계가 있어요.",
+        "rom": "가요계가 있어요."
+      },
+      {
+        "id": "a74-6",
+        "en": "I like weighting.",
+        "ko": "저는 가중을 좋아해요.",
+        "rom": "저는 가중을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1314",
+        "v1315",
+        "v1316",
+        "v1317",
+        "v1318",
+        "v1319",
+        "v1320",
+        "v1321",
+        "v1322",
+        "v1323",
+        "v1324",
+        "v1325"
+      ],
+      "grammarIds": [
+        "g-ppun"
+      ]
+    }
+  },
+  {
+    "id": "a75",
+    "level": 4,
+    "title": "Unit 75",
+    "titleKo": "75과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a75-1",
+        "en": "It is to conflict.",
+        "ko": "오늘은 갈등해요.",
+        "rom": "오늘은 갈등해요."
+      },
+      {
+        "id": "a75-2",
+        "en": "It is to be moved.",
+        "ko": "오늘은 감동해요.",
+        "rom": "오늘은 감동해요."
+      },
+      {
+        "id": "a75-3",
+        "en": "There is reduction.",
+        "ko": "감량이 있어요.",
+        "rom": "감량이 있어요."
+      },
+      {
+        "id": "a75-4",
+        "en": "I like review essay.",
+        "ko": "저는 감상문을 좋아해요.",
+        "rom": "저는 감상문을 좋아해요."
+      },
+      {
+        "id": "a75-5",
+        "en": "There is prison life.",
+        "ko": "감옥생활이 있어요.",
+        "rom": "감옥생활이 있어요."
+      },
+      {
+        "id": "a75-6",
+        "en": "I like emotional labor.",
+        "ko": "저는 감정노동을 좋아해요.",
+        "rom": "저는 감정노동을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1326",
+        "v1327",
+        "v1328",
+        "v1329",
+        "v1330",
+        "v1331",
+        "v1332",
+        "v1333",
+        "v1334",
+        "v1335",
+        "v1336",
+        "v1337"
+      ],
+      "grammarIds": [
+        "g-myeon-formal"
+      ]
+    }
+  },
+  {
+    "id": "a76",
+    "level": 4,
+    "title": "Unit 76",
+    "titleKo": "76과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a76-1",
+        "en": "It is to improve.",
+        "ko": "오늘은 개선해요.",
+        "rom": "오늘은 개선해요."
+      },
+      {
+        "id": "a76-2",
+        "en": "I like individualism.",
+        "ko": "저는 개인주의를 좋아해요.",
+        "rom": "저는 개인주의를 좋아해요."
+      },
+      {
+        "id": "a76-3",
+        "en": "There is objective.",
+        "ko": "객관적이 있어요.",
+        "rom": "객관적이 있어요."
+      },
+      {
+        "id": "a76-4",
+        "en": "I like large corporation.",
+        "ko": "저는 거대기업을 좋아해요.",
+        "rom": "저는 거대기업을 좋아해요."
+      },
+      {
+        "id": "a76-5",
+        "en": "It is to be refused.",
+        "ko": "오늘은 거절당해요.",
+        "rom": "오늘은 거절당해요."
+      },
+      {
+        "id": "a76-6",
+        "en": "I like bubble economy.",
+        "ko": "저는 거품경제를 좋아해요.",
+        "rom": "저는 거품경제를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1338",
+        "v1339",
+        "v1340",
+        "v1341",
+        "v1342",
+        "v1343",
+        "v1344",
+        "v1345",
+        "v1346",
+        "v1347",
+        "v1348",
+        "v1349"
+      ],
+      "grammarIds": [
+        "g-aseo-formal"
+      ]
+    }
+  },
+  {
+    "id": "a77",
+    "level": 4,
+    "title": "Unit 77",
+    "titleKo": "77과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a77-1",
+        "en": "It is to review.",
+        "ko": "오늘은 검토해요.",
+        "rom": "오늘은 검토해요."
+      },
+      {
+        "id": "a77-2",
+        "en": "I like posted item.",
+        "ko": "저는 게시물을 좋아해요.",
+        "rom": "저는 게시물을 좋아해요."
+      },
+      {
+        "id": "a77-3",
+        "en": "There is barely.",
+        "ko": "겨우겨우가 있어요.",
+        "rom": "겨우겨우가 있어요."
+      },
+      {
+        "id": "a77-4",
+        "en": "I like outcome.",
+        "ko": "저는 결과물을 좋아해요.",
+        "rom": "저는 결과물을 좋아해요."
+      },
+      {
+        "id": "a77-5",
+        "en": "I conclude every day.",
+        "ko": "저는 매일 결론짓어요.",
+        "rom": "저는 매일 결론짓어요."
+      },
+      {
+        "id": "a77-6",
+        "en": "It is to be absent.",
+        "ko": "오늘은 결석해요.",
+        "rom": "오늘은 결석해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1350",
+        "v1351",
+        "v1352",
+        "v1353",
+        "v1354",
+        "v1355",
+        "v1356",
+        "v1357",
+        "v1358",
+        "v1359",
+        "v1360",
+        "v1361"
+      ],
+      "grammarIds": [
+        "g-boda"
+      ]
+    }
+  },
+  {
+    "id": "a78",
+    "level": 4,
+    "title": "Unit 78",
+    "titleKo": "78과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a78-1",
+        "en": "There is experienced hire.",
+        "ko": "경력직이 있어요.",
+        "rom": "경력직이 있어요."
+      },
+      {
+        "id": "a78-2",
+        "en": "I like security guard.",
+        "ko": "저는 경비원을 좋아해요.",
+        "rom": "저는 경비원을 좋아해요."
+      },
+      {
+        "id": "a78-3",
+        "en": "There is business administration.",
+        "ko": "경영학이 있어요.",
+        "rom": "경영학이 있어요."
+      },
+      {
+        "id": "a78-4",
+        "en": "I like number of cases.",
+        "ko": "저는 경우의수를 좋아해요.",
+        "rom": "저는 경우의수를 좋아해요."
+      },
+      {
+        "id": "a78-5",
+        "en": "There is competitiveness.",
+        "ko": "경쟁력이 있어요.",
+        "rom": "경쟁력이 있어요."
+      },
+      {
+        "id": "a78-6",
+        "en": "I like economic growth.",
+        "ko": "저는 경제성장을 좋아해요.",
+        "rom": "저는 경제성장을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1362",
+        "v1363",
+        "v1364",
+        "v1365",
+        "v1366",
+        "v1367",
+        "v1368",
+        "v1369",
+        "v1370",
+        "v1371",
+        "v1372",
+        "v1373"
+      ],
+      "grammarIds": [
+        "g-dorok2"
+      ]
+    }
+  },
+  {
+    "id": "a79",
+    "level": 4,
+    "title": "Unit 79",
+    "titleKo": "79과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a79-1",
+        "en": "There is written plan.",
+        "ko": "계획서가 있어요.",
+        "rom": "계획서가 있어요."
+      },
+      {
+        "id": "a79-2",
+        "en": "I like customer satisfaction.",
+        "ko": "저는 고객만족을 좋아해요.",
+        "rom": "저는 고객만족을 좋아해요."
+      },
+      {
+        "id": "a79-3",
+        "en": "It is to be luxurious.",
+        "ko": "오늘은 고급스럽어요.",
+        "rom": "오늘은 고급스럽어요."
+      },
+      {
+        "id": "a79-4",
+        "en": "I like palace tour.",
+        "ko": "저는 고궁투어를 좋아해요.",
+        "rom": "저는 고궁투어를 좋아해요."
+      },
+      {
+        "id": "a79-5",
+        "en": "There is highway network.",
+        "ko": "고속도로망이 있어요.",
+        "rom": "고속도로망이 있어요."
+      },
+      {
+        "id": "a79-6",
+        "en": "I like story of hardship.",
+        "ko": "저는 고생담을 좋아해요.",
+        "rom": "저는 고생담을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1374",
+        "v1375",
+        "v1376",
+        "v1377",
+        "v1378",
+        "v1379",
+        "v1380",
+        "v1381",
+        "v1382",
+        "v1383",
+        "v1384",
+        "v1385"
+      ],
+      "grammarIds": [
+        "g-ieyo"
+      ]
+    }
+  },
+  {
+    "id": "a80",
+    "level": 4,
+    "title": "Unit 80",
+    "titleKo": "80과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a80-1",
+        "en": "It is to make public.",
+        "ko": "오늘은 공개해요.",
+        "rom": "오늘은 공개해요."
+      },
+      {
+        "id": "a80-2",
+        "en": "It is to attack.",
+        "ko": "오늘은 공격해요.",
+        "rom": "오늘은 공격해요."
+      },
+      {
+        "id": "a80-3",
+        "en": "There is public institution.",
+        "ko": "공공기관이 있어요.",
+        "rom": "공공기관이 있어요."
+      },
+      {
+        "id": "a80-4",
+        "en": "It is to supply.",
+        "ko": "오늘은 공급해요.",
+        "rom": "오늘은 공급해요."
+      },
+      {
+        "id": "a80-5",
+        "en": "There is communal living.",
+        "ko": "공동생활이 있어요.",
+        "rom": "공동생활이 있어요."
+      },
+      {
+        "id": "a80-6",
+        "en": "I like civil service exam.",
+        "ko": "저는 공무원시험을 좋아해요.",
+        "rom": "저는 공무원시험을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1386",
+        "v1387",
+        "v1388",
+        "v1389",
+        "v1390",
+        "v1391",
+        "v1392",
+        "v1393",
+        "v1394",
+        "v1395",
+        "v1396",
+        "v1397"
+      ],
+      "grammarIds": [
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "a81",
+    "level": 4,
+    "title": "Unit 81",
+    "titleKo": "81과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a81-1",
+        "en": "There is orientation to the past.",
+        "ko": "과거지향이 있어요.",
+        "rom": "과거지향이 있어요."
+      },
+      {
+        "id": "a81-2",
+        "en": "I like death from overwork.",
+        "ko": "저는 과로사를 좋아해요.",
+        "rom": "저는 과로사를 좋아해요."
+      },
+      {
+        "id": "a81-3",
+        "en": "There is overconsumption problem.",
+        "ko": "과소비문제가 있어요.",
+        "rom": "과소비문제가 있어요."
+      },
+      {
+        "id": "a81-4",
+        "en": "I like tutoring fee.",
+        "ko": "저는 과외비를 좋아해요.",
+        "rom": "저는 과외비를 좋아해요."
+      },
+      {
+        "id": "a81-5",
+        "en": "There is exaggerated advertising.",
+        "ko": "과장광고가 있어요.",
+        "rom": "과장광고가 있어요."
+      },
+      {
+        "id": "a81-6",
+        "en": "I like assignment work.",
+        "ko": "저는 과제물을 좋아해요.",
+        "rom": "저는 과제물을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1398",
+        "v1399",
+        "v1400",
+        "v1401",
+        "v1402",
+        "v1403",
+        "v1404",
+        "v1405",
+        "v1406",
+        "v1407",
+        "v1408",
+        "v1409"
+      ],
+      "grammarIds": [
+        "g-eun"
+      ]
+    }
+  },
+  {
+    "id": "a82",
+    "level": 4,
+    "title": "Unit 82",
+    "titleKo": "82과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a82-1",
+        "en": "There is manager.",
+        "ko": "관리자가 있어요.",
+        "rom": "관리자가 있어요."
+      },
+      {
+        "id": "a82-2",
+        "en": "I like field of interest.",
+        "ko": "저는 관심분야를 좋아해요.",
+        "rom": "저는 관심분야를 좋아해요."
+      },
+      {
+        "id": "a82-3",
+        "en": "There is difference of viewpoint.",
+        "ko": "관점차이가 있어요.",
+        "rom": "관점차이가 있어요."
+      },
+      {
+        "id": "a82-4",
+        "en": "I like advertising cost.",
+        "ko": "저는 광고비를 좋아해요.",
+        "rom": "저는 광고비를 좋아해요."
+      },
+      {
+        "id": "a82-5",
+        "en": "There is plaza culture.",
+        "ko": "광장문화가 있어요.",
+        "rom": "광장문화가 있어요."
+      },
+      {
+        "id": "a82-6",
+        "en": "I like textbook content.",
+        "ko": "저는 교과서내용을 좋아해요.",
+        "rom": "저는 교과서내용을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1410",
+        "v1411",
+        "v1412",
+        "v1413",
+        "v1414",
+        "v1415",
+        "v1416",
+        "v1417",
+        "v1418",
+        "v1419",
+        "v1420",
+        "v1421"
+      ],
+      "grammarIds": [
+        "g-iga"
+      ]
+    }
+  },
+  {
+    "id": "a83",
+    "level": 4,
+    "title": "Unit 83",
+    "titleKo": "83과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a83-1",
+        "en": "It is to replace.",
+        "ko": "오늘은 교체해요.",
+        "rom": "오늘은 교체해요."
+      },
+      {
+        "id": "a83-2",
+        "en": "I like traffic accident.",
+        "ko": "저는 교통사고를 좋아해요.",
+        "rom": "저는 교통사고를 좋아해요."
+      },
+      {
+        "id": "a83-3",
+        "en": "There is exchange student.",
+        "ko": "교환학생이 있어요.",
+        "rom": "교환학생이 있어요."
+      },
+      {
+        "id": "a83-4",
+        "en": "I like section repeat.",
+        "ko": "저는 구간반복을 좋아해요.",
+        "rom": "저는 구간반복을 좋아해요."
+      },
+      {
+        "id": "a83-5",
+        "en": "It is to look around.",
+        "ko": "오늘은 구경해요.",
+        "rom": "오늘은 구경해요."
+      },
+      {
+        "id": "a83-6",
+        "en": "I like cloud cover.",
+        "ko": "저는 구름양을 좋아해요.",
+        "rom": "저는 구름양을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1422",
+        "v1423",
+        "v1424",
+        "v1425",
+        "v1426",
+        "v1427",
+        "v1428",
+        "v1429",
+        "v1430",
+        "v1431",
+        "v1432",
+        "v1433"
+      ],
+      "grammarIds": [
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "a84",
+    "level": 4,
+    "title": "Unit 84",
+    "titleKo": "84과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a84-1",
+        "en": "There is slogan or relief.",
+        "ko": "구호가 있어요.",
+        "rom": "구호가 있어요."
+      },
+      {
+        "id": "a84-2",
+        "en": "I like state institution.",
+        "ko": "저는 국가기관을 좋아해요.",
+        "rom": "저는 국가기관을 좋아해요."
+      },
+      {
+        "id": "a84-3",
+        "en": "There is national holiday.",
+        "ko": "국경일이 있어요.",
+        "rom": "국경일이 있어요."
+      },
+      {
+        "id": "a84-4",
+        "en": "I like gross domestic product.",
+        "ko": "저는 국내총생산을 좋아해요.",
+        "rom": "저는 국내총생산을 좋아해요."
+      },
+      {
+        "id": "a84-5",
+        "en": "There is national university.",
+        "ko": "국립대학이 있어요.",
+        "rom": "국립대학이 있어요."
+      },
+      {
+        "id": "a84-6",
+        "en": "I like domestic goods.",
+        "ko": "저는 국산품을 좋아해요.",
+        "rom": "저는 국산품을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1434",
+        "v1435",
+        "v1436",
+        "v1437",
+        "v1438",
+        "v1439",
+        "v1440",
+        "v1441",
+        "v1442",
+        "v1443",
+        "v1444",
+        "v1445"
+      ],
+      "grammarIds": [
+        "g-e"
+      ]
+    }
+  },
+  {
+    "id": "a85",
+    "level": 4,
+    "title": "Unit 85",
+    "titleKo": "85과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a85-1",
+        "en": "It is to encourage.",
+        "ko": "오늘은 권장해요.",
+        "rom": "오늘은 권장해요."
+      },
+      {
+        "id": "a85-2",
+        "en": "I like valuables.",
+        "ko": "저는 귀중품을 좋아해요.",
+        "rom": "저는 귀중품을 좋아해요."
+      },
+      {
+        "id": "a85-3",
+        "en": "It is to regulate.",
+        "ko": "오늘은 규정해요.",
+        "rom": "오늘은 규정해요."
+      },
+      {
+        "id": "a85-4",
+        "en": "I like sense of balance.",
+        "ko": "저는 균형감각을 좋아해요.",
+        "rom": "저는 균형감각을 좋아해요."
+      },
+      {
+        "id": "a85-5",
+        "en": "There is graphic design.",
+        "ko": "그래픽디자인이 있어요.",
+        "rom": "그래픽디자인이 있어요."
+      },
+      {
+        "id": "a85-6",
+        "en": "I like nevertheless.",
+        "ko": "저는 그럼에도불구하고를 좋아해요.",
+        "rom": "저는 그럼에도불구하고를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1446",
+        "v1447",
+        "v1448",
+        "v1449",
+        "v1450",
+        "v1451",
+        "v1452",
+        "v1453",
+        "v1454",
+        "v1455",
+        "v1456",
+        "v1457"
+      ],
+      "grammarIds": [
+        "g-eseo"
+      ]
+    }
+  },
+  {
+    "id": "a86",
+    "level": 4,
+    "title": "Unit 86",
+    "titleKo": "86과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a86-1",
+        "en": "There is muscle pain.",
+        "ko": "근육통이 있어요.",
+        "rom": "근육통이 있어요."
+      },
+      {
+        "id": "a86-2",
+        "en": "I like writing.",
+        "ko": "저는 글쓰기를 좋아해요.",
+        "rom": "저는 글쓰기를 좋아해요."
+      },
+      {
+        "id": "a86-3",
+        "en": "There is gold medal range.",
+        "ko": "금메달권이 있어요.",
+        "rom": "금메달권이 있어요."
+      },
+      {
+        "id": "a86-4",
+        "en": "I like difference in amount.",
+        "ko": "저는 금액차이를 좋아해요.",
+        "rom": "저는 금액차이를 좋아해요."
+      },
+      {
+        "id": "a86-5",
+        "en": "There is no smoking zone.",
+        "ko": "금연구역이 있어요.",
+        "rom": "금연구역이 있어요."
+      },
+      {
+        "id": "a86-6",
+        "en": "I like financial crisis.",
+        "ko": "저는 금융위기를 좋아해요.",
+        "rom": "저는 금융위기를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1458",
+        "v1459",
+        "v1460",
+        "v1461",
+        "v1462",
+        "v1463",
+        "v1464",
+        "v1465",
+        "v1466",
+        "v1467",
+        "v1468",
+        "v1469"
+      ],
+      "grammarIds": [
+        "g-do"
+      ]
+    }
+  },
+  {
+    "id": "a87",
+    "level": 4,
+    "title": "Unit 87",
+    "titleKo": "87과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a87-1",
+        "en": "There is commemoration.",
+        "ko": "기념식이 있어요.",
+        "rom": "기념식이 있어요."
+      },
+      {
+        "id": "a87-2",
+        "en": "I like functionality.",
+        "ko": "저는 기능성을 좋아해요.",
+        "rom": "저는 기능성을 좋아해요."
+      },
+      {
+        "id": "a87-3",
+        "en": "It is to record.",
+        "ko": "오늘은 기록해요.",
+        "rom": "오늘은 기록해요."
+      },
+      {
+        "id": "a87-4",
+        "en": "I like basic rights.",
+        "ko": "저는 기본권을 좋아해요.",
+        "rom": "저는 기본권을 좋아해요."
+      },
+      {
+        "id": "a87-5",
+        "en": "There is change of mood.",
+        "ko": "기분전환이 있어요.",
+        "rom": "기분전환이 있어요."
+      },
+      {
+        "id": "a87-6",
+        "en": "I like article writing.",
+        "ko": "저는 기사작성을 좋아해요.",
+        "rom": "저는 기사작성을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1470",
+        "v1471",
+        "v1472",
+        "v1473",
+        "v1474",
+        "v1475",
+        "v1476",
+        "v1477",
+        "v1478",
+        "v1479",
+        "v1480",
+        "v1481"
+      ],
+      "grammarIds": [
+        "g-an"
+      ]
+    }
+  },
+  {
+    "id": "a88",
+    "level": 4,
+    "title": "Unit 88",
+    "titleKo": "88과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a88-1",
+        "en": "There is reference point.",
+        "ko": "기준점이 있어요.",
+        "rom": "기준점이 있어요."
+      },
+      {
+        "id": "a88-2",
+        "en": "I like basic livelihood.",
+        "ko": "저는 기초생활을 좋아해요.",
+        "rom": "저는 기초생활을 좋아해요."
+      },
+      {
+        "id": "a88-3",
+        "en": "There is opportunity cost.",
+        "ko": "기회비용이 있어요.",
+        "rom": "기회비용이 있어요."
+      },
+      {
+        "id": "a88-4",
+        "en": "I like climate change.",
+        "ko": "저는 기후변화를 좋아해요.",
+        "rom": "저는 기후변화를 좋아해요."
+      },
+      {
+        "id": "a88-5",
+        "en": "There is emergency meeting.",
+        "ko": "긴급회의가 있어요.",
+        "rom": "긴급회의가 있어요."
+      },
+      {
+        "id": "a88-6",
+        "en": "I like sense of tension.",
+        "ko": "저는 긴장감을 좋아해요.",
+        "rom": "저는 긴장감을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1482",
+        "v1483",
+        "v1484",
+        "v1485",
+        "v1486",
+        "v1487",
+        "v1488",
+        "v1489",
+        "v1490",
+        "v1491",
+        "v1492",
+        "v1493"
+      ],
+      "grammarIds": [
+        "g-mot"
+      ]
+    }
+  },
+  {
+    "id": "a89",
+    "level": 4,
+    "title": "Unit 89",
+    "titleKo": "89과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a89-1",
+        "en": "There is pollen.",
+        "ko": "꽃가루가 있어요.",
+        "rom": "꽃가루가 있어요."
+      },
+      {
+        "id": "a89-2",
+        "en": "I like steadily.",
+        "ko": "저는 꾸준히를 좋아해요.",
+        "rom": "저는 꾸준히를 좋아해요."
+      },
+      {
+        "id": "a89-3",
+        "en": "There is inside a dream.",
+        "ko": "꿈속이 있어요.",
+        "rom": "꿈속이 있어요."
+      },
+      {
+        "id": "a89-4",
+        "en": "I like persistence.",
+        "ko": "저는 끈기를 좋아해요.",
+        "rom": "저는 끈기를 좋아해요."
+      },
+      {
+        "id": "a89-5",
+        "en": "I pull up every day.",
+        "ko": "저는 매일 끌어올여요.",
+        "rom": "저는 매일 끌어올여요."
+      },
+      {
+        "id": "a89-6",
+        "en": "I like boiling point.",
+        "ko": "저는 끓는점을 좋아해요.",
+        "rom": "저는 끓는점을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1494",
+        "v1495",
+        "v1496",
+        "v1497",
+        "v1498",
+        "v1499",
+        "v1500",
+        "v1501",
+        "v1502",
+        "v1503",
+        "v1504",
+        "v1505"
+      ],
+      "grammarIds": [
+        "g-go"
+      ]
+    }
+  },
+  {
+    "id": "a90",
+    "level": 4,
+    "title": "Unit 90",
+    "titleKo": "90과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a90-1",
+        "en": "There is fishing spot.",
+        "ko": "낚시터가 있어요.",
+        "rom": "낚시터가 있어요."
+      },
+      {
+        "id": "a90-2",
+        "en": "I like flapping.",
+        "ko": "저는 날개짓을 좋아해요.",
+        "rom": "저는 날개짓을 좋아해요."
+      },
+      {
+        "id": "a90-3",
+        "en": "There is weather change.",
+        "ko": "날씨변화가 있어요.",
+        "rom": "날씨변화가 있어요."
+      },
+      {
+        "id": "a90-4",
+        "en": "I like gender equality.",
+        "ko": "저는 남녀평등을 좋아해요.",
+        "rom": "저는 남녀평등을 좋아해요."
+      },
+      {
+        "id": "a90-5",
+        "en": "There is southern region.",
+        "ko": "남부지방이 있어요.",
+        "rom": "남부지방이 있어요."
+      },
+      {
+        "id": "a90-6",
+        "en": "I like menswear.",
+        "ko": "저는 남성복을 좋아해요.",
+        "rom": "저는 남성복을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1506",
+        "v1507",
+        "v1508",
+        "v1509",
+        "v1510",
+        "v1511",
+        "v1512",
+        "v1513",
+        "v1514",
+        "v1515",
+        "v1516",
+        "v1517"
+      ],
+      "grammarIds": [
+        "g-want"
+      ]
+    }
+  },
+  {
+    "id": "a91",
+    "level": 4,
+    "title": "Unit 91",
+    "titleKo": "91과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a91-1",
+        "en": "There is inner world.",
+        "ko": "내면세계가 있어요.",
+        "rom": "내면세계가 있어요."
+      },
+      {
+        "id": "a91-2",
+        "en": "I like introverted personality.",
+        "ko": "저는 내성적성격을 좋아해요.",
+        "rom": "저는 내성적성격을 좋아해요."
+      },
+      {
+        "id": "a91-3",
+        "en": "There is tomorrow morning.",
+        "ko": "내일아침이 있어요.",
+        "rom": "내일아침이 있어요."
+      },
+      {
+        "id": "a91-4",
+        "en": "I like odor removal.",
+        "ko": "저는 냄새제거를 좋아해요.",
+        "rom": "저는 냄새제거를 좋아해요."
+      },
+      {
+        "id": "a91-5",
+        "en": "I be generous every day.",
+        "ko": "저는 매일 너그럽어요.",
+        "rom": "저는 매일 너그럽어요."
+      },
+      {
+        "id": "a91-6",
+        "en": "I like amply.",
+        "ko": "저는 넉넉히를 좋아해요.",
+        "rom": "저는 넉넉히를 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1518",
+        "v1519",
+        "v1520",
+        "v1521",
+        "v1522",
+        "v1523",
+        "v1524",
+        "v1525",
+        "v1526",
+        "v1527",
+        "v1528",
+        "v1529"
+      ],
+      "grammarIds": [
+        "g-please"
+      ]
+    }
+  },
+  {
+    "id": "a92",
+    "level": 4,
+    "title": "Unit 92",
+    "titleKo": "92과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a92-1",
+        "en": "There is priority seat.",
+        "ko": "노약자석이 있어요.",
+        "rom": "노약자석이 있어요."
+      },
+      {
+        "id": "a92-2",
+        "en": "I like recorder.",
+        "ko": "저는 녹음기를 좋아해요.",
+        "rom": "저는 녹음기를 좋아해요."
+      },
+      {
+        "id": "a92-3",
+        "en": "There is thesis topic.",
+        "ko": "논문주제가 있어요.",
+        "rom": "논문주제가 있어요."
+      },
+      {
+        "id": "a92-4",
+        "en": "I like play culture.",
+        "ko": "저는 놀이문화를 좋아해요.",
+        "rom": "저는 놀이문화를 좋아해요."
+      },
+      {
+        "id": "a92-5",
+        "en": "There is farm product price.",
+        "ko": "농산물가격이 있어요.",
+        "rom": "농산물가격이 있어요."
+      },
+      {
+        "id": "a92-6",
+        "en": "I like agricultural policy.",
+        "ko": "저는 농업정책을 좋아해요.",
+        "rom": "저는 농업정책을 좋아해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1530",
+        "v1531",
+        "v1532",
+        "v1533",
+        "v1534",
+        "v1535",
+        "v1536",
+        "v1537",
+        "v1538",
+        "v1539",
+        "v1540",
+        "v1541"
+      ],
+      "grammarIds": [
+        "g-juseyo"
+      ]
+    }
+  },
+  {
+    "id": "a93",
+    "level": 1,
+    "title": "Unit 93",
+    "titleKo": "93과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a93-1",
+        "en": "I run every day.",
+        "ko": "저는 매일 뛰어요.",
+        "rom": "저는 매일 뛰어요."
+      },
+      {
+        "id": "a93-2",
+        "en": "I promise every day.",
+        "ko": "저는 매일 약속해요.",
+        "rom": "저는 매일 약속해요."
+      },
+      {
+        "id": "a93-3",
+        "en": "I ask every day.",
+        "ko": "저는 매일 질문해요.",
+        "rom": "저는 매일 질문해요."
+      },
+      {
+        "id": "a93-4",
+        "en": "I change clothes every day.",
+        "ko": "저는 매일 갈아입어요.",
+        "rom": "저는 매일 갈아입어요."
+      },
+      {
+        "id": "a93-5",
+        "en": "I analyze every day.",
+        "ko": "저는 매일 분석해요.",
+        "rom": "저는 매일 분석해요."
+      },
+      {
+        "id": "a93-6",
+        "en": "I develop every day.",
+        "ko": "저는 매일 발전해요.",
+        "rom": "저는 매일 발전해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1542",
+        "v1543",
+        "v1544",
+        "v1545",
+        "v1546",
+        "v1547",
+        "v1548",
+        "v1549",
+        "v1550",
+        "v1551",
+        "v1552",
+        "v1553"
+      ],
+      "grammarIds": [
+        "g-lets"
+      ]
+    }
+  },
+  {
+    "id": "a94",
+    "level": 4,
+    "title": "Unit 94",
+    "titleKo": "94과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a94-1",
+        "en": "I evaluate every day.",
+        "ko": "저는 매일 평가해요.",
+        "rom": "저는 매일 평가해요."
+      },
+      {
+        "id": "a94-2",
+        "en": "I interpret every day.",
+        "ko": "저는 매일 해석해요.",
+        "rom": "저는 매일 해석해요."
+      },
+      {
+        "id": "a94-3",
+        "en": "I criticize every day.",
+        "ko": "저는 매일 비판해요.",
+        "rom": "저는 매일 비판해요."
+      },
+      {
+        "id": "a94-4",
+        "en": "I expand every day.",
+        "ko": "저는 매일 확대해요.",
+        "rom": "저는 매일 확대해요."
+      },
+      {
+        "id": "a94-5",
+        "en": "I reduce every day.",
+        "ko": "저는 매일 축소해요.",
+        "rom": "저는 매일 축소해요."
+      },
+      {
+        "id": "a94-6",
+        "en": "I maintain every day.",
+        "ko": "저는 매일 유지해요.",
+        "rom": "저는 매일 유지해요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1554",
+        "v1555",
+        "v1556",
+        "v1557",
+        "v1558",
+        "v1559",
+        "v1560",
+        "v1561",
+        "v1562",
+        "v1563",
+        "v1564",
+        "v1565"
+      ],
+      "grammarIds": [
+        "g-past"
+      ]
+    }
+  },
+  {
+    "id": "a95",
+    "level": 3,
+    "title": "Unit 95",
+    "titleKo": "95과",
+    "minutes": 8,
+    "intro": "New words from this unit. Recall the Korean before you hear it.",
+    "items": [
+      {
+        "id": "a95-1",
+        "en": "It is to be ordinary.",
+        "ko": "오늘은 평범해요.",
+        "rom": "오늘은 평범해요."
+      },
+      {
+        "id": "a95-2",
+        "en": "It is to be serious.",
+        "ko": "오늘은 심각해요.",
+        "rom": "오늘은 심각해요."
+      },
+      {
+        "id": "a95-3",
+        "en": "It is to be positive.",
+        "ko": "오늘은 긍정적여요.",
+        "rom": "오늘은 긍정적여요."
+      },
+      {
+        "id": "a95-4",
+        "en": "It is to be objective.",
+        "ko": "오늘은 객관적여요.",
+        "rom": "오늘은 객관적여요."
+      },
+      {
+        "id": "a95-5",
+        "en": "It is to be subjective.",
+        "ko": "오늘은 주관적여요.",
+        "rom": "오늘은 주관적여요."
+      },
+      {
+        "id": "a95-6",
+        "en": "It is to be efficient.",
+        "ko": "오늘은 효율적여요.",
+        "rom": "오늘은 효율적여요."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v1566",
+        "v1567",
+        "v1568",
+        "v1569",
+        "v1570",
+        "v1571",
+        "v1572",
+        "v1573",
+        "v1574",
+        "v1575",
+        "v1576"
+      ],
+      "grammarIds": [
+        "g-future"
+      ]
+    }
   }
 ]

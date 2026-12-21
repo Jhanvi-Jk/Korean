@@ -75,10 +75,10 @@ assert.ok(passageSource.includes("showScript"));
 
 const freshQueue = curriculumQueue(freshState());
 assert.equal(freshQueue.some((item) => item.id.includes("h-")), false);
-assert.deepEqual(
-  freshQueue.filter((item) => item.kind === "audio").map((item) => item.id),
-  ["audio:a01", "audio:a02", "audio:a03", "audio:a04", "audio:a05", "audio:a06", "audio:a07", "audio:a08", "audio:a09", "audio:a10"],
-);
+const audioIds = freshQueue.filter((item) => item.kind === "audio").map((item) => item.id);
+assert.deepEqual(audioIds.slice(0, 10), ["audio:a01", "audio:a02", "audio:a03", "audio:a04", "audio:a05", "audio:a06", "audio:a07", "audio:a08", "audio:a09", "audio:a10"]);
+assert.ok(audioIds.includes("audio:a11"));
+assert.ok(audioIds.length > 10);
 assert.equal(nextQueueItems(freshState(), 1)[0]?.id, "audio:a01");
 const afterFirst = finish(["a01"]);
 assert.equal(nextQueueItems(afterFirst, 1)[0]?.id, "reading:r01");

@@ -138,8 +138,8 @@ export function AudioPlayer({ id }: { id: string }) {
         <div className="mt-6 rounded-3xl bg-pine-soft p-4">
           <p className="font-bold text-pine">Lesson complete.</p>
           <p className="mt-1 text-sm text-pine">The same lines will return in later reviews as cards, not as a second copy of this tape.</p>
-          <a href={`#/quiz/audio/${id}`} className="mt-3 block rounded-2xl bg-brand py-3 text-center font-bold text-on-brand">
-            Pop quiz
+          <a href={`#/recall/audio/${id}`} className="mt-3 block rounded-2xl bg-brand py-3 text-center font-bold text-on-brand">
+            Typed recall
           </a>
           <a href={`#/speak?lesson=${id}`} className="mt-2 block rounded-2xl border border-line bg-paper-2 py-3 text-center font-bold text-pine">
             Say these lines

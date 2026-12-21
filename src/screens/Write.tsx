@@ -6,6 +6,7 @@ import { localISO, uid } from "../lib/dates";
 import { useStore } from "../lib/store";
 import { countCells, lengthTone, normalizeKo } from "../lib/text";
 import { drillUnlocked, promptUnlocked } from "../lib/unlock";
+import { localWriteFeedback } from "../lib/write-feedback";
 import { ChartFigure, StickyBar } from "../components/Bits";
 import { BackButton, Button, Chip, EmptyState, PageIntro, levelTone, cx } from "../components/ui";
 
@@ -152,6 +153,7 @@ function PromptPad({ prompt }: { prompt: WritingPrompt }) {
   const [text, setText] = useState(saved?.text ?? "");
   const [ticks, setTicks] = useState<boolean[]>(saved?.ticks ?? prompt.rubric.map(() => false));
   const [showModel, setShowModel] = useState(false);
+  const [feedback, setFeedback] = useState<string[]>([]);
   const count = countCells(text);
   const tone = lengthTone(count, prompt.targetMin, prompt.targetMax);
   const chips = prompt.task === "53" ? toolkit.graph : prompt.task === "54" ? toolkit.essay : toolkit.sentence;
@@ -243,6 +245,33 @@ function PromptPad({ prompt }: { prompt: WritingPrompt }) {
           Length check: {tone === "ok" ? "inside the target." : "not inside the target yet."}
         </p>
       </div>
+      <button
+        type="button"
+        className="mt-3 text-sm font-bold text-pine"
+        onClick={() => {
+          const local = localWriteFeedback(prompt, text);
+          setFeedback(local.notes);
+          void fetch("/api/write-feedback", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ text, task: prompt.task, model: prompt.model }),
+          })
+            .then((response) => (response.ok ? response.json() : null))
+            .then((body: { notes?: string } | null) => {
+              if (body?.notes) setFeedback([...local.notes, body.notes]);
+            })
+            .catch(() => undefined);
+        }}
+      >
+        Check this draft
+      </button>
+      {feedback.length > 0 ? (
+        <ul className="mt-2 space-y-1 text-sm text-muted">
+          {feedback.map((note) => (
+            <li key={note}>{note}</li>
+          ))}
+        </ul>
+      ) : null}
       {showModel ? (
         <div className="mt-4 rounded-2xl bg-pine-soft p-3">
           <p className="text-xs font-bold text-pine">One possible answer. Yours can differ.</p>

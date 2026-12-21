@@ -63,7 +63,20 @@ unique(drills, "drill");
 unique(prompts, "prompt");
 unique(mocks, "mock");
 
-if (vocab.length < 280) errors.push(`vocab deck is ${vocab.length}, want at least 280`);
+if (vocab.length < 1500) errors.push(`vocab deck is ${vocab.length}, want at least 1500`);
+if (grammar.length < 85 || grammar.length > 100) errors.push(`grammar deck is ${grammar.length}, want 85 to 100`);
+for (const lesson of lessons) {
+  if (!lesson.teaches?.vocabIds?.length) errors.push(`lesson ${lesson.id} missing taught metadata`);
+}
+for (const passage of readings) {
+  if (!passage.teaches?.vocabIds) errors.push(`reading ${passage.id} missing taught metadata`);
+  for (const paragraph of passage.paragraphs) {
+    if (!paragraph.en || paragraph.en === passage.title) errors.push(`${passage.id} paragraph needs its own English meaning`);
+  }
+}
+for (const set of listenings) {
+  if (!set.teaches?.vocabIds) errors.push(`listening ${set.id} missing taught metadata`);
+}
 
 const grammarIds = new Set(grammar.map((item) => item.id));
 for (const card of vocab) {

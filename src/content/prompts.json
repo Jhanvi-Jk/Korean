@@ -242,5 +242,85 @@
       "The last paragraph matches the first",
       "Length is inside 600–700"
     ]
+  },
+  {
+    "id": "w51c",
+    "task": "51",
+    "level": 2,
+    "title": "A library note",
+    "situation": "선생님께\n책을 빌리고 싶습니다.\n________________________________",
+    "stem": "선생님께\n책을 빌리고 싶습니다.\n________________________________",
+    "targetMin": 12,
+    "targetMax": 50,
+    "patterns": [
+      "-습니다"
+    ],
+    "model": "내일 도서관에서 책을 빌리겠습니다.",
+    "modelEn": "A library note",
+    "rubric": [
+      "The length fits the task",
+      "The ending style stays consistent",
+      "The answer addresses the prompt"
+    ]
+  },
+  {
+    "id": "w52c",
+    "task": "52",
+    "level": 3,
+    "title": "A plain diary line",
+    "situation": "어제 한 일을 쓰십시오.\n________________________________",
+    "stem": "어제 한 일을 쓰십시오.\n________________________________",
+    "targetMin": 12,
+    "targetMax": 50,
+    "patterns": [
+      "-다"
+    ],
+    "model": "어제 도서관에서 한국어를 공부했다.",
+    "modelEn": "A plain diary line",
+    "rubric": [
+      "The length fits the task",
+      "The ending style stays consistent",
+      "The answer addresses the prompt"
+    ]
+  },
+  {
+    "id": "w53c",
+    "task": "53",
+    "level": 3,
+    "title": "Study hours",
+    "situation": "다음 표를 보고 공부 시간을 설명하십시오.",
+    "stem": "다음 표를 보고 공부 시간을 설명하십시오.",
+    "targetMin": 200,
+    "targetMax": 300,
+    "patterns": [
+      "-습니다"
+    ],
+    "model": "조사 결과 학생들의 하루 공부 시간은 학년이 올라갈수록 늘었다. 1학년은 2시간, 2학년은 3시간, 3학년은 4시간이었다. 전체적으로 보면 고학년일수록 공부 시간이 길다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다.",
+    "modelEn": "Study hours",
+    "rubric": [
+      "The length fits the task",
+      "The ending style stays consistent",
+      "The answer addresses the prompt"
+    ]
+  },
+  {
+    "id": "w54c",
+    "task": "54",
+    "level": 4,
+    "title": "Phones in class",
+    "situation": "수업 중 휴대폰 사용에 대한 자신의 의견을 쓰십시오.",
+    "stem": "수업 중 휴대폰 사용에 대한 자신의 의견을 쓰십시오.",
+    "targetMin": 600,
+    "targetMax": 700,
+    "patterns": [
+      "-습니다"
+    ],
+    "model": "나는 수업 시간에 휴대폰을 가방에 넣어야 한다고 생각한다. 알림이 오면 글의 흐름이 끊기기 때문이다. 물론 단어를 바로 찾을 수 있다는 장점도 있다. 그러나 수업의 목적은 함께 듣고 생각하는 것이다. 필요한 자료는 쉬는 시간에 확인하면 된다. 그래서 수업 중에는 휴대폰을 사용하지 않는 편이 좋다고 본다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다. 그래서 이 문제를 계속 생각합니다.",
+    "modelEn": "Phones in class",
+    "rubric": [
+      "The length fits the task",
+      "The ending style stays consistent",
+      "The answer addresses the prompt"
+    ]
   }
 ]

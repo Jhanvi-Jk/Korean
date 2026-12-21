@@ -143,7 +143,17 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v029",
+        "v128",
+        "v483",
+        "v493",
+        "v800"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "l02",
@@ -255,7 +265,21 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v049",
+        "v089",
+        "v147",
+        "v359",
+        "v370",
+        "v519",
+        "v718",
+        "v776"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "l03",
@@ -333,7 +357,21 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v027",
+        "v032",
+        "v147",
+        "v483",
+        "v484",
+        "v493",
+        "v531",
+        "v816",
+        "v966"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "l04",
@@ -392,7 +430,19 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v027",
+        "v111",
+        "v116",
+        "v138",
+        "v797",
+        "v894"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "l05",
@@ -451,7 +501,19 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v027",
+        "v034",
+        "v050",
+        "v138",
+        "v503",
+        "v531"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "l06",
@@ -522,7 +584,23 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v027",
+        "v029",
+        "v030",
+        "v035",
+        "v051",
+        "v151",
+        "v350",
+        "v370",
+        "v492",
+        "v531",
+        "v966"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "l07",
@@ -602,6 +680,832 @@
           }
         ]
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v047",
+        "v054",
+        "v080",
+        "v176",
+        "v343",
+        "v373",
+        "v428",
+        "v429",
+        "v542",
+        "v678"
+      ],
+      "grammarIds": []
+    }
+  },
+  {
+    "id": "l08",
+    "level": 2,
+    "title": "Unit listening 8",
+    "titleKo": "듣기 8",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l08c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 가수를 좋아해요.",
+            "en": "I like singer."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l08q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "singer",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 가수를 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v558",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l09",
+    "level": 2,
+    "title": "Unit listening 9",
+    "titleKo": "듣기 9",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l09c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 간호사를 좋아해요.",
+            "en": "I like nurse."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l09q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "nurse",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 간호사를 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v560",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l10",
+    "level": 2,
+    "title": "Unit listening 10",
+    "titleKo": "듣기 10",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l10c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 값을 좋아해요.",
+            "en": "I like price."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l10q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "price",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 값을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v562",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l11",
+    "level": 2,
+    "title": "Unit listening 11",
+    "titleKo": "듣기 11",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l11c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 거리를 좋아해요.",
+            "en": "I like street."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l11q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "street",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 거리를 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v564",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l12",
+    "level": 2,
+    "title": "Unit listening 12",
+    "titleKo": "듣기 12",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l12c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 거짓말을 좋아해요.",
+            "en": "I like lie."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l12q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "lie",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 거짓말을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v566",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l13",
+    "level": 2,
+    "title": "Unit listening 13",
+    "titleKo": "듣기 13",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l13c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 검정을 좋아해요.",
+            "en": "I like black."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l13q1",
+            "type": "dialogue",
+            "format": "TOPIK I listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "black",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 검정을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v568",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l14",
+    "level": 3,
+    "title": "Unit listening 14",
+    "titleKo": "듣기 14",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l14c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 계절을 좋아해요.",
+            "en": "I like season."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l14q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "season",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 계절을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v570",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l15",
+    "level": 3,
+    "title": "Unit listening 15",
+    "titleKo": "듣기 15",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l15c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 고향을 좋아해요.",
+            "en": "I like hometown."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l15q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "hometown",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 고향을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v572",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l16",
+    "level": 3,
+    "title": "Unit listening 16",
+    "titleKo": "듣기 16",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l16c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 교통을 좋아해요.",
+            "en": "I like traffic."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l16q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "traffic",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 교통을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v574",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l17",
+    "level": 3,
+    "title": "Unit listening 17",
+    "titleKo": "듣기 17",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l17c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 구름을 좋아해요.",
+            "en": "I like cloud."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l17q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "cloud",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 구름을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v576",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l18",
+    "level": 3,
+    "title": "Unit listening 18",
+    "titleKo": "듣기 18",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l18c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 국수를 좋아해요.",
+            "en": "I like noodles."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l18q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "noodles",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 국수를 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v578",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l19",
+    "level": 4,
+    "title": "Unit listening 19",
+    "titleKo": "듣기 19",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l19c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 귀를 좋아해요.",
+            "en": "I like ear."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l19q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "ear",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 귀를 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v580",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l20",
+    "level": 4,
+    "title": "Unit listening 20",
+    "titleKo": "듣기 20",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l20c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 그릇을 좋아해요.",
+            "en": "I like bowl."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l20q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "bowl",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 그릇을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v582",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l21",
+    "level": 4,
+    "title": "Unit listening 21",
+    "titleKo": "듣기 21",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l21c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 근처를 좋아해요.",
+            "en": "I like nearby area."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l21q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "nearby area",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 근처를 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v584",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
+  },
+  {
+    "id": "l22",
+    "level": 4,
+    "title": "Unit listening 22",
+    "titleKo": "듣기 22",
+    "minutes": 6,
+    "intro": "Listen first. The script stays hidden until you answer or ask to see it.",
+    "clips": [
+      {
+        "id": "l22c1",
+        "lines": [
+          {
+            "speaker": "가",
+            "pitch": "high",
+            "ko": "무엇을 좋아해요?",
+            "en": "What do you like?"
+          },
+          {
+            "speaker": "나",
+            "pitch": "low",
+            "ko": "저는 김밥을 좋아해요.",
+            "en": "I like gimbap."
+          }
+        ],
+        "questions": [
+          {
+            "id": "l22q1",
+            "type": "dialogue",
+            "format": "TOPIK II listening · dialogue",
+            "stem": "What does the second speaker like?",
+            "choices": [
+              "gimbap",
+              "A closed shop",
+              "A late bus",
+              "A cancelled class"
+            ],
+            "answer": 0,
+            "why": "The answer is 저는 김밥을 좋아해요."
+          }
+        ]
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v586",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-eul",
+        "g-ayo"
+      ]
+    }
   }
 ]

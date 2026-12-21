@@ -14,6 +14,7 @@ import { More, Settings, Structure } from "./screens/More";
 import { ListeningList, ListeningView, ReadingList, ReadingView } from "./screens/Passage";
 import { PlanScreen } from "./screens/Plan";
 import { QuizScreen } from "./screens/Quiz";
+import { RecallScreen } from "./screens/Recall";
 import { SpeakPractice } from "./screens/Speak";
 import { MistakeRun, ReviewHome } from "./screens/Review";
 import { SessionScreen } from "./screens/Session";
@@ -49,6 +50,8 @@ function Routes() {
   if (head === "reports") return <ReportHistory />;
   if (head === "report" && tail) return <ReportView id={tail} />;
   if (head === "quiz" && parts[1] && parts[2]) return <QuizScreen source={parts[1]} refId={parts[2]} />;
+  if (head === "recall" && parts[1] && parts[2]) return <RecallScreen source={parts[1]} refId={parts[2]} />;
+  if (head === "recall") return <RecallScreen source="plan" refId="today" />;
   if (head === "speak") return <SpeakPractice />;
   if (head === "plan") return <PlanScreen />;
   if (head === "settings") return <Settings />;

@@ -29,7 +29,7 @@ export function SessionScreen() {
       if (lines.length > 0) {
         list.push({ id: "listen", title: "Blind listening", body: "Listen once before you look at the Korean." });
         list.push({ id: "speak", title: "Say it", body: "Say the same lines out loud.", href: `#/speak?lesson=${next.id.split(":")[1]}` });
-        list.push({ id: "quiz", title: "Pop quiz", body: "A short quiz on what this step just taught.", href: quizHref(next.kind, next.id.split(":")[1] ?? "") });
+        list.push({ id: "recall", title: "Typed recall", body: "Translate, take dictation, and fill the missing particle or ending.", href: `#/recall/${next.kind}/${next.id.split(":")[1]}` });
       }
     }
     return list;
@@ -93,9 +93,3 @@ export function SessionScreen() {
   );
 }
 
-function quizHref(kind: string, ref: string): string {
-  if (kind === "audio") return `#/quiz/audio/${ref}`;
-  if (kind === "reading") return `#/quiz/read/${ref}`;
-  if (kind === "listening") return `#/quiz/listen/${ref}`;
-  return "#/quiz/plan/today";
-}

@@ -59,6 +59,9 @@ export function CardSession({ mode }: { mode: Mode }) {
   });
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  const [flipMode, setFlipMode] = useState(() => localStorage.getItem("card-mode") === "flip");
+  const [typed, setTyped] = useState("");
+  const [recallNote, setRecallNote] = useState("");
   useEffect(() => {
     if (queue.length > 0 && index >= queue.length) rememberQueue(mode, dayKey, queue);
   }, [index, queue, mode, dayKey]);
@@ -129,6 +132,8 @@ export function CardSession({ mode }: { mode: Mode }) {
       };
     });
     setRevealed(false);
+    setTyped("");
+    setRecallNote("");
     setIndex((value) => value + 1);
   }
 
@@ -146,8 +151,35 @@ export function CardSession({ mode }: { mode: Mode }) {
       <p className="text-xs font-bold text-muted">
         {index + 1} / {queue.length} · {kind === "vocab" ? "Word" : "Grammar"} · SM-2
       </p>
+      <button
+        type="button"
+        className="mt-2 text-sm font-bold text-pine"
+        onClick={() => {
+          const next = !flipMode;
+          setFlipMode(next);
+          localStorage.setItem("card-mode", next ? "flip" : "recall");
+          setRevealed(false);
+          setTyped("");
+          setRecallNote("");
+        }}
+      >
+        {flipMode ? "Switch to typed recall" : "Switch to flip cards"}
+      </button>
       <article className="mt-3 rounded-3xl border border-line bg-paper-2 p-5">
-        {card ? (
+        {!flipMode && card ? (
+          <>
+            <Chip className={levelTone(card.level)}>Level {card.level}</Chip>
+            <p className="mt-2 text-sm text-muted">Type the Korean before you look.</p>
+            <h1 className="mt-2 text-3xl font-bold">{card.en}</h1>
+            <input
+              value={typed}
+              onChange={(event) => setTyped(event.target.value)}
+              className="ko mt-3 w-full rounded-2xl border border-line bg-paper px-3 py-3 text-lg"
+              placeholder="한국어"
+            />
+            {recallNote ? <p className="mt-2 text-sm text-gold">{recallNote}</p> : null}
+          </>
+        ) : card ? (
           frontKo ? (
             <>
               <Chip className={levelTone(card.level)}>Level {card.level}</Chip>
@@ -209,8 +241,17 @@ export function CardSession({ mode }: { mode: Mode }) {
           Hear Korean
         </Button>
         {!revealed ? (
-          <Button className="flex-1" onClick={() => setRevealed(true)}>
-            Show answer
+          <Button
+            className="flex-1"
+            onClick={() => {
+              if (!flipMode && card) {
+                const ok = typed.replace(/\s/g, "") === card.ko.replace(/\s/g, "");
+                setRecallNote(ok ? "맞아요." : `Answer: ${card.ko}`);
+              }
+              setRevealed(true);
+            }}
+          >
+            {flipMode ? "Show answer" : "Check"}
           </Button>
         ) : null}
       </div>

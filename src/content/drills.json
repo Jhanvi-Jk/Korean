@@ -225,5 +225,93 @@
       "집중하기 위해 알림을 끕니다.",
       "집중하기 위해서 알림을 꺼요."
     ]
+  },
+  {
+    "id": "d-g-formal",
+    "level": 2,
+    "grammarId": "g-formal",
+    "kind": "type",
+    "en": "We will begin now.",
+    "hint": "습니다/ㅂ니다",
+    "accept": [
+      "지금부터 시작하겠습니다."
+    ]
+  },
+  {
+    "id": "d-g-plain",
+    "level": 3,
+    "grammarId": "g-plain",
+    "kind": "type",
+    "en": "The students read books.",
+    "hint": "ㄴ다/는다",
+    "accept": [
+      "학생들이 책을 읽는다."
+    ]
+  },
+  {
+    "id": "d-g-honor",
+    "level": 2,
+    "grammarId": "g-honor",
+    "kind": "type",
+    "en": "The teacher is coming.",
+    "hint": "-(으)시-",
+    "accept": [
+      "선생님이 오십니다."
+    ]
+  },
+  {
+    "id": "d-g-nikka",
+    "level": 2,
+    "grammarId": "g-nikka",
+    "kind": "type",
+    "en": "Since it is raining, take an umbrella.",
+    "hint": "-(으)니까",
+    "accept": [
+      "비가 오니까 우산을 쓰세요."
+    ]
+  },
+  {
+    "id": "d-g-jiman",
+    "level": 2,
+    "grammarId": "g-jiman",
+    "kind": "type",
+    "en": "It is expensive, but it is delicious.",
+    "hint": "-지만",
+    "accept": [
+      "비싸지만 맛있어요."
+    ]
+  },
+  {
+    "id": "d-g-geona",
+    "level": 2,
+    "grammarId": "g-geona",
+    "kind": "type",
+    "en": "On weekends I read or exercise.",
+    "hint": "-거나",
+    "accept": [
+      "주말에 책을 읽거나 운동해요."
+    ]
+  },
+  {
+    "id": "d-g-myeonseo",
+    "level": 2,
+    "grammarId": "g-myeonseo",
+    "kind": "type",
+    "en": "I study while listening to music.",
+    "hint": "-면서",
+    "accept": [
+      "음악을 들으면서 공부해요."
+    ]
+  },
+  {
+    "id": "d-g-gonaseo",
+    "level": 2,
+    "grammarId": "g-gonaseo",
+    "kind": "type",
+    "en": "I rest after doing homework.",
+    "hint": "-고 나서",
+    "accept": [
+      "숙제를 하고 나서 쉬어요."
+    ]
   }
 ]

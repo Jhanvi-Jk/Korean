@@ -14,26 +14,30 @@
           "지금": "now",
           "학교": "school",
           "앞": "front"
-        }
+        },
+        "en": "Mina: Junho, I am in front of the school right now."
       },
       {
         "ko": "준호: 지금 갈게요. {{도서관}}은 다음에 가요.",
         "glosses": {
           "도서관": "library"
-        }
+        },
+        "en": "Junho: I will come now. We can go to the library next time."
       },
       {
         "ko": "미나: 알겠어요. {{주스}}를 살까요?",
         "glosses": {
           "주스": "juice"
-        }
+        },
+        "en": "Mina: OK. Shall we buy juice?"
       },
       {
         "ko": "준호: 네. 저는 {{사과}} 주스요. 학교 앞 {{가게}}에서 봐요.",
         "glosses": {
           "사과": "apple",
           "가게": "shop"
-        }
+        },
+        "en": "Junho: Yes. Apple juice for me. See you at the shop in front of the school."
       }
     ],
     "questions": [
@@ -82,7 +86,24 @@
         "answer": 2,
         "why": "준호 says the library is for next time: 도서관은 다음에 가요."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v001",
+        "v027",
+        "v029",
+        "v032",
+        "v087",
+        "v089",
+        "v102",
+        "v137",
+        "v370",
+        "v531",
+        "v727",
+        "v1046"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r02",
@@ -99,7 +120,8 @@
           "월요일": "Monday",
           "화요일": "Tuesday",
           "수요일": "Wednesday"
-        }
+        },
+        "en": "Lunch notice. Monday bibimbap. Tuesday grilled fish. Wednesday kimchi stew."
       },
       {
         "ko": "점심시간은 12{{시}}부터 1시{{까지}}입니다. {{우유}}는 {{식당}} 안에서만 마실 수 있습니다.",
@@ -108,7 +130,8 @@
           "까지": "until",
           "우유": "milk",
           "식당": "cafeteria"
-        }
+        },
+        "en": "Lunch is from 12 to 1. Milk may be drunk only inside the cafeteria."
       }
     ],
     "questions": [
@@ -157,7 +180,26 @@
         "answer": 2,
         "why": "12시부터 1시까지. It ends at 1."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v036",
+        "v088",
+        "v091",
+        "v094",
+        "v105",
+        "v106",
+        "v107",
+        "v108",
+        "v118",
+        "v132",
+        "v133",
+        "v455",
+        "v674",
+        "v986"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r03",
@@ -174,13 +216,15 @@
           "필통": "pencil case",
           "도서관": "library",
           "이름": "name"
-        }
+        },
+        "en": "Lost and found. A blue pencil case was found in the library. There is no name on it."
       },
       {
         "ko": "1층 안내 데스크에 두었습니다. 12월 10일{{까지}} 찾아가세요.",
         "glosses": {
           "까지": "by, until"
-        }
+        },
+        "en": "It is at the first-floor information desk. Please pick it up by December 10."
       }
     ],
     "questions": [
@@ -229,7 +273,18 @@
         "answer": 2,
         "why": "The notice says 12월 10일까지."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v008",
+        "v029",
+        "v133",
+        "v455",
+        "v499",
+        "v776"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r04",
@@ -247,7 +302,8 @@
           "목요일": "Thursday",
           "오후": "p.m.",
           "교실": "classroom"
-        }
+        },
+        "en": "Korean speaking club. Tuesday and Thursday at 4 p.m. Classroom 2-3."
       },
       {
         "ko": "{{처음}}인 학생도 괜찮습니다. {{회비}}는 없습니다. 가입은 {{반장}}에게 {{문자}}하세요.",
@@ -256,7 +312,8 @@
           "회비": "club fee",
           "반장": "class president",
           "문자": "text message"
-        }
+        },
+        "en": "New students are welcome. There is no fee. Text the class president to join."
       }
     ],
     "questions": [
@@ -305,7 +362,22 @@
         "answer": 1,
         "why": "가입은 반장에게 문자하세요."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v028",
+        "v107",
+        "v109",
+        "v116",
+        "v139",
+        "v471",
+        "v472",
+        "v522",
+        "v881"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r05",
@@ -321,7 +393,8 @@
           "선생님": "teacher",
           "토요일": "Saturday",
           "봉사": "volunteer work"
-        }
+        },
+        "en": "Dear teacher. I want to go to the volunteer activity this Saturday."
       },
       {
         "ko": "그런데 {{오전}}에 {{병원}} {{예약}}이 있습니다. {{오후}} 1시에는 갈 수 있습니다.",
@@ -330,11 +403,13 @@
           "병원": "hospital",
           "예약": "appointment",
           "오후": "afternoon"
-        }
+        },
+        "en": "But I have a hospital appointment in the morning. I can go at 1 p.m."
       },
       {
         "ko": "괜찮으면 알려 주세요. 미나 올림.",
-        "glosses": {}
+        "glosses": {},
+        "en": "Please let me know if that is all right. From Mina."
       }
     ],
     "questions": [
@@ -383,7 +458,21 @@
         "answer": 1,
         "why": "She can come at 1 and asks 괜찮으면 알려 주세요, please tell her if that is okay."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v005",
+        "v030",
+        "v111",
+        "v115",
+        "v116",
+        "v138",
+        "v375",
+        "v492",
+        "v776"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r06",
@@ -399,14 +488,16 @@
           "엘리베이터": "elevator",
           "오전": "a.m.",
           "시": "o'clock"
-        }
+        },
+        "en": "Elevator check. On December 18 the elevator cannot be used from 9 a.m. to 11 a.m."
       },
       {
         "ko": "{{계단}}을 이용해 주세요. 짐이 많은 학생은 10시 {{전}}에 미리 옮기세요.",
         "glosses": {
           "계단": "stairs",
           "전": "before"
-        }
+        },
+        "en": "Please use the stairs. Students with a lot of bags should move them before 10."
       }
     ],
     "questions": [
@@ -440,7 +531,19 @@
         "answer": 0,
         "why": "짐이 많은 학생은 10시 전에 미리 옮기세요."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v105",
+        "v115",
+        "v132",
+        "v134",
+        "v569",
+        "v749"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r07",
@@ -476,7 +579,8 @@
           "학생": "student",
           "수면": "sleep",
           "학년": "year"
-        }
+        },
+        "en": "We asked 120 students at our school how long they sleep on weekdays. First years average 7 hours, second years 6, and third years 5."
       },
       {
         "ko": "{{학년}}이 올라갈수록 잠이 줄었습니다. 잠을 6시간보다 적게 잔 학생은 다음 날 첫 {{수업}}에서 {{집중}}하기 어렵다고 답했습니다.",
@@ -484,14 +588,16 @@
           "학년": "year in school",
           "수업": "class",
           "집중": "focus"
-        }
+        },
+        "en": "Sleep got shorter as the grade went up. Students who slept less than 6 hours said it was hard to focus in the first class the next day."
       },
       {
         "ko": "이 글은 성적의 비결을 말하는 글이 아닙니다. {{잠}}과 집중의 {{관계}}를 보여 주는 글입니다.",
         "glosses": {
           "잠": "sleep",
           "관계": "relationship"
-        }
+        },
+        "en": "This text is not about the secret of good grades. It shows the link between sleep and focus."
       }
     ],
     "questions": [
@@ -540,7 +646,25 @@
         "answer": 2,
         "why": "The last paragraph says this is not a text about a grade secret."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v003",
+        "v006",
+        "v027",
+        "v047",
+        "v065",
+        "v103",
+        "v137",
+        "v164",
+        "v297",
+        "v404",
+        "v776",
+        "v793",
+        "v1002"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r08",
@@ -552,7 +676,8 @@
     "paragraphs": [
       {
         "ko": "다음 문장을 일이 일어난 순서대로 놓으세요.",
-        "glosses": {}
+        "glosses": {},
+        "en": "Put the next sentences in the order the events happened."
       },
       {
         "ko": "(가) 그래서 {{알람}}을 두 개 맞췄습니다. (나) 어제 첫 {{버스}}를 놓쳤습니다. (다) 오늘은 일찍 {{도착}}했습니다. (라) {{역}}까지 뛰었지만 이미 출발한 뒤였습니다.",
@@ -561,7 +686,8 @@
           "버스": "bus",
           "도착": "arrival",
           "역": "station"
-        }
+        },
+        "en": "(A) So I set two alarms. (B) Yesterday I missed the first bus. (C) Today I arrived early. (D) I ran to the station, but the bus had already left."
       }
     ],
     "questions": [
@@ -595,7 +721,27 @@
         "answer": 1,
         "why": "그래서 links the missed bus to the two alarms."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v002",
+        "v039",
+        "v063",
+        "v099",
+        "v101",
+        "v133",
+        "v137",
+        "v162",
+        "v357",
+        "v374",
+        "v460",
+        "v483",
+        "v611",
+        "v827",
+        "v963"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r09",
@@ -612,7 +758,8 @@
           "버스": "bus",
           "책상": "desk",
           "조용": "quiet"
-        }
+        },
+        "en": "I look at words on the bus. But a long text ( ). Because my desk at home is quiet."
       }
     ],
     "questions": [
@@ -646,7 +793,18 @@
         "answer": 1,
         "why": "단어는 버스에서 봅니다."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v025",
+        "v056",
+        "v062",
+        "v373",
+        "v483",
+        "v776"
+      ],
+      "grammarIds": []
+    }
   },
   {
     "id": "r10",
@@ -681,14 +839,16 @@
           "휴대폰": "cell phone",
           "단어": "word",
           "설문": "survey"
-        }
+        },
+        "en": "Some students say it is good to look up words on a phone during class. But a survey at the school I attend showed a different result."
       },
       {
         "ko": "2학년 100명 가운데 62명이 수업 중에는 휴대폰을 {{가방}}에 넣어야 한다고 답했습니다. {{반대}}는 25명, 잘 모르겠다는 13명이었습니다.",
         "glosses": {
           "가방": "bag",
           "반대": "disagreement"
-        }
+        },
+        "en": "Of 100 second-year students, 62 said phones should go in the bag during class. 25 were against, and 13 were not sure."
       },
       {
         "ko": "{{찬성}} 이유는 단순했습니다. {{알림}}이 오면 {{지문}}이 끊긴다는 것입니다. 반대하는 학생은 {{사전}}과 안내문을 바로 볼 수 있어야 한다고 했습니다.",
@@ -697,13 +857,15 @@
           "알림": "alert",
           "지문": "passage",
           "사전": "dictionary"
-        }
+        },
+        "en": "The reason for agreeing was simple. A notification breaks the reading. Students who disagreed said they should be able to check a dictionary and a notice right away."
       },
       {
         "ko": "이 글의 필자는 숫자를 먼저 보여 준 뒤, 양쪽 {{이유}}를 짧게 전합니다. 필자가 규칙을 이미 정했다고 보기는 어렵습니다.",
         "glosses": {
           "이유": "reason"
-        }
+        },
+        "en": "The writer shows the numbers first, then briefly gives both reasons. It is hard to say the writer has already decided the rule."
       }
     ],
     "questions": [
@@ -752,6 +914,1254 @@
         "answer": 2,
         "why": "필자가 규칙을 이미 정했다고 보기는 어렵습니다."
       }
-    ]
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v006",
+        "v027",
+        "v047",
+        "v054",
+        "v062",
+        "v080",
+        "v103",
+        "v129",
+        "v279",
+        "v343",
+        "v355",
+        "v376",
+        "v386",
+        "v414",
+        "v428",
+        "v429",
+        "v432",
+        "v455",
+        "v532",
+        "v678",
+        "v707",
+        "v776",
+        "v880"
+      ],
+      "grammarIds": []
+    }
+  },
+  {
+    "id": "r11",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 11",
+    "titleKo": "읽기 11",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "가수가 있어요. 저는 가수를 좋아해요.",
+        "glosses": {
+          "가수": "singer"
+        },
+        "en": "There is singer. I like singer."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r11q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is singer.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 가수 is there and that the writer likes it."
+      },
+      {
+        "id": "r11q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "가",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v558",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r12",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 12",
+    "titleKo": "읽기 12",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "갈색이 있어요. 저는 갈색을 좋아해요.",
+        "glosses": {
+          "갈색": "brown"
+        },
+        "en": "There is brown. I like brown."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r12q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is brown.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 갈색 is there and that the writer likes it."
+      },
+      {
+        "id": "r12q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v561",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r13",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 13",
+    "titleKo": "읽기 13",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "거리가 있어요. 저는 거리를 좋아해요.",
+        "glosses": {
+          "거리": "street"
+        },
+        "en": "There is street. I like street."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r13q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is street.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 거리 is there and that the writer likes it."
+      },
+      {
+        "id": "r13q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "가",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v564",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r14",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 14",
+    "titleKo": "읽기 14",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "건물이 있어요. 저는 건물을 좋아해요.",
+        "glosses": {
+          "건물": "building"
+        },
+        "en": "There is building. I like building."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r14q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is building.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 건물 is there and that the writer likes it."
+      },
+      {
+        "id": "r14q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v567",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r15",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 15",
+    "titleKo": "읽기 15",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "계절이 있어요. 저는 계절을 좋아해요.",
+        "glosses": {
+          "계절": "season"
+        },
+        "en": "There is season. I like season."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r15q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is season.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 계절 is there and that the writer likes it."
+      },
+      {
+        "id": "r15q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v570",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r16",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 16",
+    "titleKo": "읽기 16",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "골목이 있어요. 저는 골목을 좋아해요.",
+        "glosses": {
+          "골목": "alley"
+        },
+        "en": "There is alley. I like alley."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r16q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is alley.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 골목 is there and that the writer likes it."
+      },
+      {
+        "id": "r16q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v573",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r17",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 17",
+    "titleKo": "읽기 17",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "구름이 있어요. 저는 구름을 좋아해요.",
+        "glosses": {
+          "구름": "cloud"
+        },
+        "en": "There is cloud. I like cloud."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r17q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is cloud.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 구름 is there and that the writer likes it."
+      },
+      {
+        "id": "r17q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v576",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r18",
+    "level": 2,
+    "kind": "notice",
+    "title": "Unit reading 18",
+    "titleKo": "읽기 18",
+    "minutes": 5,
+    "paragraphs": [
+      {
+        "ko": "군인이 있어요. 저는 군인을 좋아해요.",
+        "glosses": {
+          "군인": "soldier"
+        },
+        "en": "There is soldier. I like soldier."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r18q1",
+        "type": "detail",
+        "format": "TOPIK I reading · detail",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is soldier.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 군인 is there and that the writer likes it."
+      },
+      {
+        "id": "r18q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v579",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r19",
+    "level": 3,
+    "kind": "article",
+    "title": "Unit reading 19",
+    "titleKo": "읽기 19",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "그릇이 있어요. 저는 그릇을 좋아해요.",
+        "glosses": {
+          "그릇": "bowl"
+        },
+        "en": "There is bowl. I like bowl."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r19q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is bowl.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 그릇 is there and that the writer likes it."
+      },
+      {
+        "id": "r19q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v582",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r20",
+    "level": 3,
+    "kind": "article",
+    "title": "Unit reading 20",
+    "titleKo": "읽기 20",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "글씨가 있어요. 저는 글씨를 좋아해요.",
+        "glosses": {
+          "글씨": "handwriting"
+        },
+        "en": "There is handwriting. I like handwriting."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r20q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is handwriting.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 글씨 is there and that the writer likes it."
+      },
+      {
+        "id": "r20q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "가",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v585",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r21",
+    "level": 3,
+    "kind": "article",
+    "title": "Unit reading 21",
+    "titleKo": "읽기 21",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "꽃이 있어요. 저는 꽃을 좋아해요.",
+        "glosses": {
+          "꽃": "flower"
+        },
+        "en": "There is flower. I like flower."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r21q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is flower.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 꽃 is there and that the writer likes it."
+      },
+      {
+        "id": "r21q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v588",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r22",
+    "level": 3,
+    "kind": "article",
+    "title": "Unit reading 22",
+    "titleKo": "읽기 22",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "나이가 있어요. 저는 나이를 좋아해요.",
+        "glosses": {
+          "나이": "age"
+        },
+        "en": "There is age. I like age."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r22q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is age.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 나이 is there and that the writer likes it."
+      },
+      {
+        "id": "r22q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "가",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v591",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r23",
+    "level": 3,
+    "kind": "article",
+    "title": "Unit reading 23",
+    "titleKo": "읽기 23",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "남편이 있어요. 저는 남편을 좋아해요.",
+        "glosses": {
+          "남편": "husband"
+        },
+        "en": "There is husband. I like husband."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r23q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is husband.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 남편 is there and that the writer likes it."
+      },
+      {
+        "id": "r23q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v594",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r24",
+    "level": 3,
+    "kind": "article",
+    "title": "Unit reading 24",
+    "titleKo": "읽기 24",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "냉장고가 있어요. 저는 냉장고를 좋아해요.",
+        "glosses": {
+          "냉장고": "refrigerator"
+        },
+        "en": "There is refrigerator. I like refrigerator."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r24q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is refrigerator.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 냉장고 is there and that the writer likes it."
+      },
+      {
+        "id": "r24q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "가",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v597",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r25",
+    "level": 4,
+    "kind": "article",
+    "title": "Unit reading 25",
+    "titleKo": "읽기 25",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "농구가 있어요. 저는 농구를 좋아해요.",
+        "glosses": {
+          "농구": "basketball"
+        },
+        "en": "There is basketball. I like basketball."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r25q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is basketball.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 농구 is there and that the writer likes it."
+      },
+      {
+        "id": "r25q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "가",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v600",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r26",
+    "level": 4,
+    "kind": "article",
+    "title": "Unit reading 26",
+    "titleKo": "읽기 26",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "닭이 있어요. 저는 닭을 좋아해요.",
+        "glosses": {
+          "닭": "chicken"
+        },
+        "en": "There is chicken. I like chicken."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r26q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is chicken.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 닭 is there and that the writer likes it."
+      },
+      {
+        "id": "r26q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v603",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r27",
+    "level": 4,
+    "kind": "article",
+    "title": "Unit reading 27",
+    "titleKo": "읽기 27",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "대사관이 있어요. 저는 대사관을 좋아해요.",
+        "glosses": {
+          "대사관": "embassy"
+        },
+        "en": "There is embassy. I like embassy."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r27q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is embassy.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 대사관 is there and that the writer likes it."
+      },
+      {
+        "id": "r27q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v606",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r28",
+    "level": 4,
+    "kind": "article",
+    "title": "Unit reading 28",
+    "titleKo": "읽기 28",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "대학원이 있어요. 저는 대학원을 좋아해요.",
+        "glosses": {
+          "대학원": "graduate school"
+        },
+        "en": "There is graduate school. I like graduate school."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r28q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is graduate school.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 대학원 is there and that the writer likes it."
+      },
+      {
+        "id": "r28q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v609",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r29",
+    "level": 4,
+    "kind": "article",
+    "title": "Unit reading 29",
+    "titleKo": "읽기 29",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "독일이 있어요. 저는 독일을 좋아해요.",
+        "glosses": {
+          "독일": "Germany"
+        },
+        "en": "There is Germany. I like Germany."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r29q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is Germany.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 독일 is there and that the writer likes it."
+      },
+      {
+        "id": "r29q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v612",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
+  },
+  {
+    "id": "r30",
+    "level": 4,
+    "kind": "article",
+    "title": "Unit reading 30",
+    "titleKo": "읽기 30",
+    "minutes": 8,
+    "paragraphs": [
+      {
+        "ko": "동물이 있어요. 저는 동물을 좋아해요.",
+        "glosses": {
+          "동물": "animal"
+        },
+        "en": "There is animal. I like animal."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r30q1",
+        "type": "main-idea",
+        "format": "TOPIK II reading · main idea",
+        "stem": "What does the writer say?",
+        "stemKo": "글쓴이는 무엇을 말합니까?",
+        "choices": [
+          "There is animal.",
+          "The shop is closed.",
+          "The bus is late.",
+          "The class is cancelled."
+        ],
+        "answer": 0,
+        "why": "The text says 동물 is there and that the writer likes it."
+      },
+      {
+        "id": "r30q2",
+        "type": "blank",
+        "format": "TOPIK reading · blank",
+        "stem": "Which particle fits?",
+        "stemKo": "빈칸에 알맞은 것은 무엇입니까?",
+        "choices": [
+          "이",
+          "을",
+          "에서",
+          "도"
+        ],
+        "answer": 0,
+        "why": "The subject particle matches the noun."
+      }
+    ],
+    "teaches": {
+      "vocabIds": [
+        "v615",
+        "v176",
+        "v001",
+        "v205"
+      ],
+      "grammarIds": [
+        "g-iga",
+        "g-eul"
+      ]
+    }
   }
 ]
