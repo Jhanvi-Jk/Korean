@@ -249,13 +249,9 @@ export function SpeakPractice() {
         syllables?: { syllable: string; heard_as: string }[];
       } | null;
       const heard = body?.syllables?.map((row) => row.heard_as || row.syllable).join("") || body?.transcript;
-      if (!response.ok || !heard) {
-        setMicError(
-          body?.gateway === false
-            ? "The server checker isn't on for this site yet. It needs the Netlify AI gateway. Compare by ear, or listen with Chrome or Edge."
-            : (body?.error ?? "The checker didn't answer. Compare by ear, or try the browser listener."),
-        );
+      if ((body as { local?: boolean } | null)?.local || !response.ok || !heard) {
         setPhase("recorded");
+        listenInBrowser();
         return;
       }
       const result = bestPronunciation(item.ko, [heard]);

@@ -88,7 +88,7 @@ export function Settings() {
       <BackButton onClick={() => history.back()} />
       <PageIntro
         title="On this device"
-        body="Progress stays in IndexedDB, with a localStorage copy. Sign in if you want the same deck on your phone and your laptop."
+        body="Progress stays in IndexedDB, with a localStorage copy. The private app syncs the same deck on your phone and your laptop. Export or import a JSON file to bring progress over from the old site."
       />
       <div className="rounded-3xl border border-line bg-paper-2 p-4">
         <h2 className="mb-3 font-bold">Account</h2>

@@ -111,8 +111,8 @@ export function Shell({ children }: { children: ReactNode }) {
           })}
         </nav>
         <a href="#/settings" className="rounded-2xl border border-line bg-paper px-3 py-3 text-sm">
-          <span className="block font-bold">{account.email || "Sign in to sync"}</span>
-          <span className="mt-1 block text-xs text-muted">{account.user ? account.syncLabel : "Optional account"}</span>
+          <span className="block font-bold">{account.email || "Saved on this device"}</span>
+          <span className="mt-1 block text-xs text-muted">{account.user ? account.syncLabel : "Open the private app to sync"}</span>
         </a>
       </aside>
       <div className="min-h-dvh md:pl-60">

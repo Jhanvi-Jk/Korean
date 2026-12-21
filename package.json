@@ -6,11 +6,13 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 47321 --strictPort",
     "check": "node scripts/check-content.mjs && node --experimental-strip-types scripts/check-sync.ts && node --experimental-strip-types scripts/check-exam.ts && node --experimental-strip-types scripts/check-quiz.ts && node --experimental-strip-types scripts/check-taught-runner.ts && node --experimental-strip-types scripts/check-session.ts && node --experimental-strip-types scripts/check-hangul.ts",
-    "build": "node scripts/check-content.mjs && tsc -b && vite build",
+    "build": "node scripts/check-content.mjs && tsc -b && vite build && node scripts/migrate.mjs",
+    "start": "node --experimental-strip-types server.ts",
     "lint": "oxlint",
     "preview": "vite preview --host 0.0.0.0 --port 47321 --strictPort"
   },
   "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
     "@fontsource/fraunces": "^5.3.0",
     "@fontsource/gaegu": "^5.3.0",
     "@fontsource/noto-sans-kr": "^5.3.1",
@@ -18,12 +20,14 @@
     "@netlify/blobs": "^11.1.12",
     "@netlify/functions": "^6.1.2",
     "idb": "^8.0.4",
+    "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",

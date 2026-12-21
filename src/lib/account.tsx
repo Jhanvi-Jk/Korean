@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { authRequest, pushProgress, saveToken, sessionToken } from "./sync";
+import { pushProgress, readViewer } from "./sync";
 import { useStore } from "./store";
 
 export interface AccountUser {
@@ -30,17 +30,12 @@ export function AccountProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [user, setUser] = useState<AccountUser | null>(null);
   const [syncLabel, setSyncLabel] = useState("Saved on this device");
-  const [notice, setNotice] = useState("");
-  const [recoveryCode, setRecoveryCode] = useState("");
 
   useEffect(() => {
-    const token = sessionToken();
-    if (token) {
-      const email = emailFromToken(token);
-      if (email) setUser({ email });
-      else setUser({ email: "your account" });
-    }
-    setReady(true);
+    void readViewer().then((viewer) => {
+      if (viewer) setUser({ email: viewer.email });
+      setReady(true);
+    });
   }, []);
 
   useEffect(() => {
@@ -60,7 +55,6 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       if (stopped) return;
       if (!result.ok) {
         setSyncLabel(result.message);
-        if (result.status === 401) setUser(null);
         return;
       }
       setSyncLabel("Synced");
@@ -88,51 +82,15 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       user,
       email: user?.email ?? "",
       syncLabel: user ? syncLabel : "Saved on this device",
-      notice,
-      recoveryCode,
-      signUp: async (email, password) => {
-        setNotice("");
-        const result = await authRequest("signup", { email, password });
-        if (!result.ok) {
-          setNotice(result.message);
-          return;
-        }
-        setUser({ email: result.email });
-        setRecoveryCode(result.recoveryCode ?? "");
-        setSyncLabel("Syncing…");
-      },
-      signIn: async (email, password) => {
-        setNotice("");
-        const result = await authRequest("login", { email, password });
-        if (!result.ok) {
-          setNotice(result.message);
-          return;
-        }
-        setUser({ email: result.email });
-        setRecoveryCode("");
-        setSyncLabel("Syncing…");
-      },
-      signOut: () => {
-        saveToken("");
-        setUser(null);
-        setNotice("");
-        setRecoveryCode("");
-        setSyncLabel("Saved on this device");
-      },
-      recover: async (email, code, password) => {
-        setNotice("");
-        const result = await authRequest("recover", { email, recoveryCode: code, password });
-        if (!result.ok) {
-          setNotice(result.message);
-          return;
-        }
-        setUser({ email: result.email });
-        setNotice("Password updated.");
-        setSyncLabel("Syncing…");
-      },
-      dismissRecovery: () => setRecoveryCode(""),
+      notice: "",
+      recoveryCode: "",
+      signUp: async () => undefined,
+      signIn: async () => undefined,
+      signOut: () => undefined,
+      recover: async () => undefined,
+      dismissRecovery: () => undefined,
     }),
-    [ready, user, syncLabel, notice, recoveryCode],
+    [ready, user, syncLabel],
   );
 
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
@@ -142,15 +100,4 @@ export function useAccount(): AccountApi {
   const value = useContext(Ctx);
   if (!value) throw new Error("Account missing");
   return value;
-}
-
-function emailFromToken(token: string): string {
-  try {
-    const body = token.split(".")[0] ?? "";
-    const padded = body.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(body.length / 4) * 4, "=");
-    const claims = JSON.parse(atob(padded)) as { email?: string };
-    return claims.email ?? "";
-  } catch {
-    return "";
-  }
 }
